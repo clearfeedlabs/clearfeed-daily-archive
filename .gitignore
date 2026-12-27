@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+state/
+indexes/
+snapshots/*/requests.jsonl
+site-draft/
+crosswalk/*.sqlite
+.env
+.env.*
+*.pem
+*.key
+secrets/

@@ -1,0 +1,50 @@
+{
+  "patterns": [
+    {
+      "glob": "/workspace/storm-watch/{date}/*nws*.json",
+      "kind": "nws",
+      "date_mode": "path"
+    },
+    {
+      "glob": "/workspace/storm-watch/{date}/*alerts*.json",
+      "kind": "nws",
+      "date_mode": "path"
+    },
+    {
+      "glob": "/workspace/storm-watch/{date}/spc-*.csv",
+      "kind": "spc",
+      "date_mode": "path"
+    },
+    {
+      "glob": "/workspace/storm-watch/{date}/*permit*.csv",
+      "kind": "permits",
+      "date_mode": "path"
+    },
+    {
+      "glob": "/workspace/growth-moves-20261227/storm/alerts-Sev-all.json",
+      "kind": "nws",
+      "date_mode": "modified"
+    },
+    {
+      "glob": "/workspace/growth-moves-20261227/storm/alerts-Sev.json",
+      "kind": "nws",
+      "date_mode": "modified"
+    },
+    {
+      "glob": "/workspace/growth-moves-20261227/storm/alerts-Tor-all.json",
+      "kind": "nws",
+      "date_mode": "modified"
+    },
+    {
+      "glob": "/workspace/growth-moves-20261227/storm/alerts-Tor.json",
+      "kind": "nws",
+      "date_mode": "modified"
+    },
+    {
+      "glob": "/workspace/growth-moves-20261227/storm/spc-*.csv",
+      "kind": "spc",
+      "date_mode": "modified"
+    }
+  ],
+  "limitations": "Weather records reference previously collected public reports; preliminary storm reports may be revised, and coverage depends on the existing storm watch."
+}

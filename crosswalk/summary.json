@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-27",
+  "input_records": 6927,
+  "input_by_source": {
+    "form_d": 278,
+    "formation": 6617,
+    "ats": 32
+  },
+  "total_entities": 6922,
+  "auto_merged_entities": 5,
+  "merged_edges": 5,
+  "review_queue": 0,
+  "form_d_issuers": 278,
+  "form_d_matched_to_formation": 5,
+  "form_d_matched_to_ats": 0,
+  "form_d_matched_any": 5,
+  "limitations": "Coverage is limited to the collected public sources and observation dates. Not all companies file Form D. A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration."
+}

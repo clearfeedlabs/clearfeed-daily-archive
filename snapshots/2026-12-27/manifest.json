@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-27",
+  "timezone": "America/Chicago",
+  "sources": {
+    "form_d": {
+      "file": "form_d-2026-12-27.jsonl.gz",
+      "mode": "baseline",
+      "fetched_at": "2026-12-27T23:48:37+00:00",
+      "observed_records": 285,
+      "active_records": 285,
+      "stored_records": 285,
+      "changes": {
+        "baseline": 285,
+        "added": 0,
+        "modified": 0,
+        "removed": 0
+      },
+      "compressed_bytes": 32500,
+      "sha256": "119f6f52ae1d85e63c6a2454444c016229b100484bce461f51d8a1c885e21267",
+      "errors": [],
+      "metadata": {
+        "index_days": [
+          "2026-12-23"
+        ],
+        "index_urls": [
+          "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261223.idx"
+        ],
+        "unique_filings_in_indexes": 285,
+        "truncated": false,
+        "retention": "Historical filings are retained; absence from a later daily index is not a removal."
+      },
+      "limitations": "Not all companies file Form D. Information only; not investment advice."
+    },
+    "formations": {
+      "file": "formations-2026-12-27.jsonl.gz",
+      "mode": "baseline",
+      "fetched_at": "2026-12-27T23:48:45+00:00",
+      "observed_records": 6617,
+      "active_records": 6617,
+      "stored_records": 6617,
+      "changes": {
+        "baseline": 6617,
+        "added": 0,
+        "modified": 0,
+        "removed": 0
+      },
+      "compressed_bytes": 543558,
+      "sha256": "8b28770b7993cf133bb531cb7a49e236c3cce9437fccac00c785b0e515629320",
+      "errors": [],
+      "metadata": {
+        "since": "2026-12-20",
+        "until": "2026-12-27",
+        "states": {
+          "CO": {
+            "recent_rows": 2493,
+            "form_d_lookup_rows": 4,
+            "excluded_rows": 0,
+            "dataset": "https://data.colorado.gov/resource/4ykn-tg5h.json",
+            "capped": false
+          },
+          "CT": {
+            "recent_rows": 668,
+            "form_d_lookup_rows": 0,
+            "excluded_rows": 0,
+            "dataset": "https://data.ct.gov/resource/n7gp-d28j.json",
+            "capped": false
+          },
+          "NY": {
+            "recent_rows": 3451,
+            "form_d_lookup_rows": 1,
+            "excluded_rows": 0,
+            "dataset": "https://data.ny.gov/resource/n9v6-gdp6.json",
+            "capped": false
+          }
+        },
+        "retention": "Historical formation records are retained when they leave the recent-filings window."
+      },
+      "limitations": "State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating."
+    },
+    "weather": {
+      "file": "weather-2026-12-27.jsonl.gz",
+      "mode": "baseline",
+      "fetched_at": "2026-12-27T23:48:57+00:00",
+      "observed_records": 192,
+      "active_records": 192,
+      "stored_records": 192,
+      "changes": {
+        "baseline": 192,
+        "added": 0,
+        "modified": 0,
+        "removed": 0
+      },
+      "compressed_bytes": 18106,
+      "sha256": "b354db1b3a2bc330386fa35d06f886a0a974b17a2e921bb53c75fa16e1fcf173",
+      "errors": [],
+      "metadata": {
+        "status": "available",
+        "references": [
+          {
+            "path": "/workspace/growth-moves-20261227/storm/alerts-Sev-all.json",
+            "kind": "nws",
+            "bytes": 140316,
+            "modified_at": "2026-12-27T12:19:23-06:00",
+            "sha256": "5001c72a9907036720fa7ca9bcfcc15ee43081c074f7ffa43581138e860fcbe7",
+            "normalized_records": 44
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/alerts-Sev.json",
+            "kind": "nws",
+            "bytes": 278518,
+            "modified_at": "2026-12-27T12:19:18-06:00",
+            "sha256": "f7cb49f93e91979591b9243a84b73b70c578eaaffcbfb4ba344e007934e2892c",
+            "normalized_records": 44
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/alerts-Tor-all.json",
+            "kind": "nws",
+            "bytes": 20531,
+            "modified_at": "2026-12-27T12:19:22-06:00",
+            "sha256": "223a6d0cd8005eadec7d24d3e810efee1bc7cd3a4ef96bc760ebd0c9c82a204e",
+            "normalized_records": 7
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/alerts-Tor.json",
+            "kind": "nws",
+            "bytes": 44175,
+            "modified_at": "2026-12-27T12:19:17-06:00",
+            "sha256": "294eae1d85164b672b6c3b7bf6a2555860acf2a167563a02708337f11a281176",
+            "normalized_records": 7
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261222-hail.csv",
+            "kind": "spc",
+            "bytes": 3072,
+            "modified_at": "2026-12-27T12:18:58-06:00",
+            "sha256": "8317112f456c490fa3790237168a0025bc8f7e780080d892ac6d1d52f5763762",
+            "normalized_records": 27
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261222-torn.csv",
+            "kind": "spc",
+            "bytes": 2420,
+            "modified_at": "2026-12-27T12:18:58-06:00",
+            "sha256": "54d750f641c9eddb0e0306f6ca3a3c7d56f89fed1f87b2722c2e020c84d65de9",
+            "normalized_records": 13
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261222-wind.csv",
+            "kind": "spc",
+            "bytes": 7054,
+            "modified_at": "2026-12-27T12:18:58-06:00",
+            "sha256": "916580cfd3c3ee3124830187b97074623a4e73bbf38850c3ae55b064ae873f57",
+            "normalized_records": 68
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261223-hail.csv",
+            "kind": "spc",
+            "bytes": 335,
+            "modified_at": "2026-12-27T12:18:58-06:00",
+            "sha256": "43940b56563c487ca0a2517b3ab997c4a4eacb1037a55268a2ea68a4a8d9448d",
+            "normalized_records": 2
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261223-torn.csv",
+            "kind": "spc",
+            "bytes": 315,
+            "modified_at": "2026-12-27T12:18:58-06:00",
+            "sha256": "ae9e1a48ad6789c2ba503272fea8c43410f43ab85bda9767020edb873f37841c",
+            "normalized_records": 3
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261223-wind.csv",
+            "kind": "spc",
+            "bytes": 3125,
+            "modified_at": "2026-12-27T12:18:58-06:00",
+            "sha256": "b0fcf7e2d0755ad5b6b74f904ced416c519c2363791aa5d4c35a65e67e74a484",
+            "normalized_records": 23
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261224-hail.csv",
+            "kind": "spc",
+            "bytes": 49,
+            "modified_at": "2026-12-27T12:18:59-06:00",
+            "sha256": "227df4fc6a3975679f7beef242650a14a0124043dd7ae71351e913c49e92db6e",
+            "normalized_records": 0
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261224-torn.csv",
+            "kind": "spc",
+            "bytes": 52,
+            "modified_at": "2026-12-27T12:18:58-06:00",
+            "sha256": "8a77826acbbde91de2c791a583e2ddcca48d13cdb012d57f232f1ea166e4621d",
+            "normalized_records": 0
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261224-wind.csv",
+            "kind": "spc",
+            "bytes": 149,
+            "modified_at": "2026-12-27T12:18:59-06:00",
+            "sha256": "84083b9acd42aebf9415427b6e16a6c406e432acf55568e0dc89c2f759dd5a15",
+            "normalized_records": 1
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261225-hail.csv",
+            "kind": "spc",
+            "bytes": 49,
+            "modified_at": "2026-12-27T12:18:59-06:00",
+            "sha256": "227df4fc6a3975679f7beef242650a14a0124043dd7ae71351e913c49e92db6e",
+            "normalized_records": 0
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261225-torn.csv",
+            "kind": "spc",
+            "bytes": 52,
+            "modified_at": "2026-12-27T12:18:59-06:00",
+            "sha256": "8a77826acbbde91de2c791a583e2ddcca48d13cdb012d57f232f1ea166e4621d",
+            "normalized_records": 0
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261225-wind.csv",
+            "kind": "spc",
+            "bytes": 50,
+            "modified_at": "2026-12-27T12:18:59-06:00",
+            "sha256": "af390f0024018dc3793329759e1f6961f308c9ab754fc4e7d1247d899327265c",
+            "normalized_records": 0
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261226-hail.csv",
+            "kind": "spc",
+            "bytes": 422,
+            "modified_at": "2026-12-27T12:18:59-06:00",
+            "sha256": "a8da6182220af7b5ff88ff2b48c28154382a25b2682cd5b6c3c33de1122a0163",
+            "normalized_records": 3
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261226-torn.csv",
+            "kind": "spc",
+            "bytes": 52,
+            "modified_at": "2026-12-27T12:18:59-06:00",
+            "sha256": "8a77826acbbde91de2c791a583e2ddcca48d13cdb012d57f232f1ea166e4621d",
+            "normalized_records": 0
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261226-wind.csv",
+            "kind": "spc",
+            "bytes": 272,
+            "modified_at": "2026-12-27T12:18:59-06:00",
+            "sha256": "2ef59ea177a1e1bb293f46d1d15f2fd28f264d14544d0753a3dc2bc2cfb372b1",
+            "normalized_records": 1
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261227-hail.csv",
+            "kind": "spc",
+            "bytes": 49,
+            "modified_at": "2026-12-27T12:19:00-06:00",
+            "sha256": "227df4fc6a3975679f7beef242650a14a0124043dd7ae71351e913c49e92db6e",
+            "normalized_records": 0
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261227-torn.csv",
+            "kind": "spc",
+            "bytes": 52,
+            "modified_at": "2026-12-27T12:18:59-06:00",
+            "sha256": "8a77826acbbde91de2c791a583e2ddcca48d13cdb012d57f232f1ea166e4621d",
+            "normalized_records": 0
+          },
+          {
+            "path": "/workspace/growth-moves-20261227/storm/spc-261227-wind.csv",
+            "kind": "spc",
+            "bytes": 50,
+            "modified_at": "2026-12-27T12:19:00-06:00",
+            "sha256": "af390f0024018dc3793329759e1f6961f308c9ab754fc4e7d1247d899327265c",
+            "normalized_records": 0
+          }
+        ],
+        "network_requests": 0,
+        "note": "Reads existing storm-watch files only. The existing 7:00 AM routine is unchanged."
+      },
+      "limitations": "Weather records reference previously collected public reports; preliminary storm reports may be revised, and coverage depends on the existing storm watch."
+    },
+    "ats": {
+      "file": "ats-2026-12-27.jsonl.gz",
+      "mode": "baseline",
+      "fetched_at": "2026-12-27T23:50:27+00:00",
+      "observed_records": 6992,
+      "active_records": 6992,
+      "stored_records": 6992,
+      "changes": {
+        "baseline": 6992,
+        "added": 0,
+        "modified": 0,
+        "removed": 0
+      },
+      "compressed_bytes": 665254,
+      "sha256": "f5a8ff8cf1a618b0f5b7c5788053549ae2fc4b1652d7b7807a0371df8de203c0",
+      "errors": [],
+      "metadata": {
+        "boards_attempted": 32,
+        "boards_succeeded": 32,
+        "boards_with_postings": 31,
+        "boards": [
+          {
+            "board": "ashby:forus",
+            "status": "ok",
+            "postings": 53
+          },
+          {
+            "board": "ashby:linear",
+            "status": "ok",
+            "postings": 30
+          },
+          {
+            "board": "ashby:notion",
+            "status": "ok",
+            "postings": 174
+          },
+          {
+            "board": "ashby:openai",
+            "status": "ok",
+            "postings": 877
+          },
+          {
+            "board": "ashby:ramp",
+            "status": "ok",
+            "postings": 178
+          },
+          {
+            "board": "greenhouse:airbnb",
+            "status": "ok",
+            "postings": 198
+          },
+          {
+            "board": "greenhouse:anthropic",
+            "status": "ok",
+            "postings": 738
+          },
+          {
+            "board": "greenhouse:asana",
+            "status": "ok",
+            "postings": 117
+          },
+          {
+            "board": "greenhouse:cloudflare",
+            "status": "ok",
+            "postings": 540
+          },
+          {
+            "board": "greenhouse:coinbase",
+            "status": "ok",
+            "postings": 214
+          },
+          {
+            "board": "greenhouse:databricks",
+            "status": "ok",
+            "postings": 716
+          },
+          {
+            "board": "greenhouse:datadog",
+            "status": "ok",
+            "postings": 375
+          },
+          {
+            "board": "greenhouse:discord",
+            "status": "ok",
+            "postings": 27
+          },
+          {
+            "board": "greenhouse:dropbox",
+            "status": "ok",
+            "postings": 82
+          },
+          {
+            "board": "greenhouse:duolingo",
+            "status": "ok",
+            "postings": 61
+          },
+          {
+            "board": "greenhouse:figma",
+            "status": "ok",
+            "postings": 152
+          },
+          {
+            "board": "greenhouse:gitlab",
+            "status": "ok",
+            "postings": 246
+          },
+          {
+            "board": "greenhouse:instacart",
+            "status": "ok",
+            "postings": 67
+          },
+          {
+            "board": "greenhouse:lyft",
+            "status": "ok",
+            "postings": 153
+          },
+          {
+            "board": "greenhouse:mongodb",
+            "status": "ok",
+            "postings": 441
+          },
+          {
+            "board": "greenhouse:pinterest",
+            "status": "ok",
+            "postings": 135
+          },
+          {
+            "board": "greenhouse:robinhood",
+            "status": "ok",
+            "postings": 218
+          },
+          {
+            "board": "greenhouse:stripe",
+            "status": "ok",
+            "postings": 722
+          },
+          {
+            "board": "greenhouse:twilio",
+            "status": "ok",
+            "postings": 111
+          },
+          {
+            "board": "lever:palantir",
+            "status": "ok",
+            "postings": 315
+          },
+          {
+            "board": "lever:spotify",
+            "status": "ok",
+            "postings": 0
+          },
+          {
+            "board": "personio:ottonova",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "pinpoint:workwithus",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "polymer:practice",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "polymer:sellscale",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "recruitee:bunq",
+            "status": "ok",
+            "postings": 20
+          },
+          {
+            "board": "teamtailor:career",
+            "status": "ok",
+            "postings": 13
+          }
+        ]
+      },
+      "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration."
+    }
+  },
+  "limitations": "Coverage is limited to the collected public sources and observation dates. Not all companies file Form D. A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
+  "total_http_requests": 493,
+  "request_log": "request_log.json",
+  "run_failures": {},
+  "status": "complete"
+}

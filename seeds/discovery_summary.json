@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-27",
+  "verified_boards": 32,
+  "unavailable_boards": 1,
+  "candidate_companies": 6791,
+  "companies_probed": 30,
+  "target": 2000,
+  "outcomes": {
+    "seed:verified": 32,
+    "seed:http_422": 1,
+    "discovery:http_404": 90
+  },
+  "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration."
+}
