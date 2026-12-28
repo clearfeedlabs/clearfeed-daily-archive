@@ -3047,6 +3047,7266 @@
     "ashby:chainalysis": {
       "date": "2026-12-27",
       "status": "http_404"
+    },
+    "ashby:spaceX": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:spacex": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:planetlabs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:spaceX": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:lab": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:spacex": {
+      "date": "2026-12-27",
+      "status": "duplicate_company"
+    },
+    "ashby:planetlabsinc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lab": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:planetlabs": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:astera": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:lab": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:planetlabsinc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:planetlabsinc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:flexport": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:convoy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:project44": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:flexport": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:convoy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:fourkites": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:convoy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sift": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:siftsecurity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:project44": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:shipbob": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:siftsecurity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:siftsecurity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:fourkites": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:deliverr": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:stord": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:shipbob": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:shipbob": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:faire": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:deliverr": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:deliverr": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:whatnot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:stord": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:stord": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:depop": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:whatnot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:whatnot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:goatgroup": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:depop": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:faire": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:mercariinstacart": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:depop": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:instawork": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:mercariinstacart": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:mercariinstacart": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:thumbtack": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:goatgroup": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:angie": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:angi": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:angie": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:angie": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:taskrabbit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:instawork": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:upwork": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:fiverr": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:taskrabbit": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:freshbooks": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:fiverr": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:fiverr": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:turing": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:upwork": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:tipalti": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:freshbooks": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:freshbooks": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:coupa": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:tipalti": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:tipalti": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:zenefits": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:coupa": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:coupa": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:namely": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:turing": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:zenefits": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:justworks": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:zenefits": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:factorial": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:namely": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:namely": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:trinet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:factorial": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:trinet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:factorial": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:kenjo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:trinet": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:justworks": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:paylocity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:kenjo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:velocityglobal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:paylocity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:kenjo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:paycom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:paylocity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:multiplier": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:velocityglobal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:velocityglobal": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:paycom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:adp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:paycom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:safeguard": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:multiplier": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:multiplier": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:adp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:checkr": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:adp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:safeguard": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:skuad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:safeguard": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:greenhouse": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:skuad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:skuad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:checkr": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:playroll": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:agileengine": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:playroll": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:playroll": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:chorus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:greenhouse": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:workable": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:agileengine": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:chorus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:agileengine": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:clearbit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:chorus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:workable": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:gem": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:workable": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:hireology": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:clearbit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:clearbit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:gem": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:paradox": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:gem": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:hireology": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:campaignmonitor": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:campaignmonitor": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:hireology": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:getresponse": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:campaignmonitor": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:convertkit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:getresponse": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:getresponse": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:dropboxsign": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:convertkit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:dropboxsign": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:bubble": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:dropboxsign": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:box": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:box": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:appsmith": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:box": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:appsmith": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:smartsheet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:appsmith": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:directus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:smartsheet": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:monday": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:directus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:directus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:strapi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:monday": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:monday": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mondaycom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:strapi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:strapi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sanity": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:mondaycom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:mondaycom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:contentstack": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sketch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:contentstack": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:invision": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:sketch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:convertkit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:codaio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:invision": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:codaio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:sketch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mural": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:evernote": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:evernote": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:evernote": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:lucidspark": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lucidspark": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:lucidspark": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:invision": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:citrix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:citrix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:checkpoint": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:citrix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:checkpoint": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:codaio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:trendmicro": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:checkpoint": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:trendmicro": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:eset": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:trendmicro": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:eset": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:avast": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:eset": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:avast": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pingidentity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:avast": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:salesloft": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:pingidentity": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:onelogin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:beyondtrust": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:onelogin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:salesloft": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:sailpoint": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:onelogin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:hubspotjobs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:sailpoint": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:sailpoint": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:saviynt": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:beyondtrust": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:marketo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:saviynt": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:saviynt": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:lastpass": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:marketo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:marketo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:klaviyo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:hubspotjobs": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:keeper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:keeper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:keeper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:nordvpn": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lastpass": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:iterable": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:klaviyo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:nordvpn": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:expressvpn": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:nordvpn": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:expressvpn": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:customerio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:expressvpn": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:surfshark": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:sendgrid": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:customerio": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:sendgrid": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:signal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:sendgrid": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mailchimp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:signal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:signal": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:mailchimp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:telegram": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:mailchimp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:telegram": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:constantcontact": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:telegram": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:activecampaign": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:helpscout": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:activecampaign": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:activecampaign": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:constantcontact": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:gladia": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:gladia": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:autodesk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:gladia": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:unity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:autodesk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:epicgames": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:unity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:unity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:riotgames": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:epicgames": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:roblox": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:riotgames": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:autodesk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:twitch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:roku": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:roblox": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:hulu": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:twitch": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:buzzfeed": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:hulu": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:hulu": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:voxmedia": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:roku": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:nytimes": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:nytimes": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:nytimes": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:theathletic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:buzzfeed": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:substack": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:voxmedia": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:medium": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:theathletic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:patreon": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:theathletic": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:kickstarter": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:medium": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:medium": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:gofundme": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:kickstarter": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:eventbrite": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:seatgeek": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:eventbrite": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:gofundme": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:stubhub": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:eventbrite": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:tickpick": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:stubhub": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:stubhub": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:gametime": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:tickpick": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:tickpick": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:duolingoquizlet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:seatgeek": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:quizlet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:gametime": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:gametime": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:brilliant": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:duolingoquizlet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:duolingoquizlet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:codecademy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:quizlet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:quizlet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pluralsight": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:brilliant": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:brilliant": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:udacity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:codecademy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:codecademy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:guild": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:pluralsight": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:pluralsight": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:guildeducation": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:handshake": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:guildeducation": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:guildeducation": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ziprecruiter": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:udacity": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:indeed": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:careerbuilder": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:indeed": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:indeed": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:zillow": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ziprecruiter": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:redfin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:careerbuilder": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:careerbuilder": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:zillow": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:compass": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:zillow": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:opendoor": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:redfin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:redfin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:offerpad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:compass": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:compass": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:blend": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:opendoor": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:offerpad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:offerpad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:better": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:opendoor": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:blend": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:rocket": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mortgage": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:better": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:better": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:loan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:rocket": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:rocket": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:depot": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:mortgage": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:mortgage": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:divvy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:loan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:loan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:latch": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:divvy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:divvy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:latch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:himsandhers": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:latch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:hers": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:himsandhers": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:himsandhers": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:hers": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:thirty": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:hers": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:thirty": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:madison": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:thirty": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cerebral": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:madison": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:madison": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:talkspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cerebral": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:cerebral": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:betterhelp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:talkspace": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:brightline": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:headspacehealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:brightline": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:headspacehealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:headspacehealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:includedhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:betterhelp": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:brightline": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:oscar": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:includedhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:includedhealth": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:cleo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mavenclinic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:oscar": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:nurx": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cleo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:kindbody": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:nurx": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:mavenclinic": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:progyny": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:kindbody": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:kindbody": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:carrot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:progyny": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:progyny": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:carrotfertility": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:carrot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:carrotfertility": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:23andme": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:23andme": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:23andme": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:invitae": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:invitae": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:invitae": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:myriad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:myriad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:myriad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:genetics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:genetics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:nurx": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:genetics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:guardant": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:guardant": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:guardanthealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:guardant": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:guardanthealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:carrot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:freenome": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:guardanthealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:grail": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:freenome": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:exactsciences": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:grail": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:10xgenomics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:exactsciences": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:exactsciences": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:illumina": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:10xgenomics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:10xgenomics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pacbio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:illumina": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:grail": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:pacbio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:oxfordnanopore": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:pacbio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:twistbioscience": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:oxfordnanopore": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:illumina": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:oxfordnanopore": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:synthego": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:twistbioscience": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:zymergen": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:synthego": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:amgen": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:synthego": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:moderna": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:zymergen": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:zymergen": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:amgen": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:vertex": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:amgen": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:moderna": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:alnylam": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:moderna": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:vertex": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:biogen": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:vertex": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:regenerate": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:alnylam": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:alnylam": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:regeneron": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:biogen": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:biogen": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:denali": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:regenerate": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:regenerate": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:regeneron": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:denalitherapeutics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:regeneron": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:denali": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:arcadia": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:denali": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:arcus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:denalitherapeutics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:denalitherapeutics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:arcadia": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:arcusbiosciences": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:arcadia": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:arcus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:bridgebio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:arcus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:arcusbiosciences": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:saron": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:arcusbiosciences": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:tempusai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:saron": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:saron": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:omada": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:bridgebio": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:omadahealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:tempusai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:tempusai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:livongo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:omada": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:omada": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:teladoc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:livongo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:livongo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:amwell": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:teladoc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:teladoc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:doximity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:omadahealth": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:systems": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:amwell": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:amwell": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:komodo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:systems": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:komodo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:systems": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:health": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:komodo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:doximity": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:komodohealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:health": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:datavant": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:health": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:innovaccer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:datavant": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:datavant": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:healthverity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:komodohealth": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:cloverhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:innovaccer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:innovaccer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:alignment": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:healthverity": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:alignmenthealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cloverhealth": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:bright": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:alignment": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:alignment": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:brighthealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:alignmenthealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:alignmenthealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cityblock": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:bright": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:bright": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:agilon": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:brighthealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:brighthealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:carbon": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cityblock": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:agilon": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:cityblock": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:agilon": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:dispatchhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:carbon": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:carbon": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:forward": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:dispatchhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:onemedical": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:dispatchhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:parsley": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:forward": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:parsleyhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:parsley": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:parsley": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:levels": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:onemedical": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:levelshealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:levels": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:levels": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:inc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:levelshealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:levelshealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:affirmholdings": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:parsleyhealth": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:formlabs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:inc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:inc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:desktopmetal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:affirmholdings": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:affirmholdings": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:markforged": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:desktopmetal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:desktopmetal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:shapeways": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:formlabs": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:appfolio": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:shapeways": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:yardi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:shapeways": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:entrata": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:markforged": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:buildium": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:yardi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:yardi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:entrata": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:bill": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:buildium": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:buildium": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:entrata": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:billcom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:bill": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:remittly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:bill": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:remittance": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:billcom": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:remittly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:xoom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:remittly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:remittance": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:carta": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:remittance": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:xoom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pulley": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:xoom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:angellist": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:pulley": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:pulley": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:check": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:angellist": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:angellist": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:checkhq": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:carta": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:payroll": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:check": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:check": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:samsara": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:checkhq": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:checkhq": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:motive": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:payroll": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:payroll": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:keeptruckin": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:keeptruckin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:keeptruckin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:verkada": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:samsara": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:ring": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:motive": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:innovation": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ring": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ring": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:kodiakrobotics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:innovation": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:innovation": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:applied": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:verkada": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:intuition": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:kodiakrobotics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:kodiakrobotics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:snorkelai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:intuition": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:c3": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:intuition": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:weightsandbiases": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:c3": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:c3": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:perplexityai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:snorkelai": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:character": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:weightsandbiases": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:weightsandbiases": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:characterai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:perplexityai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:perplexityai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:copyai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:character": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:characterai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:character": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:characterai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:fireworksai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:copyai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:copyai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:lightningai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:fireworksai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:fireworksai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:split": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:lendingtree": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:split": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:split": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sofiinc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lightningai": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:varo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:sofiinc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:varo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:sofiinc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:publiccom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:varo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:unit": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:lendingtree": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:publiccom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:synapse": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:publiccom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:melio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:synapse": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:15five": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:melio": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:synapse": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:auth0": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:15five": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:melio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:15five": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:andurilindustries": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:auth0": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:auth0": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:unity3d": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:c3iot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:unity3d": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:andurilindustries": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:c3iot": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:mercury": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:deel": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:deel": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:rippling": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:rippling": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:unity3d": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:remote": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:cursor": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:cursor": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:runwaymidjourney": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:runwaymidjourney": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:runwayml": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:runwayml": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:webflow": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:huggingface": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:huggingface": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:consensys": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:grammarly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:togetherai": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:coursera": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:glean": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:grammarly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:coursera": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:paxos": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:glean": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:udemy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:jasper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:udemy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:bitgo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:jasper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ledger": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:bitgo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:masterclass": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:masterclass": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:remitly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:remitly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:warbyparker": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:warbyparker": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:airwallex": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:allbirds": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:allbirds": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:dlocal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:dlocal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ebanx": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:oscarhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:oscarhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:flutterwave": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:planetscale": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:cityblockhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ebanx": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:cityblockhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:paystack": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:flutterwave": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:devotedhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:devotedhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:prisma": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mollie": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:paystack": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:prisma": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:color": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:color": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sumup": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:tempus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:sumup": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:tempus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:globant": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:globant": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:thoughtworks": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:benchling": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:jobyaviation": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:jobyaviation": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mapbox": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:insitro": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:luma": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:lime": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:luma": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lime": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:verily": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:verily": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:getyourguide": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:klook": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:klook": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:helix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:helix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sonder": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:carbonhealth": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:carbonhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:wework": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:headway": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:heygen": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:wework": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:bamboohr": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:springhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:springhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:bamboohr": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:hibob": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:descript": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:lyrahealth": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:hibob": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:lyrahealth": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:talkiatry": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:clay": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:zalando": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:clay": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:zalando": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:hims": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:aboutyou": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:aboutyou": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ro": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:hims": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:superhuman": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:deliveroo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:raycast": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:superhuman": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:wolt": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:raycast": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:headspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ro": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:wolt": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:rappi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:framer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:framer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:whoop": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:rappi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ifood": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ifood": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cabify": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:upstash": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:headspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:deepl": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:turso": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:upstash": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:celonis": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:turso": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cabify": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:n8n": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:splunk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:splunk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:traderepublic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:celonis": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:hashicorp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:traderepublic": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:hashicorp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:stytch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:scalablecapital": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:stytch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:scalablecapital": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:solarisbank": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mambu": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:payfit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:solarisbank": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:mambu": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:dbtlabs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:dbtlabs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:payfit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:alan": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:rootly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:doctolib": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:chronosphere": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:chronosphere": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:owkin": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:statsig": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:rootly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:backmarket": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:statsig": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:axiom": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:vinted": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:eppo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:eppo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mirakl": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:dagster": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:dagster": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:manomano": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:vinted": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:criteo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:manomano": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:criteo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:taboola": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:mirakl": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:outbrain": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:tinybird": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:tinybird": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:adjust": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:outbrain": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:fivetraninc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:fivetraninc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:adjust": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:appsflyer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:taboola": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:looker": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:looker": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:pilot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:pilot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:niantic": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:puzzle": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:puzzle": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:scopely": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:niantic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:playtika": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:appsflyer": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:domo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:domo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:deezer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:playtika": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:scopely": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:vimeo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:deezer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:brightcove": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:vimeo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:brightcove": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:kaltura": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lithic": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:wistia": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:increase": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:dialpad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:kaltura": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:aircall": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:aircall": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:bigeye": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:bigeye": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:dialpad": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:increase": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:talkdesk": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:wealthfront": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:wealthfront": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:plivo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:talkdesk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:crowdstrike": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:public": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:crowdstrike": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sinch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:plivo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sentinelone": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:sinch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:sentinelone": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:infobip": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:infobip": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:telnyx": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:earnin": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:okta1": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:okta1": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:alloy": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:highspot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:telnyx": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:seismic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:highspot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:lacework": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:lacework": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:seismic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:showpad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:papaya": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:papaya": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:guru": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:guru": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:showpad": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:storyblok": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cultureamp": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:prismic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:leapsome": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:leapsome": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:prismic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:datocms": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:fountain": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:fountain": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:storyblok": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:lucidsoftware": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:datocms": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:navan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:navan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:whimsical": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:travelperk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:travelperk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:egnyte": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:whimsical": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lucidsoftware": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:nutanix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:egnyte": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:purestorage": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:ironclad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ironclad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:tenable": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:nutanix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:tenable": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:arista": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:beehiiv": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:arista": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:rapid7": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:rapid7": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:fortinet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:purestorage": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:fortinet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:qualys": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:qualys": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:beehiiv": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:growtherapy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sophos": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:growtherapy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cyberark": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:hims-hers": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:cyberark": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:bitdefender": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:hims-hers": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:bitdefender": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:proofpoint": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:proofpoint": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:function": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:malwarebytes": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:function": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:malwarebytes": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:duo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:functionhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:proton": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:functionhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mistralai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:proton": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:akamai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:akamai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:mistralai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:heroku": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:heroku": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:appliedintuition": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:appliedintuition": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:waabi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:duo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:stellar": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:waabi": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:solana": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cognition-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:kodiak": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:polygon": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:cognition-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:solana": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:wix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:wix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:avalabs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:polygon": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:shopify": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ssi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:shopify": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:avalabs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:dapper": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:thinkingmachineslab": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:etsy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:etsy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ssi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:immutable": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:immutable": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:thinkingmachineslab": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mercari": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:xai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:mercari": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:transak": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:scale": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:xai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:bitstamp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:transak": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:poshmark": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:scale": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:bitstamp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:coinlist": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:surge": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:thredup": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:surge": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:coinlist": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:thredup": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:galaxy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:taxbit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:labelbox": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:goat": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:goat": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:galaxy": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:zerohash": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:snorkel": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:taxbit": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:fanatics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:zerohash": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:weights-and-biases": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:weights-and-biases": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:draftkings": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:draftkings": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:wandb": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:wandb": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:checkoutcom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:checkoutcom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:worldpay": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:snorkel": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:worldpay": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:betmgm": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lightning-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:betmgm": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:fanatics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:payoneer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:lightning-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:flutter": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:flutter": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:payoneer": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:rapyd": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:chimeinc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:rapyd": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:chimeinc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:wave": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:coreweave": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:chipper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:wave": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:dave": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:chipper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pipedrive": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:pipedrive": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:moneylion": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:moneylion": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:zoho": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:fireworks-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:fireworks-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:creditkarma": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:zoho": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:creditkarma": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:replicate": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:freshworks": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:replicate": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:freshworks": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:nerdwallet": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:fal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:zendesk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:fal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:zendesk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:lendingclub": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:lendingclub": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:workday": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:workday": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:prosper": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:groq": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:epam": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:epam": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:upgrade": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:endava": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:endava": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:groq": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:marqeta": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:sambanova": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:marqeta": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:slalom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:sambanova": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:slalom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:blueorigin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:together": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:together": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:rocketlab": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:blueorigin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:planet": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:together-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:together-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:planet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:maxar": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:stability": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:stability": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:rocketlab": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:blacksky": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:maxar": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:spire": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:stabilityai": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:capella": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:blacksky": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:afterpay": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:afterpay": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:iceye": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:spire": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:capella": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:relativityspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:zip": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:pika-labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:pika-labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:relativityspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:firefly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:luma-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:luma-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:astra": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:eleven-labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:varda": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:eleven-labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:firefly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:axiomspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:varda": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:axiomspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sierraspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:assemblyai": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:sierraspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:vast": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:speechify": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:otter": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:intuitivemachines": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:vast": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:otterai": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:astrobotic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:intuitivemachines": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:fireflies": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:fireflies": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:astrobotic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:opensea": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:beta": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:gong": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:gong": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:doordash": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:beta": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:doordash": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:wisk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:zoominfo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:grubhub": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:grubhub": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:uber": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:wisk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:wing": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:uber": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:6sense": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:nuna": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:aurora": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:aurora": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:front": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:front": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:c3ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:wing": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:kustomer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:kustomer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:datarobot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:c3ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cruise": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ada": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:cruise": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:h2oai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:datarobot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ada": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:rivian": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:h2oai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:rivian": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:dynatrace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:evenup": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:evenup": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:lucid": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:dynatrace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:lucid": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:solarwinds": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:supio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:supio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:eve": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:clio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:clio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:puppet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:solarwinds": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:filevine": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:filevine": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:chef": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:puppet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:canonical": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:docusign": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:docusign": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:aviation": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:chef": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:aviation": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:docker": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:coda": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mirantis": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:coda": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:canonical": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:relavity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:relavity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:mirantis": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:portainer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:miro": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:miro": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:jetbrains": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:portainer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:wrike": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:canva": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:canva": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:checkmarx": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:loom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:loom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:jetbrains": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:veracode": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:checkmarx": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:cal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:here": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:calendly": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:veracode": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:tomtom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:here": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:garmin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:calcom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:calcom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:grab": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:tomtom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:garmin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:gojek": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:grab": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:bolt": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:housecallpro": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:housecallpro": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:gojek": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ola": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:bolt": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:procore": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:procore": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:tier": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ola": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:productboard": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:productboard": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:voi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:tier": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:citymapper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:voi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:moovit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:citymapper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:pendo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:omio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:moovit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:rudderstack": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:rudderstack": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:trainline": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:omio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:flix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:mparticle": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:mparticle": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:segment": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:viator": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:segment": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:tripadvisor": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:viator": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:flix": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:booking": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:dbt-labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:dbt-labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:tripadvisor": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:expedia": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:booking": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:selina": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:getdbt": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:getdbt": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:industrious": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:expedia": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:teamwork": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:selina": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:odoo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:teamwork": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:xero": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:odoo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sage": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:hasura": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:hasura": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:convex": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:convex": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:sage": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:fly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:fly": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:optimizely": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:optimizely": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:heap": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:heap": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:launchdarkly": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:hubspot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:netflix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lever": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:mistral": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:retool": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:attentive": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:confluent": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:binanceus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:census": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:zipline": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:matillion": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:mode": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:thoughtspot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:sigma": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:metabase": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:drift": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:wiz": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:qualified": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:abnormal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:alchemy": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:abnormalsecurity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:uniswap": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:checkout": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:digitalocean": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:flyio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:joby": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:skydio": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:grafana": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:saronic": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:shieldai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:razorpay": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:equipmentshare": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:razorpay": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:goat-group": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:equipmentshare": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:razorpay": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:goat-group": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:meesho": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:meesho": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:equipmentshare": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:groww": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:goat-group": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:podium": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:meesho": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:clipboard": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:podium": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:podium": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:algolia": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:groww": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:go1": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ginkgo-bioworks": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:algolia": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:go1": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:scale-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:go1": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ginkgo-bioworks": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:odeko": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ginkgo-bioworks": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:scale-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:notable-labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:scale-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:99minutos": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:notable-labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:notable-labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:relativity-space": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:odeko": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:athelas": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:99minutos": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:99minutos": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:apollo-io": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:relativity-space": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:relativity-space": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:athelas": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:human-interest": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:athelas": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:xendit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:apollo-io": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:apollo-io": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:nabis": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:human-interest": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:human-interest": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:helloverify": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:xendit": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:corgi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:helloverify": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:helloverify": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:alpaca": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:nabis": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:tractian": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:corgi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:corgi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:astranis": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:tractian": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:alpaca": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:aspire": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:tractian": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:leena-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:aspire": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:astranis": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:pair-team": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:aspire": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:leena-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:canary-technologies": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:leena-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:trm-labs": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:pair-team": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:pair-team": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:canary-technologies": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:nourish": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:nourish": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:tovala": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:nourish": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:tovala": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:modern-health": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:modern-health": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:modern-health": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:magic": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:stoke-space": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:stoke-space": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:stoke-space": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:tennr": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:hackerrank": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:tovala": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:function-of-beauty": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:hackerrank": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:canary-technologies": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sendbird": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:function-of-beauty": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:function-of-beauty": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:billiontoone": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:miso": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:sendbird": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:people-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:miso": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:miso": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:curri": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:people-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:people-ai": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:drip-capital": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:drip-capital": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:captivateiq": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:may-mobility": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:may-mobility": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:rescale": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:may-mobility": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:snappr": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:snappr": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:biorender": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:biorender": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:snappr": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:jetlenses": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:biorender": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:jetlenses": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ophelia": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:jetlenses": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:fieldguide": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:ophelia": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:alaan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:alaan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:circle-medical": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:alaan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:circle-medical": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:qventus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:circle-medical": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:gecko-robotics": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:qventus": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:influxdata": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:handle": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:handle": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:handle": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cambly": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:hioperator": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:hioperator": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cashfree-payments": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:hioperator": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cashfree-payments": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:candid-health": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:cashfree-payments": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:candid-health": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:yassir": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:yassir": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:yassir": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:spenmo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:drip-capital": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:spenmo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:spenmo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cyble": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cyble": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:candid-health": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:cyble": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:vouch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:vouch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:vouch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:campfire-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:campfire-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:campfire-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pelago": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:postscript": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:pelago": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:prolific": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:model-ml": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:postscript": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:vetcove": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:model-ml": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pave-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:model-ml": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:prolific": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:remi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:rose-rocket": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:pave-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:pave-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:remi": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:modern-treasury": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:remi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:revenuecat": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:rose-rocket": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:rose-rocket": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:modern-treasury": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:riot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:modern-treasury": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:tempo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:riot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:riot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pop-meals": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:pop-meals": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:onesignal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:pop-meals": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:tempo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:lob": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:onesignal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mashgin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:onesignal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ambient-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:mashgin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:mashgin": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:standard-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ambient-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lob": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:inevent": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:standard-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ambient-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:roboflow": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:standard-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:inevent": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:taktile": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:encord": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:inevent": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:gigs": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:bitmovin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:voize": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:bitmovin": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:latent": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:givecampus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:safetywing": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:givecampus": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:benepass": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:safetywing": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:conta-simples": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:safetywing": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:conta-simples": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:conta-simples": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:numeral": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:within": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:within": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:goldbelly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:within": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:goldbelly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:abacum": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:goldbelly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:gridware": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:gridware": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:clinikally": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:gridware": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:clinikally": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:radar": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:clinikally": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:short-story": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:short-story": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:recidiviz": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:freshpaint": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:recidiviz": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:zuddl": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:zuddl": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:zuddl": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:stepful": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:pylon-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:pylon-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:pylon-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:outset": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:quicknode": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:collectly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:collectly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:muzz": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:muzz": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:short-story": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:nanonets": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:nanonets": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:nanonets": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:community-phone-company": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:community-phone-company": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:community-phone-company": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:muzz": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:camber-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:camber-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:camber-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:y-combinator": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:y-combinator": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:y-combinator": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:quartzy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:quartzy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:quartzy": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:picnicai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:eight-sleep": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:picnicai": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:joy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:eight-sleep": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:eight-sleep": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:instrumentl": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:joy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:joy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:nova-credit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:instrumentl": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:instrumentl": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:nova-credit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:classdojo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:collectly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:nova-credit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:treasury-prime": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:treasury-prime": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:treasury-prime": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:runa": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:runa": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:runa": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:eden-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:eden-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:inito": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:eden-2": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:inito": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:aios": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:inito": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:nomic-bio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:nomic-bio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:codingal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:codingal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:nomic-bio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:arq": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:codingal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:complif": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:fleek": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:human-archive": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:human-archive": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:human-archive": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:prodigal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:moonvalley": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:prodigal": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:domu-technology-inc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:moonvalley": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:moonvalley": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:quindar": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:domu-technology-inc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:domu-technology-inc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:onechronos": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:onelocal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:onelocal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:onelocal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cityfurnish": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cityfurnish": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:cityfurnish": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:salient": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:conveo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:ridecell": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ridecell": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ridecell": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ledger-investing": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ledger-investing": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:vahan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ledger-investing": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:vahan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:broccoli-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:vahan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:broccoli-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:broccoli-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:avoca": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:nox-metals": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:fondo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:fondo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:promise": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:fondo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:weekend-fmr-volley": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:weekend-fmr-volley": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:borong": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:weekend-fmr-volley": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:borong": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:doublehq": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:borong": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:doublehq": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:permitflow": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:doublehq": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:prembly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:prembly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:prembly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:hadrius": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:hadrius": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:hadrius": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:happyrobot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:happyrobot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:happyrobot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:adalat-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:adalat-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:adalat-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:kombo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:fours": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:pine-park-health": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:pine-park-health": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:wonderly": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:pine-park-health": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:atob": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:inspectify": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:inspectify": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:inspectify": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:tavus": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:oneleet": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:pump-co": {
+      "date": "2026-12-27",
+      "status": "http_404"
     }
   },
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration."

@@ -1,19 +1,20 @@
 {
   "date": "2026-12-27",
-  "verified_boards": 238,
+  "verified_boards": 521,
   "unavailable_boards": 0,
   "candidate_companies": 6791,
-  "companies_probed": 604,
-  "target": 240,
+  "companies_probed": 842,
+  "target": 2000,
   "outcomes": {
-    "verified": 207,
-    "http_404": 436,
-    "empty": 29
+    "verified": 283,
+    "http_404": 1497,
+    "empty": 34,
+    "duplicate_company": 1
   },
-  "http_requests": 751,
-  "removed_existing_inactive_boards": [
-    "lever:spotify",
-    "polymer:aperturelabs"
-  ],
-  "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration."
+  "http_requests": 1968,
+  "rate_limit_stops": [],
+  "batch": "2026-12-27 night polite discovery batch: 208 boards from remaining curated public employer slugs, then 75 boards from the public YC company list (yc-oss.github.io)",
+  "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
+  "verified_boards_before_batch": 238,
+  "net_new_boards": 283
 }
