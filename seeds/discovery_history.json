@@ -359,6 +359,2694 @@
     "lever:invictusadventurevehicles": {
       "date": "2026-12-27",
       "status": "http_404"
+    },
+    "ashby:supabase": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:netflix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:railway": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:okta": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:zoox": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:posthog": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:kraken": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sentry": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:outreach": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:reddit": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:resend": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:attentive": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:clerk": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:affirm": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:gopuff": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:vanta": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:veeva": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:drata": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:chime": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:lever": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:mercury": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:matchgroup": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:deel": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:brex": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:ciandt": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:remote": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:plaid": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:rippling": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ashby": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:scaleai": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:cursor": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:hubspot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:perplexity": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:elevenlabs": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:elastic": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:runwaymidjourney": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:runwayml": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:rubrik": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:cohere": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:nubank": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:mistral": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:huggingface": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:sofi": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:modal": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:jobandtalent": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:baseten": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:qonto": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:upstart": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:togetherai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:contentsquare": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:harvey": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:wattpad": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:betterment": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:sierra": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:kueski": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:decagon": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:gusto": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:belvo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:glean": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:n26": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:writer": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:lattice": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:revolut": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:jasper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:langchain": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:intercom": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:wise": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:llamaindex": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:monzo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:klarna": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pinecone": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:contentful": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:weaviate": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:binance": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:binanceus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:neon": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:airtable": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:planetscale": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:circle": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:prisma": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:chainalysis": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:mixpanel": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:temporal": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:consensys": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:amplitude": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:moonpay": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:hex": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:paxos": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:hightouch": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:braze": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:replit": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:bitgo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ledger": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:lovable": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:vercel": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:remitly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cognition": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:retool": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:poolside": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:zapier": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:nium": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:airwallex": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pika": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:webflow": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:dlocal": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:luma": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:grammarly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ebanx": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:suno": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:coursera": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:flutterwave": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ideogram": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:udemy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:paystack": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:synthesia": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:mollie": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:heygen": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:khanacademy": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:descript": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:sumup": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:masterclass": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:globant": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:clay": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:thoughtworks": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:attio": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:peloton": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:zipline": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:granola": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:warbyparker": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:jobyaviation": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:superhuman": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:allbirds": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:mapbox": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:raycast": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:lime": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:framer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:glossier": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:mintlify": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:getyourguide": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:oscarhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:inngest": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:cityblockhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:klook": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:upstash": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:sonder": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:devotedhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:turso": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:wework": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:color": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:doppler": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:bamboohr": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:tempus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:hibob": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:infisical": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:workos": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:farfetch": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:flatironhealth": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:zalando": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:stytch": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:aboutyou": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pylon": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:recursionpharmaceuticals": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:deliveroo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:incident": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:benchling": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:wolt": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:rootly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:chronosphere": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:rappi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ginkgobioworks": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:ifood": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:axiom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:insitro": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:cabify": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:statsig": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:verily": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:deepl": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:eppo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:dagster": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:celonis": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:natera": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:n8n": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:prefect": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:helix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:traderepublic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:astronomer": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:carbonhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:materialize": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:scalablecapital": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:headway": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:solarisbank": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:clickhouse": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:springhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:tinybird": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lyrahealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:motherduck": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:talkiatry": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:rho": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:hims": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pilot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ro": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:puzzle": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:mambu": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:payfit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:rillet": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:alan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:calm": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:campfire": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:headspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:doctolib": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:numeric": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:whoop": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:owkin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:lithic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:backmarket": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:column": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:oura": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:vestiairecollective": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:increase": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:vinted": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:moderntreasury": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:newrelic": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:mirakl": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:polymarket": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:manomano": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:kalshi": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:brevo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:pagerduty": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:public": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:criteo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:wealthfront": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:sumologic": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:taboola": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:acorns": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:outbrain": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:splunk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:earnin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:hashicorp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:adjust": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:alloy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:confluent": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:appsflyer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sardine": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:snowflake": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:niantic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:persona": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:socure": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:fivetran": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:middesk": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:dbtlabs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:scopely": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:oyster": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:playtika": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:census": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:deezer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:papaya": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:airbyte": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:vimeo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cultureamp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:brightcove": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:leapsome": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cockroachlabs": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:juicebox": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:kaltura": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:wistia": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:fountain": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:yugabyte": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:dialpad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:navan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:redis": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:aircall": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:travelperk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:talkdesk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:hopper": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:neo4j": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:plivo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ironclad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pandadoc": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:singlestore": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:beehiiv": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:alma": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:starburst": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:sinch": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:growtherapy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:infobip": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:hims-hers": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:telnyx": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:dremio": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:maven": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:matillion": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:mindtickle": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:function": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:fivetraninc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:highspot": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:functionhealth": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:looker": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:seismic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:eightsleep": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:showpad": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:mode": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:classpass": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:guru": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:thoughtspot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mindbody": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:domo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:drift": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:zipline": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:sigma": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mercor": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:metabase": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:qualified": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:storyblok": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:anduril": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:omni": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:prismic": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:appliedintuition": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:atlan": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:datocms": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:waabi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:lucidsoftware": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:kodiak": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:collibra": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:whimsical": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:helsing": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:montecarlodata": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:egnyte": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cognition-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:bigeye": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:nutanix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:safe": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:snyk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:purestorage": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ssi": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:crowdstrike": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:arista": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:thinkingmachines": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:sentinelone": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:fortinet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:thinkingmachineslab": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:sophos": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:xai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:zscaler": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:bitdefender": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:scale": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:okta1": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:surge": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:malwarebytes": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:proton": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:surge-ai": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:netskope": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:mistral": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:labelbox": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:wiz": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:mistralai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:snorkel": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lacework": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:plaid": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:weights-and-biases": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:orca": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:gemini": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:wandb": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:abnormal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:anchorage": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:lightning": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:abnormalsecurity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:fireblocks": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:lightning-ai": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:alchemy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:anyscale": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:huntress": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:uniswap": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:coreweave": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ripple": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:lambda": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:knowbe4": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:stellar": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:crusoe": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:solana": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:fireworks": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:onetrust": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:polygon": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:fireworks-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:secureframe": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:avalabs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:replicate": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:dapper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:fal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:tines": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:immutable": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:fal-ai": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:transak": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:groq": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:torq": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:bitstamp": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cerebras": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:tenable": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:coinlist": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:sambanova": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:rapid7": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:galaxy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:together": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:qualys": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:taxbit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:together-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cyberark": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:zerohash": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:stability": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:proofpoint": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:checkout": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:stabilityai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:duo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:checkoutcom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:black-forest-labs": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:1password": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:worldpay": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:midjourney": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:payoneer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:runway": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:dashlane": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:rapyd": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pika-labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:wave": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:luma-ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:bitwarden": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:eleven-labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:chipper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:pipedrive": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:deepgram": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:tailscale": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:assemblyai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:speechify": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:netlify": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:zoho": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:otter": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:freshworks": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:otterai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:zendesk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:fastly": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:fireflies": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:workday": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:akamai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:gong": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:epam": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:digitalocean": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:apollo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:endava": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:heroku": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:zoominfo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:slalom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:render": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:6sense": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:flyio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:demandbase": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:blueorigin": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:qualified": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:rocketlab": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:toast": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:drift": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:front": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:squarespace": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:planet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:gorgias": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:wix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:maxar": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:kustomer": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:shopify": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:blacksky": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:ada": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:etsy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:forethought": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:mercari": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:spire": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:legora": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:capella": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:evenup": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:offerup": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:iceye": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:eve": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:poshmark": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:relativityspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:supio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:firefly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:thredup": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:clio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:astra": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:filevine": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:stockx": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:varda": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:docusign": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:goat": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:axiomspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:coda": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:fanatics": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:sierraspace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:clickup": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:draftkings": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:vast": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:wrike": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:intuitivemachines": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:miro": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:fanduel": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:canva": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:betmgm": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:loom": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:flutter": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:calendly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:chimeinc": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:cal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:calcom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:current": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:servicetitan": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:dave": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:jobber": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:moneylion": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:housecallpro": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:creditkarma": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:buildops": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:nerdwallet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:procore": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lendingclub": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:productboard": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:prosper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:pendo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:upgrade": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:gainsight": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:marqeta": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:astrobotic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:vitally": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:joby": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:rudderstack": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:archer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:adyen": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:mparticle": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:beta": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:checkout": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:segment": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:wisk": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:airbyte": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:skydio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:wise": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:census": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:wing": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:revolut": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:anduril": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:dbt-labs": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:getdbt": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:saronic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:n26": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:metabase": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:shieldai": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:sigma": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:c3ai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:monzo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:omni": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:datarobot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:klarna": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:mode": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:h2oai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:afterpay": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:thoughtspot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:dynatrace": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:atlan": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:solarwinds": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:sezzle": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:montecarlodata": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:grafana": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:zip": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:redis": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:puppet": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:kraken": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:hasura": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:chef": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:convex": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:canonical": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:gemini": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:render": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:docker": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:circle": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:fly": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:mirantis": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:flyio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:fireblocks": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:portainer": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:digitalocean": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:chainalysis": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:1password": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:alchemy": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:snyk": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:uniswap": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:wiz": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:opensea": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:jetbrains": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "ashby:orca": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:sonarsource": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:abnormal": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:ripple": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:checkmarx": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:abnormalsecurity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:doordash": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:veracode": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:secureframe": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:grubhub": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:here": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:launchdarkly": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "lever:tomtom": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:uber": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:optimizely": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:garmin": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:amplitude": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:grab": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:waymo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:heap": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:nuna": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:gojek": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:fullstory": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:aurora": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:bolt": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:grafana": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:ola": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:confluent": {
+      "date": "2026-12-27",
+      "status": "empty"
+    },
+    "greenhouse:zuora": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:tier": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:snowflake": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:voi": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:matillion": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:nuro": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:citymapper": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:netflix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:cruise": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:moovit": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:kraken": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:rivian": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:omio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:attentive": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:trainline": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:plaid": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:lucidmotors": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:flix": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:hubspot": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:lucid": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:lever": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:saronic": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:blablacar": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "ashby:nubank": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:anduril": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:viator": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:qonto": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:shieldai": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:tripadvisor": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:kueski": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:booking": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:skydio": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:belvo": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:joby": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:revolut": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:aviation": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:expedia": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:selina": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:klarna": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:industrious": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:binanceus": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:archer": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:teamwork": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:retool": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "greenhouse:relavity": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "lever:odoo": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:circle": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:xero": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:zapier": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "greenhouse:relativity": {
+      "date": "2026-12-27",
+      "status": "verified"
+    },
+    "lever:sage": {
+      "date": "2026-12-27",
+      "status": "http_404"
+    },
+    "ashby:chainalysis": {
+      "date": "2026-12-27",
+      "status": "http_404"
     }
   },
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration."

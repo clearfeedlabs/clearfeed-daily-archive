@@ -78,6 +78,8 @@ class ArchiveTests(unittest.TestCase):
   self.assertEqual(c.normalize_name("Example Holdings, L.P."),"example holdings")
   self.assertEqual(c.normalize_name("Example L.L.C."),"example")
 
+from integration_cases import IntegrationTests
+
 if __name__=="__main__":
  try: unittest.main()
  finally: TEMP.cleanup()

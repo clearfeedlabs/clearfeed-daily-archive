@@ -462,10 +462,61 @@
         ]
       },
       "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration."
+    },
+    "warn": {
+      "file": "warn-2026-12-27.jsonl.gz",
+      "mode": "baseline",
+      "fetched_at": "2026-12-28T02:29:04+00:00",
+      "observed_records": 115,
+      "active_records": 115,
+      "stored_records": 115,
+      "changes": {
+        "baseline": 115,
+        "added": 0,
+        "modified": 0,
+        "removed": 0
+      },
+      "compressed_bytes": 12136,
+      "sha256": "8c5d8e3be3f5ad8a35f139ca533fbd2e967ab390871a1aee609a0cb1792218f7",
+      "errors": [],
+      "metadata": {
+        "cadence": "weekly",
+        "weekday": "Monday",
+        "enabled_states": [
+          "PA",
+          "AL"
+        ],
+        "disabled_states": {
+          "TX": "hold_pending_twc"
+        },
+        "lookback_days": 365,
+        "states": {
+          "PA": {
+            "status": "enabled",
+            "parsed": 328,
+            "retained": 82,
+            "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
+            "attribution": "Pennsylvania Department of Labor & Industry"
+          },
+          "AL": {
+            "status": "enabled",
+            "parsed": 1082,
+            "retained": 33,
+            "source_url": "https://workforce.alabama.gov/documents/warn-list/",
+            "attribution": "Alabama Department of Workforce"
+          },
+          "TX": {
+            "status": "hold_pending_twc",
+            "enabled": false
+          }
+        },
+        "retention": "Historical WARN notices are retained when they leave the source window."
+      },
+      "limitations": "WARN notices cover only reportable layoffs and closures, may be amended or canceled, and do not establish that affected workers are available candidates. Credit the originating state agency; no endorsement is implied. Information only."
     }
   },
   "limitations": "Coverage is limited to the collected public sources and observation dates. Not all companies file Form D. A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
-  "total_http_requests": 493,
+  "total_http_requests": 1254,
   "request_log": "request_log.json",
   "run_failures": {},
   "status": "complete"

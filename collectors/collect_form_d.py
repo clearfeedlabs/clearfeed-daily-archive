@@ -4,6 +4,7 @@ import re, json
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from common import *
+from robots_audit import AuditedHttp
 
 def quarter_url(d):
     return f"https://www.sec.gov/Archives/edgar/daily-index/{d.year}/QTR{(d.month-1)//3+1}/"
@@ -50,7 +51,8 @@ def parse_filing(body, row):
     }
 
 def run(day, max_filings=0):
-    http=Http(day)
+    http=AuditedHttp(day)
+    http.preflight("https://sec.gov",quarter_url(datetime.fromisoformat(day).date())+"index.json","sec_form_d")
     d=datetime.fromisoformat(day).date()
     cursor_path=ROOT/"state"/"form_d.cursor.json"
     cursor=read_json(cursor_path,{})
@@ -62,7 +64,7 @@ def run(day, max_filings=0):
     available={}
     for base in sorted({quarter_url(x) for x in starts}):
         try:
-            listing=http.json(base+"index.json","sec_form_d",purpose="index_listing")
+            listing=http.json(base+"index.json","sec_form_d",purpose="index_listing",check_robots=True)
         except FetchError as e:
             if e.status==404: continue
             raise
@@ -81,7 +83,7 @@ def run(day, max_filings=0):
     previous=load_state("form_d")
     rows={}
     for ds in selected:
-        text=http.get(available[ds],"sec_form_d",purpose="daily_index").decode("latin-1")
+        text=http.get(available[ds],"sec_form_d",purpose="daily_index",check_robots=True).decode("latin-1")
         for line in text.splitlines():
             m=re.match(r"^(D|D/A)\s{2,}(.*?)\s{2,}(\d+)\s+(\d{8})\s+(edgar/data/\S+\.txt)\s*$",line)
             if m:
@@ -95,7 +97,7 @@ def run(day, max_filings=0):
     records={}; errors=[]
     def work(r):
         try:
-            body=http.get("https://www.sec.gov/Archives/"+r["path"],"sec_form_d",purpose="filing")
+            body=http.get("https://www.sec.gov/Archives/"+r["path"],"sec_form_d",purpose="filing",check_robots=True)
             return r,parse_filing(body,r),None
         except Exception as e:
             return r,None,f"{type(e).__name__}: {e}"
@@ -106,7 +108,7 @@ def run(day, max_filings=0):
             else:
                 records[r["accession"]]=("sec",fields)
     result=save_snapshot(day,"form_d",records,SEC_LIMIT,mode="accumulate",errors=errors,
-        metadata={"index_days":selected,"index_urls":[available[x] for x in selected],
+        metadata={"robots":http.audit,"index_days":selected,"index_urls":[available[x] for x in selected],
                   "unique_filings_in_indexes":len(rows),"truncated":truncated,
                   "retention":"Historical filings are retained; absence from a later daily index is not a removal."})
     if selected and not errors and not truncated:

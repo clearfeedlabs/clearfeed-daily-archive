@@ -2,7 +2,7 @@
 """Run the local daily archive. Does not publish, push, deploy, or send anything."""
 import json, sys, traceback
 from common import *
-import collect_ats, collect_form_d, collect_formations, collect_weather_ref
+import collect_ats, collect_form_d, collect_formations, collect_weather_ref, collect_warn
 import build_crosswalk, compute_posting_duration
 
 def main():
@@ -12,9 +12,13 @@ def main():
     failures={}
     with open(ROOT/"state"/"daily.lock","a+") as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-        for source,module in [
+        collectors=[
             ("form_d",collect_form_d),("formations",collect_formations),
-            ("ats",collect_ats),("weather",collect_weather_ref)]:
+            ("ats",collect_ats),("weather",collect_weather_ref)]
+        weekly=collect_warn.is_weekly_day(day)
+        if weekly:
+            collectors.append(("warn",collect_warn))
+        for source,module in collectors:
             manifest=read_json(ROOT/"snapshots"/day/"manifest.json",{})
             if source in manifest.get("sources",{}):
                 print(source+": already collected for "+day)
@@ -28,7 +32,9 @@ def main():
                 failures[source]=str(e)
         manifest=refresh_manifest(day)
         manifest["run_failures"]=failures
-        manifest["status"]="complete" if not failures and len(manifest["sources"])==4 else "partial"
+        manifest["weekly_warn"]={"scheduled":weekly,"weekday":"Monday","enabled_states":["PA","AL"],
+                                 "disabled_states":{"TX":"hold_pending_twc"}}
+        manifest["status"]="complete" if not failures and all(s in manifest["sources"] for s,_ in collectors) else "partial"
         write_json(ROOT/"snapshots"/day/"manifest.json",manifest)
         print("crosswalk: "+canonical(build_crosswalk.run(day)))
         duration=compute_posting_duration.run(day)

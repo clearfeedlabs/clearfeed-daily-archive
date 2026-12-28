@@ -3,7 +3,7 @@
 from common import *
 
 def main():
-    for source in ("ats","form_d","formations","weather"):
+    for source in ("ats","form_d","formations","weather","warn"):
         state={}
         last=None
         for folder in sorted((ROOT/"snapshots").iterdir()):
@@ -17,7 +17,7 @@ def main():
                     state.pop(eid,None);continue
                 if source=="ats": part=f["ats_vendor"]+":"+f["ats_board_slug"]
                 elif source=="form_d": part="sec"
-                elif source=="formations": part=f["state"]
+                elif source in ("formations","warn"): part=f["state"]
                 else: part=eid.split(":",1)[0]
                 state[eid]=dict(entity_id=eid,partition=part,content_hash=r["content_hash"],
                                 normalized_fields=f,fetched_at=r["fetched_at"])

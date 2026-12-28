@@ -4,6 +4,7 @@ import json, re
 from urllib.parse import urlencode
 from concurrent.futures import ThreadPoolExecutor
 from common import *
+from robots_audit import AuditedHttp
 
 # Dataset IDs reused from /workspace/biz-formation-feed/actor/src/states.ts.
 SPECS={
@@ -47,7 +48,7 @@ def query(http,state,where,limit=0):
         if state=="CT": order+=", id DESC"
         sql=f"SELECT {', '.join(s['fields'])} WHERE {where} ORDER BY {order} LIMIT {size} OFFSET {offset}"
         url=f"{s['host']}/resource/{s['res']}.json?"+urlencode({"$query":sql})
-        data=http.json(url,"formations:"+state)
+        data=http.json(url,"formations:"+state,check_robots=True)
         if not isinstance(data,list): raise ValueError("Unexpected Socrata response")
         out.extend(data)
         if len(data)<size: break
@@ -55,7 +56,7 @@ def query(http,state,where,limit=0):
     return out
 
 def run(day, days=7, limit=0):
-    http=Http(day)
+    http=AuditedHttp(day)
     d=datetime.fromisoformat(day).date()
     cursor=read_json(ROOT/"state"/"formations.cursor.json",{})
     since=d-timedelta(days=days)
@@ -66,6 +67,7 @@ def run(day, days=7, limit=0):
     def work(state):
         s=SPECS[state]
         try:
+            http.preflight(s["host"],f"{s['host']}/resource/{s['res']}.json","formations:"+state)
             where=f"{s['date']} >= '{since.isoformat()}T00:00:00' AND {s['date']} < '{(d+timedelta(days=1)).isoformat()}T00:00:00'"
             if s["extra"]: where+=" AND "+s["extra"]
             rows=query(http,state,where,limit)
@@ -105,7 +107,7 @@ def run(day, days=7, limit=0):
     if len(errors)==len(SPECS):
         raise RuntimeError("All formation sources failed: "+canonical(errors))
     result=save_snapshot(day,"formations",records,FORM_LIMIT,mode="accumulate",errors=errors,
-        metadata={"since":since.isoformat(),"until":day,"states":metadata,
+        metadata={"robots":http.audit,"since":since.isoformat(),"until":day,"states":metadata,
                   "retention":"Historical formation records are retained when they leave the recent-filings window."})
     if not errors:
         write_json(ROOT/"state"/"formations.cursor.json",{"last_date":day,"limitations":FORM_LIMIT})

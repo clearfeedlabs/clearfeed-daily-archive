@@ -1,14 +1,19 @@
 {
   "date": "2026-12-27",
-  "verified_boards": 32,
-  "unavailable_boards": 1,
+  "verified_boards": 238,
+  "unavailable_boards": 0,
   "candidate_companies": 6791,
-  "companies_probed": 30,
-  "target": 2000,
+  "companies_probed": 604,
+  "target": 240,
   "outcomes": {
-    "seed:verified": 32,
-    "seed:http_422": 1,
-    "discovery:http_404": 90
+    "verified": 207,
+    "http_404": 436,
+    "empty": 29
   },
+  "http_requests": 751,
+  "removed_existing_inactive_boards": [
+    "lever:spotify",
+    "polymer:aperturelabs"
+  ],
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration."
 }

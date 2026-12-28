@@ -46,5 +46,18 @@
       "date_mode": "modified"
     }
   ],
-  "limitations": "Weather records reference previously collected public reports; preliminary storm reports may be revised, and coverage depends on the existing storm watch."
+  "limitations": "Weather records reference previously collected public reports; preliminary storm reports may be revised, and coverage depends on the existing storm watch.",
+  "directories": [
+    {
+      "root": "/workspace/storm-watch",
+      "folder_glob": "[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]",
+      "include_raw_alerts": true
+    },
+    {
+      "root": "/workspace/exposure-20261205/press",
+      "folder_glob": "poststorm-*",
+      "include_raw_alerts": false
+    }
+  ],
+  "notes": "Scans all dated folders through the archive date, including nested clean CSVs and summaries. Previously archived unchanged files are skipped. Contacts, drafts, raw exports, and unrecognized CSVs are excluded. Summaries and permits are stored only as path and checksum references."
 }
