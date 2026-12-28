@@ -1,20 +1,44 @@
 {
-  "date": "2026-12-27",
-  "verified_boards": 521,
+  "date": "2026-12-28",
+  "verified_boards": 801,
   "unavailable_boards": 0,
   "candidate_companies": 6791,
-  "companies_probed": 842,
+  "companies_probed": 1646,
   "target": 2000,
   "outcomes": {
-    "verified": 283,
-    "http_404": 1497,
-    "empty": 34,
-    "duplicate_company": 1
+    "http_404": 4129,
+    "empty": 26,
+    "verified": 280,
+    "http_502": 1
   },
-  "http_requests": 1968,
+  "outcomes_by_origin": {
+    "discovery:yc-public-company-list": {
+      "http_404": 3278,
+      "verified": 280,
+      "empty": 25,
+      "http_502": 1
+    },
+    "existing:funded-and-hiring/sample-digest-ny": {
+      "http_404": 192
+    },
+    "formations:CO": {
+      "http_404": 90
+    },
+    "formations:CT": {
+      "http_404": 135
+    },
+    "formations:NY": {
+      "http_404": 135
+    },
+    "sec_form_d": {
+      "http_404": 299,
+      "empty": 1
+    }
+  },
+  "http_requests": 4468,
   "rate_limit_stops": [],
-  "batch": "2026-12-27 night polite discovery batch: 208 boards from remaining curated public employer slugs, then 75 boards from the public YC company list (yc-oss.github.io)",
+  "batch": "2026-12-28 polite discovery batch: Form D issuers, CO/CT/NY formation sample, and remaining YC public company list",
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
-  "verified_boards_before_batch": 238,
-  "net_new_boards": 283
+  "verified_boards_before_batch": 521,
+  "net_new_boards": 280
 }
