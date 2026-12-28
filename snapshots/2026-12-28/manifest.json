@@ -1,0 +1,3120 @@
+{
+  "date": "2026-12-28",
+  "timezone": "America/Chicago",
+  "sources": {
+    "form_d": {
+      "file": "form_d-2026-12-28.jsonl.gz",
+      "mode": "diff",
+      "fetched_at": "2026-12-28T11:35:12+00:00",
+      "observed_records": 0,
+      "active_records": 285,
+      "stored_records": 0,
+      "changes": {
+        "baseline": 0,
+        "added": 0,
+        "modified": 0,
+        "removed": 0
+      },
+      "compressed_bytes": 20,
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "errors": [],
+      "metadata": {
+        "robots": {
+          "sec.gov": {
+            "robots_url": "https://sec.gov/robots.txt",
+            "checked_at": "2026-12-28T11:35:11+00:00",
+            "status": "fetched",
+            "crawl_delay_seconds": null,
+            "effective_minimum_interval_seconds": 0.3,
+            "checked_paths": {
+              "/Archives/edgar/daily-index/2026/QTR4/index.json": "allowed"
+            },
+            "access_note": "SEC EDGAR provides documented public access to filings and APIs. SEC fair-access rules require a declared User-Agent with contact information and no more than 10 requests per second. Clearfeed uses its declared User-Agent, waits at least 0.30 seconds across sec.gov hosts, and also obeys robots.txt. See https://www.sec.gov/os/accessing-edgar-data."
+          },
+          "www.sec.gov": {
+            "robots_url": "https://www.sec.gov/robots.txt",
+            "checked_at": "2026-12-28T11:35:11+00:00",
+            "status": "fetched",
+            "crawl_delay_seconds": null,
+            "effective_minimum_interval_seconds": 0.3,
+            "checked_paths": {
+              "/Archives/edgar/daily-index/2026/QTR4/index.json": "allowed"
+            },
+            "access_note": "SEC EDGAR provides documented public access to filings and APIs. SEC fair-access rules require a declared User-Agent with contact information and no more than 10 requests per second. Clearfeed uses its declared User-Agent, waits at least 0.30 seconds across sec.gov hosts, and also obeys robots.txt. See https://www.sec.gov/os/accessing-edgar-data."
+          }
+        },
+        "index_days": [],
+        "index_urls": [],
+        "unique_filings_in_indexes": 0,
+        "truncated": false,
+        "retention": "Historical filings are retained; absence from a later daily index is not a removal."
+      },
+      "limitations": "Not all companies file Form D. Information only; not investment advice."
+    },
+    "formations": {
+      "file": "formations-2026-12-28.jsonl.gz",
+      "mode": "diff",
+      "fetched_at": "2026-12-28T11:35:16+00:00",
+      "observed_records": 6653,
+      "active_records": 6653,
+      "stored_records": 36,
+      "changes": {
+        "baseline": 0,
+        "added": 36,
+        "modified": 0,
+        "removed": 0
+      },
+      "compressed_bytes": 3485,
+      "sha256": "e1d55f989cf7c37b3ce9b24f4cea1ce72a8f679855e93fe47612749b9ed5973c",
+      "errors": [],
+      "metadata": {
+        "robots": {
+          "data.ny.gov": {
+            "robots_url": "https://data.ny.gov/robots.txt",
+            "checked_at": "2026-12-28T11:35:12+00:00",
+            "status": "fetched",
+            "crawl_delay_seconds": 1.0,
+            "effective_minimum_interval_seconds": 1.0,
+            "checked_paths": {
+              "/resource/n9v6-gdp6.json": "allowed"
+            }
+          },
+          "data.colorado.gov": {
+            "robots_url": "https://data.colorado.gov/robots.txt",
+            "checked_at": "2026-12-28T11:35:12+00:00",
+            "status": "fetched",
+            "crawl_delay_seconds": 1.0,
+            "effective_minimum_interval_seconds": 1.0,
+            "checked_paths": {
+              "/resource/4ykn-tg5h.json": "allowed"
+            }
+          },
+          "data.ct.gov": {
+            "robots_url": "https://data.ct.gov/robots.txt",
+            "checked_at": "2026-12-28T11:35:12+00:00",
+            "status": "fetched",
+            "crawl_delay_seconds": 1.0,
+            "effective_minimum_interval_seconds": 1.0,
+            "checked_paths": {
+              "/resource/n7gp-d28j.json": "allowed"
+            }
+          }
+        },
+        "since": "2026-12-20",
+        "until": "2026-12-28",
+        "states": {
+          "CO": {
+            "recent_rows": 2493,
+            "form_d_lookup_rows": 4,
+            "excluded_rows": 0,
+            "dataset": "https://data.colorado.gov/resource/4ykn-tg5h.json",
+            "capped": false
+          },
+          "CT": {
+            "recent_rows": 704,
+            "form_d_lookup_rows": 0,
+            "excluded_rows": 0,
+            "dataset": "https://data.ct.gov/resource/n7gp-d28j.json",
+            "capped": false
+          },
+          "NY": {
+            "recent_rows": 3451,
+            "form_d_lookup_rows": 1,
+            "excluded_rows": 0,
+            "dataset": "https://data.ny.gov/resource/n9v6-gdp6.json",
+            "capped": false
+          }
+        },
+        "retention": "Historical formation records are retained when they leave the recent-filings window."
+      },
+      "limitations": "State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating."
+    },
+    "ats": {
+      "file": "ats-2026-12-28.jsonl.gz",
+      "mode": "diff",
+      "fetched_at": "2026-12-28T11:44:17+00:00",
+      "observed_records": 43094,
+      "active_records": 43094,
+      "stored_records": 36123,
+      "changes": {
+        "baseline": 0,
+        "added": 36112,
+        "modified": 1,
+        "removed": 10
+      },
+      "compressed_bytes": 3531864,
+      "sha256": "ae160c0fe96db44b37df4b43ba506ef91f2c1f034be654ff7f85242ae6c96b0c",
+      "errors": [],
+      "metadata": {
+        "boards_attempted": 521,
+        "boards_succeeded": 521,
+        "boards_with_postings": 521,
+        "boards": [
+          {
+            "board": "ashby:1password",
+            "status": "ok",
+            "postings": 61
+          },
+          {
+            "board": "ashby:abacum",
+            "status": "ok",
+            "postings": 16
+          },
+          {
+            "board": "ashby:acorns",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "ashby:aios",
+            "status": "ok",
+            "postings": 21
+          },
+          {
+            "board": "ashby:airbyte",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "ashby:airwallex",
+            "status": "ok",
+            "postings": 522
+          },
+          {
+            "board": "ashby:alan",
+            "status": "ok",
+            "postings": 118
+          },
+          {
+            "board": "ashby:alchemy",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "ashby:alma",
+            "status": "ok",
+            "postings": 27
+          },
+          {
+            "board": "ashby:amplitude",
+            "status": "ok",
+            "postings": 48
+          },
+          {
+            "board": "ashby:angi",
+            "status": "ok",
+            "postings": 19
+          },
+          {
+            "board": "ashby:anyscale",
+            "status": "ok",
+            "postings": 21
+          },
+          {
+            "board": "ashby:apollo",
+            "status": "ok",
+            "postings": 28
+          },
+          {
+            "board": "ashby:appfolio",
+            "status": "ok",
+            "postings": 37
+          },
+          {
+            "board": "ashby:applied",
+            "status": "ok",
+            "postings": 239
+          },
+          {
+            "board": "ashby:arq",
+            "status": "ok",
+            "postings": 41
+          },
+          {
+            "board": "ashby:ashby",
+            "status": "ok",
+            "postings": 57
+          },
+          {
+            "board": "ashby:astera",
+            "status": "ok",
+            "postings": 47
+          },
+          {
+            "board": "ashby:astra",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "ashby:astronomer",
+            "status": "ok",
+            "postings": 19
+          },
+          {
+            "board": "ashby:atlan",
+            "status": "ok",
+            "postings": 6
+          },
+          {
+            "board": "ashby:atob",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "ashby:attio",
+            "status": "ok",
+            "postings": 25
+          },
+          {
+            "board": "ashby:avoca",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "ashby:backmarket",
+            "status": "ok",
+            "postings": 24
+          },
+          {
+            "board": "ashby:baseten",
+            "status": "ok",
+            "postings": 118
+          },
+          {
+            "board": "ashby:belvo",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "ashby:benchling",
+            "status": "ok",
+            "postings": 54
+          },
+          {
+            "board": "ashby:benepass",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "ashby:billiontoone",
+            "status": "ok",
+            "postings": 75
+          },
+          {
+            "board": "ashby:black-forest-labs",
+            "status": "ok",
+            "postings": 18
+          },
+          {
+            "board": "ashby:bubble",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "ashby:buildops",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "ashby:cambly",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "ashby:campfire",
+            "status": "ok",
+            "postings": 41
+          },
+          {
+            "board": "ashby:captivateiq",
+            "status": "ok",
+            "postings": 17
+          },
+          {
+            "board": "ashby:cerebras",
+            "status": "ok",
+            "postings": 109
+          },
+          {
+            "board": "ashby:circle",
+            "status": "ok",
+            "postings": 4
+          },
+          {
+            "board": "ashby:classdojo",
+            "status": "ok",
+            "postings": 13
+          },
+          {
+            "board": "ashby:classpass",
+            "status": "ok",
+            "postings": 81
+          },
+          {
+            "board": "ashby:clerk",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "ashby:clickhouse",
+            "status": "ok",
+            "postings": 229
+          },
+          {
+            "board": "ashby:clickup",
+            "status": "ok",
+            "postings": 41
+          },
+          {
+            "board": "ashby:clipboard",
+            "status": "ok",
+            "postings": 31
+          },
+          {
+            "board": "ashby:cognition",
+            "status": "ok",
+            "postings": 188
+          },
+          {
+            "board": "ashby:cohere",
+            "status": "ok",
+            "postings": 141
+          },
+          {
+            "board": "ashby:column",
+            "status": "ok",
+            "postings": 27
+          },
+          {
+            "board": "ashby:complif",
+            "status": "ok",
+            "postings": 7
+          },
+          {
+            "board": "ashby:consensys",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "ashby:conveo",
+            "status": "ok",
+            "postings": 35
+          },
+          {
+            "board": "ashby:crusoe",
+            "status": "ok",
+            "postings": 243
+          },
+          {
+            "board": "ashby:curri",
+            "status": "ok",
+            "postings": 34
+          },
+          {
+            "board": "ashby:dapper",
+            "status": "ok",
+            "postings": 16
+          },
+          {
+            "board": "ashby:dave",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "ashby:decagon",
+            "status": "ok",
+            "postings": 87
+          },
+          {
+            "board": "ashby:deepgram",
+            "status": "ok",
+            "postings": 36
+          },
+          {
+            "board": "ashby:deepl",
+            "status": "ok",
+            "postings": 7
+          },
+          {
+            "board": "ashby:deliveroo",
+            "status": "ok",
+            "postings": 10
+          },
+          {
+            "board": "ashby:demandbase",
+            "status": "ok",
+            "postings": 13
+          },
+          {
+            "board": "ashby:depot",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "ashby:docker",
+            "status": "ok",
+            "postings": 28
+          },
+          {
+            "board": "ashby:doctolib",
+            "status": "ok",
+            "postings": 116
+          },
+          {
+            "board": "ashby:doppler",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "ashby:drata",
+            "status": "ok",
+            "postings": 7
+          },
+          {
+            "board": "ashby:eightsleep",
+            "status": "ok",
+            "postings": 33
+          },
+          {
+            "board": "ashby:elevenlabs",
+            "status": "ok",
+            "postings": 63
+          },
+          {
+            "board": "ashby:encord",
+            "status": "ok",
+            "postings": 33
+          },
+          {
+            "board": "ashby:fal-ai",
+            "status": "ok",
+            "postings": 55
+          },
+          {
+            "board": "ashby:fieldguide",
+            "status": "ok",
+            "postings": 30
+          },
+          {
+            "board": "ashby:fireworks",
+            "status": "ok",
+            "postings": 101
+          },
+          {
+            "board": "ashby:fleek",
+            "status": "ok",
+            "postings": 10
+          },
+          {
+            "board": "ashby:forethought",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "ashby:forus",
+            "status": "ok",
+            "postings": 53
+          },
+          {
+            "board": "ashby:fours",
+            "status": "ok",
+            "postings": 6
+          },
+          {
+            "board": "ashby:freshpaint",
+            "status": "ok",
+            "postings": 4
+          },
+          {
+            "board": "ashby:fullstory",
+            "status": "ok",
+            "postings": 13
+          },
+          {
+            "board": "ashby:gainsight",
+            "status": "ok",
+            "postings": 28
+          },
+          {
+            "board": "ashby:gecko-robotics",
+            "status": "ok",
+            "postings": 22
+          },
+          {
+            "board": "ashby:getyourguide",
+            "status": "ok",
+            "postings": 76
+          },
+          {
+            "board": "ashby:gigs",
+            "status": "ok",
+            "postings": 20
+          },
+          {
+            "board": "ashby:gorgias",
+            "status": "ok",
+            "postings": 22
+          },
+          {
+            "board": "ashby:granola",
+            "status": "ok",
+            "postings": 27
+          },
+          {
+            "board": "ashby:guild",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "ashby:handshake",
+            "status": "ok",
+            "postings": 81
+          },
+          {
+            "board": "ashby:harvey",
+            "status": "ok",
+            "postings": 328
+          },
+          {
+            "board": "ashby:headway",
+            "status": "ok",
+            "postings": 76
+          },
+          {
+            "board": "ashby:helpscout",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "ashby:helsing",
+            "status": "ok",
+            "postings": 153
+          },
+          {
+            "board": "ashby:hex",
+            "status": "ok",
+            "postings": 40
+          },
+          {
+            "board": "ashby:hightouch",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "ashby:hopper",
+            "status": "ok",
+            "postings": 65
+          },
+          {
+            "board": "ashby:iceye",
+            "status": "ok",
+            "postings": 195
+          },
+          {
+            "board": "ashby:ideogram",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "ashby:incident",
+            "status": "ok",
+            "postings": 24
+          },
+          {
+            "board": "ashby:industrious",
+            "status": "ok",
+            "postings": 84
+          },
+          {
+            "board": "ashby:infisical",
+            "status": "ok",
+            "postings": 11
+          },
+          {
+            "board": "ashby:influxdata",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "ashby:inngest",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "ashby:insitro",
+            "status": "ok",
+            "postings": 18
+          },
+          {
+            "board": "ashby:iterable",
+            "status": "ok",
+            "postings": 23
+          },
+          {
+            "board": "ashby:jobber",
+            "status": "ok",
+            "postings": 45
+          },
+          {
+            "board": "ashby:juicebox",
+            "status": "ok",
+            "postings": 40
+          },
+          {
+            "board": "ashby:kalshi",
+            "status": "ok",
+            "postings": 41
+          },
+          {
+            "board": "ashby:kombo",
+            "status": "ok",
+            "postings": 23
+          },
+          {
+            "board": "ashby:kueski",
+            "status": "ok",
+            "postings": 4
+          },
+          {
+            "board": "ashby:lambda",
+            "status": "ok",
+            "postings": 116
+          },
+          {
+            "board": "ashby:langchain",
+            "status": "ok",
+            "postings": 100
+          },
+          {
+            "board": "ashby:latent",
+            "status": "ok",
+            "postings": 22
+          },
+          {
+            "board": "ashby:ledger",
+            "status": "ok",
+            "postings": 13
+          },
+          {
+            "board": "ashby:legora",
+            "status": "ok",
+            "postings": 325
+          },
+          {
+            "board": "ashby:lightning",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "ashby:linear",
+            "status": "ok",
+            "postings": 30
+          },
+          {
+            "board": "ashby:llamaindex",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "ashby:lovable",
+            "status": "ok",
+            "postings": 72
+          },
+          {
+            "board": "ashby:magic",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "ashby:mapbox",
+            "status": "ok",
+            "postings": 36
+          },
+          {
+            "board": "ashby:materialize",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "ashby:maven",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "ashby:mercor",
+            "status": "ok",
+            "postings": 97
+          },
+          {
+            "board": "ashby:middesk",
+            "status": "ok",
+            "postings": 15
+          },
+          {
+            "board": "ashby:midjourney",
+            "status": "ok",
+            "postings": 10
+          },
+          {
+            "board": "ashby:mindbody",
+            "status": "ok",
+            "postings": 19
+          },
+          {
+            "board": "ashby:mintlify",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "ashby:modal",
+            "status": "ok",
+            "postings": 73
+          },
+          {
+            "board": "ashby:moderntreasury",
+            "status": "ok",
+            "postings": 4
+          },
+          {
+            "board": "ashby:mollie",
+            "status": "ok",
+            "postings": 38
+          },
+          {
+            "board": "ashby:montecarlodata",
+            "status": "ok",
+            "postings": 10
+          },
+          {
+            "board": "ashby:motherduck",
+            "status": "ok",
+            "postings": 7
+          },
+          {
+            "board": "ashby:mural",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "ashby:n8n",
+            "status": "ok",
+            "postings": 75
+          },
+          {
+            "board": "ashby:neon",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "ashby:nerdwallet",
+            "status": "ok",
+            "postings": 16
+          },
+          {
+            "board": "ashby:notion",
+            "status": "ok",
+            "postings": 174
+          },
+          {
+            "board": "ashby:nox-metals",
+            "status": "ok",
+            "postings": 26
+          },
+          {
+            "board": "ashby:nubank",
+            "status": "ok",
+            "postings": 90
+          },
+          {
+            "board": "ashby:numeral",
+            "status": "ok",
+            "postings": 17
+          },
+          {
+            "board": "ashby:numeric",
+            "status": "ok",
+            "postings": 25
+          },
+          {
+            "board": "ashby:nuna",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "ashby:omni",
+            "status": "ok",
+            "postings": 27
+          },
+          {
+            "board": "ashby:onechronos",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "ashby:oneleet",
+            "status": "ok",
+            "postings": 10
+          },
+          {
+            "board": "ashby:openai",
+            "status": "ok",
+            "postings": 877
+          },
+          {
+            "board": "ashby:opensea",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "ashby:orca",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "ashby:outset",
+            "status": "ok",
+            "postings": 31
+          },
+          {
+            "board": "ashby:owkin",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "ashby:oyster",
+            "status": "ok",
+            "postings": 15
+          },
+          {
+            "board": "ashby:pandadoc",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "ashby:paradox",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "ashby:patreon",
+            "status": "ok",
+            "postings": 10
+          },
+          {
+            "board": "ashby:paxos",
+            "status": "ok",
+            "postings": 23
+          },
+          {
+            "board": "ashby:permitflow",
+            "status": "ok",
+            "postings": 25
+          },
+          {
+            "board": "ashby:perplexity",
+            "status": "ok",
+            "postings": 153
+          },
+          {
+            "board": "ashby:persona",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "ashby:pika",
+            "status": "ok",
+            "postings": 12
+          },
+          {
+            "board": "ashby:pinecone",
+            "status": "ok",
+            "postings": 10
+          },
+          {
+            "board": "ashby:plaid",
+            "status": "ok",
+            "postings": 126
+          },
+          {
+            "board": "ashby:polymarket",
+            "status": "ok",
+            "postings": 22
+          },
+          {
+            "board": "ashby:poolside",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "ashby:poshmark",
+            "status": "ok",
+            "postings": 27
+          },
+          {
+            "board": "ashby:posthog",
+            "status": "ok",
+            "postings": 6
+          },
+          {
+            "board": "ashby:prefect",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "ashby:promise",
+            "status": "ok",
+            "postings": 11
+          },
+          {
+            "board": "ashby:prosper",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "ashby:pylon",
+            "status": "ok",
+            "postings": 28
+          },
+          {
+            "board": "ashby:qonto",
+            "status": "ok",
+            "postings": 47
+          },
+          {
+            "board": "ashby:quicknode",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "ashby:quindar",
+            "status": "ok",
+            "postings": 15
+          },
+          {
+            "board": "ashby:radar",
+            "status": "ok",
+            "postings": 17
+          },
+          {
+            "board": "ashby:railway",
+            "status": "ok",
+            "postings": 7
+          },
+          {
+            "board": "ashby:ramp",
+            "status": "ok",
+            "postings": 178
+          },
+          {
+            "board": "ashby:redis",
+            "status": "ok",
+            "postings": 25
+          },
+          {
+            "board": "ashby:render",
+            "status": "ok",
+            "postings": 48
+          },
+          {
+            "board": "ashby:replit",
+            "status": "ok",
+            "postings": 31
+          },
+          {
+            "board": "ashby:rescale",
+            "status": "ok",
+            "postings": 22
+          },
+          {
+            "board": "ashby:resend",
+            "status": "ok",
+            "postings": 15
+          },
+          {
+            "board": "ashby:revenuecat",
+            "status": "ok",
+            "postings": 7
+          },
+          {
+            "board": "ashby:rho",
+            "status": "ok",
+            "postings": 43
+          },
+          {
+            "board": "ashby:rillet",
+            "status": "ok",
+            "postings": 46
+          },
+          {
+            "board": "ashby:roboflow",
+            "status": "ok",
+            "postings": 38
+          },
+          {
+            "board": "ashby:runway",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "ashby:safe",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "ashby:salient",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "ashby:sanity",
+            "status": "ok",
+            "postings": 35
+          },
+          {
+            "board": "ashby:sardine",
+            "status": "ok",
+            "postings": 36
+          },
+          {
+            "board": "ashby:saronic",
+            "status": "ok",
+            "postings": 347
+          },
+          {
+            "board": "ashby:secureframe",
+            "status": "ok",
+            "postings": 12
+          },
+          {
+            "board": "ashby:sentry",
+            "status": "ok",
+            "postings": 32
+          },
+          {
+            "board": "ashby:servicetitan",
+            "status": "ok",
+            "postings": 76
+          },
+          {
+            "board": "ashby:sierra",
+            "status": "ok",
+            "postings": 195
+          },
+          {
+            "board": "ashby:sift",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "ashby:skydio",
+            "status": "ok",
+            "postings": 197
+          },
+          {
+            "board": "ashby:snowflake",
+            "status": "ok",
+            "postings": 396
+          },
+          {
+            "board": "ashby:snyk",
+            "status": "ok",
+            "postings": 38
+          },
+          {
+            "board": "ashby:socure",
+            "status": "ok",
+            "postings": 68
+          },
+          {
+            "board": "ashby:sonder",
+            "status": "ok",
+            "postings": 4
+          },
+          {
+            "board": "ashby:sophos",
+            "status": "ok",
+            "postings": 103
+          },
+          {
+            "board": "ashby:stellar",
+            "status": "ok",
+            "postings": 16
+          },
+          {
+            "board": "ashby:stepful",
+            "status": "ok",
+            "postings": 33
+          },
+          {
+            "board": "ashby:substack",
+            "status": "ok",
+            "postings": 22
+          },
+          {
+            "board": "ashby:suno",
+            "status": "ok",
+            "postings": 44
+          },
+          {
+            "board": "ashby:supabase",
+            "status": "ok",
+            "postings": 77
+          },
+          {
+            "board": "ashby:surfshark",
+            "status": "ok",
+            "postings": 29
+          },
+          {
+            "board": "ashby:surge-ai",
+            "status": "ok",
+            "postings": 35
+          },
+          {
+            "board": "ashby:synthesia",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "ashby:taktile",
+            "status": "ok",
+            "postings": 46
+          },
+          {
+            "board": "ashby:talkiatry",
+            "status": "ok",
+            "postings": 185
+          },
+          {
+            "board": "ashby:tavus",
+            "status": "ok",
+            "postings": 19
+          },
+          {
+            "board": "ashby:temporal",
+            "status": "ok",
+            "postings": 98
+          },
+          {
+            "board": "ashby:tennr",
+            "status": "ok",
+            "postings": 29
+          },
+          {
+            "board": "ashby:thinkingmachines",
+            "status": "ok",
+            "postings": 54
+          },
+          {
+            "board": "ashby:thoughtworks",
+            "status": "ok",
+            "postings": 45
+          },
+          {
+            "board": "ashby:thumbtack",
+            "status": "ok",
+            "postings": 32
+          },
+          {
+            "board": "ashby:trainline",
+            "status": "ok",
+            "postings": 29
+          },
+          {
+            "board": "ashby:trm-labs",
+            "status": "ok",
+            "postings": 81
+          },
+          {
+            "board": "ashby:uniswap",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "ashby:unit",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "ashby:upgrade",
+            "status": "ok",
+            "postings": 26
+          },
+          {
+            "board": "ashby:vanta",
+            "status": "ok",
+            "postings": 37
+          },
+          {
+            "board": "ashby:vetcove",
+            "status": "ok",
+            "postings": 28
+          },
+          {
+            "board": "ashby:vitally",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "ashby:voize",
+            "status": "ok",
+            "postings": 22
+          },
+          {
+            "board": "ashby:weaviate",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "ashby:webflow",
+            "status": "ok",
+            "postings": 17
+          },
+          {
+            "board": "ashby:whoop",
+            "status": "ok",
+            "postings": 70
+          },
+          {
+            "board": "ashby:wistia",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "ashby:wonderly",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "ashby:workos",
+            "status": "ok",
+            "postings": 29
+          },
+          {
+            "board": "ashby:writer",
+            "status": "ok",
+            "postings": 46
+          },
+          {
+            "board": "ashby:xero",
+            "status": "ok",
+            "postings": 117
+          },
+          {
+            "board": "ashby:zapier",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "ashby:zip",
+            "status": "ok",
+            "postings": 112
+          },
+          {
+            "board": "greenhouse:6sense",
+            "status": "ok",
+            "postings": 32
+          },
+          {
+            "board": "greenhouse:adyen",
+            "status": "ok",
+            "postings": 197
+          },
+          {
+            "board": "greenhouse:affirm",
+            "status": "ok",
+            "postings": 199
+          },
+          {
+            "board": "greenhouse:airbnb",
+            "status": "ok",
+            "postings": 198
+          },
+          {
+            "board": "greenhouse:airtable",
+            "status": "ok",
+            "postings": 10
+          },
+          {
+            "board": "greenhouse:algolia",
+            "status": "ok",
+            "postings": 22
+          },
+          {
+            "board": "greenhouse:alloy",
+            "status": "ok",
+            "postings": 28
+          },
+          {
+            "board": "greenhouse:alpaca",
+            "status": "ok",
+            "postings": 72
+          },
+          {
+            "board": "greenhouse:andurilindustries",
+            "status": "ok",
+            "postings": 2646
+          },
+          {
+            "board": "greenhouse:anthropic",
+            "status": "ok",
+            "postings": 737
+          },
+          {
+            "board": "greenhouse:appsflyer",
+            "status": "ok",
+            "postings": 39
+          },
+          {
+            "board": "greenhouse:archer",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "greenhouse:asana",
+            "status": "ok",
+            "postings": 117
+          },
+          {
+            "board": "greenhouse:assemblyai",
+            "status": "ok",
+            "postings": 22
+          },
+          {
+            "board": "greenhouse:astranis",
+            "status": "ok",
+            "postings": 143
+          },
+          {
+            "board": "greenhouse:attentive",
+            "status": "ok",
+            "postings": 35
+          },
+          {
+            "board": "greenhouse:axiom",
+            "status": "ok",
+            "postings": 18
+          },
+          {
+            "board": "greenhouse:betterhelp",
+            "status": "ok",
+            "postings": 101
+          },
+          {
+            "board": "greenhouse:betterment",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "greenhouse:beyondtrust",
+            "status": "ok",
+            "postings": 33
+          },
+          {
+            "board": "greenhouse:billcom",
+            "status": "ok",
+            "postings": 41
+          },
+          {
+            "board": "greenhouse:bitgo",
+            "status": "ok",
+            "postings": 50
+          },
+          {
+            "board": "greenhouse:bitmovin",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "greenhouse:bitwarden",
+            "status": "ok",
+            "postings": 21
+          },
+          {
+            "board": "greenhouse:blacksky",
+            "status": "ok",
+            "postings": 32
+          },
+          {
+            "board": "greenhouse:blend",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "greenhouse:braze",
+            "status": "ok",
+            "postings": 386
+          },
+          {
+            "board": "greenhouse:brex",
+            "status": "ok",
+            "postings": 283
+          },
+          {
+            "board": "greenhouse:bridgebio",
+            "status": "ok",
+            "postings": 70
+          },
+          {
+            "board": "greenhouse:buzzfeed",
+            "status": "ok",
+            "postings": 10
+          },
+          {
+            "board": "greenhouse:c3iot",
+            "status": "ok",
+            "postings": 90
+          },
+          {
+            "board": "greenhouse:cabify",
+            "status": "ok",
+            "postings": 24
+          },
+          {
+            "board": "greenhouse:calendly",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "greenhouse:calm",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "greenhouse:canonical",
+            "status": "ok",
+            "postings": 319
+          },
+          {
+            "board": "greenhouse:carrotfertility",
+            "status": "ok",
+            "postings": 10
+          },
+          {
+            "board": "greenhouse:carta",
+            "status": "ok",
+            "postings": 60
+          },
+          {
+            "board": "greenhouse:celonis",
+            "status": "ok",
+            "postings": 254
+          },
+          {
+            "board": "greenhouse:checkr",
+            "status": "ok",
+            "postings": 33
+          },
+          {
+            "board": "greenhouse:chime",
+            "status": "ok",
+            "postings": 75
+          },
+          {
+            "board": "greenhouse:cleo",
+            "status": "ok",
+            "postings": 11
+          },
+          {
+            "board": "greenhouse:cloudflare",
+            "status": "ok",
+            "postings": 540
+          },
+          {
+            "board": "greenhouse:cloverhealth",
+            "status": "ok",
+            "postings": 50
+          },
+          {
+            "board": "greenhouse:cockroachlabs",
+            "status": "ok",
+            "postings": 7
+          },
+          {
+            "board": "greenhouse:coinbase",
+            "status": "ok",
+            "postings": 214
+          },
+          {
+            "board": "greenhouse:collibra",
+            "status": "ok",
+            "postings": 20
+          },
+          {
+            "board": "greenhouse:constantcontact",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "greenhouse:contentful",
+            "status": "ok",
+            "postings": 12
+          },
+          {
+            "board": "greenhouse:contentstack",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "greenhouse:coreweave",
+            "status": "ok",
+            "postings": 332
+          },
+          {
+            "board": "greenhouse:cultureamp",
+            "status": "ok",
+            "postings": 24
+          },
+          {
+            "board": "greenhouse:current",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "greenhouse:customerio",
+            "status": "ok",
+            "postings": 12
+          },
+          {
+            "board": "greenhouse:dashlane",
+            "status": "ok",
+            "postings": 20
+          },
+          {
+            "board": "greenhouse:databricks",
+            "status": "ok",
+            "postings": 716
+          },
+          {
+            "board": "greenhouse:datadog",
+            "status": "ok",
+            "postings": 374
+          },
+          {
+            "board": "greenhouse:descript",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "greenhouse:dialpad",
+            "status": "ok",
+            "postings": 15
+          },
+          {
+            "board": "greenhouse:discord",
+            "status": "ok",
+            "postings": 27
+          },
+          {
+            "board": "greenhouse:doximity",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "greenhouse:dremio",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "greenhouse:dropbox",
+            "status": "ok",
+            "postings": 82
+          },
+          {
+            "board": "greenhouse:duolingo",
+            "status": "ok",
+            "postings": 61
+          },
+          {
+            "board": "greenhouse:earnin",
+            "status": "ok",
+            "postings": 31
+          },
+          {
+            "board": "greenhouse:ebanx",
+            "status": "ok",
+            "postings": 49
+          },
+          {
+            "board": "greenhouse:elastic",
+            "status": "ok",
+            "postings": 315
+          },
+          {
+            "board": "greenhouse:epicgames",
+            "status": "ok",
+            "postings": 105
+          },
+          {
+            "board": "greenhouse:eve",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "greenhouse:faire",
+            "status": "ok",
+            "postings": 69
+          },
+          {
+            "board": "greenhouse:fanduel",
+            "status": "ok",
+            "postings": 102
+          },
+          {
+            "board": "greenhouse:fastly",
+            "status": "ok",
+            "postings": 49
+          },
+          {
+            "board": "greenhouse:figma",
+            "status": "ok",
+            "postings": 152
+          },
+          {
+            "board": "greenhouse:fireblocks",
+            "status": "ok",
+            "postings": 36
+          },
+          {
+            "board": "greenhouse:fivetran",
+            "status": "ok",
+            "postings": 170
+          },
+          {
+            "board": "greenhouse:flatironhealth",
+            "status": "ok",
+            "postings": 39
+          },
+          {
+            "board": "greenhouse:flexport",
+            "status": "ok",
+            "postings": 233
+          },
+          {
+            "board": "greenhouse:flix",
+            "status": "ok",
+            "postings": 165
+          },
+          {
+            "board": "greenhouse:formlabs",
+            "status": "ok",
+            "postings": 302
+          },
+          {
+            "board": "greenhouse:forward",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "greenhouse:fourkites",
+            "status": "ok",
+            "postings": 13
+          },
+          {
+            "board": "greenhouse:freenome",
+            "status": "ok",
+            "postings": 29
+          },
+          {
+            "board": "greenhouse:galaxy",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "greenhouse:gemini",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "greenhouse:ginkgobioworks",
+            "status": "ok",
+            "postings": 16
+          },
+          {
+            "board": "greenhouse:gitlab",
+            "status": "ok",
+            "postings": 245
+          },
+          {
+            "board": "greenhouse:givecampus",
+            "status": "ok",
+            "postings": 13
+          },
+          {
+            "board": "greenhouse:glossier",
+            "status": "ok",
+            "postings": 10
+          },
+          {
+            "board": "greenhouse:goatgroup",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "greenhouse:gofundme",
+            "status": "ok",
+            "postings": 31
+          },
+          {
+            "board": "greenhouse:greenhouse",
+            "status": "ok",
+            "postings": 23
+          },
+          {
+            "board": "greenhouse:groww",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "greenhouse:gusto",
+            "status": "ok",
+            "postings": 87
+          },
+          {
+            "board": "greenhouse:hackerrank",
+            "status": "ok",
+            "postings": 30
+          },
+          {
+            "board": "greenhouse:healthverity",
+            "status": "ok",
+            "postings": 13
+          },
+          {
+            "board": "greenhouse:heygen",
+            "status": "ok",
+            "postings": 22
+          },
+          {
+            "board": "greenhouse:hubspotjobs",
+            "status": "ok",
+            "postings": 33
+          },
+          {
+            "board": "greenhouse:huntress",
+            "status": "ok",
+            "postings": 45
+          },
+          {
+            "board": "greenhouse:instacart",
+            "status": "ok",
+            "postings": 67
+          },
+          {
+            "board": "greenhouse:instawork",
+            "status": "ok",
+            "postings": 51
+          },
+          {
+            "board": "greenhouse:intercom",
+            "status": "ok",
+            "postings": 170
+          },
+          {
+            "board": "greenhouse:jetbrains",
+            "status": "ok",
+            "postings": 6
+          },
+          {
+            "board": "greenhouse:justworks",
+            "status": "ok",
+            "postings": 90
+          },
+          {
+            "board": "greenhouse:khanacademy",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "greenhouse:kickstarter",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "greenhouse:klaviyo",
+            "status": "ok",
+            "postings": 113
+          },
+          {
+            "board": "greenhouse:knowbe4",
+            "status": "ok",
+            "postings": 71
+          },
+          {
+            "board": "greenhouse:kodiak",
+            "status": "ok",
+            "postings": 49
+          },
+          {
+            "board": "greenhouse:komodohealth",
+            "status": "ok",
+            "postings": 21
+          },
+          {
+            "board": "greenhouse:labelbox",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "greenhouse:lastpass",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "greenhouse:lattice",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "greenhouse:launchdarkly",
+            "status": "ok",
+            "postings": 29
+          },
+          {
+            "board": "greenhouse:lendingtree",
+            "status": "ok",
+            "postings": 21
+          },
+          {
+            "board": "greenhouse:lightningai",
+            "status": "ok",
+            "postings": 51
+          },
+          {
+            "board": "greenhouse:lithic",
+            "status": "ok",
+            "postings": 12
+          },
+          {
+            "board": "greenhouse:lob",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "greenhouse:lucidmotors",
+            "status": "ok",
+            "postings": 615
+          },
+          {
+            "board": "greenhouse:lucidsoftware",
+            "status": "ok",
+            "postings": 15
+          },
+          {
+            "board": "greenhouse:lyft",
+            "status": "ok",
+            "postings": 152
+          },
+          {
+            "board": "greenhouse:markforged",
+            "status": "ok",
+            "postings": 4
+          },
+          {
+            "board": "greenhouse:mavenclinic",
+            "status": "ok",
+            "postings": 33
+          },
+          {
+            "board": "greenhouse:mercury",
+            "status": "ok",
+            "postings": 54
+          },
+          {
+            "board": "greenhouse:mirakl",
+            "status": "ok",
+            "postings": 19
+          },
+          {
+            "board": "greenhouse:mixpanel",
+            "status": "ok",
+            "postings": 42
+          },
+          {
+            "board": "greenhouse:mongodb",
+            "status": "ok",
+            "postings": 441
+          },
+          {
+            "board": "greenhouse:monzo",
+            "status": "ok",
+            "postings": 62
+          },
+          {
+            "board": "greenhouse:motive",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "greenhouse:n26",
+            "status": "ok",
+            "postings": 16
+          },
+          {
+            "board": "greenhouse:nabis",
+            "status": "ok",
+            "postings": 12
+          },
+          {
+            "board": "greenhouse:natera",
+            "status": "ok",
+            "postings": 207
+          },
+          {
+            "board": "greenhouse:neo4j",
+            "status": "ok",
+            "postings": 54
+          },
+          {
+            "board": "greenhouse:netlify",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "greenhouse:netskope",
+            "status": "ok",
+            "postings": 131
+          },
+          {
+            "board": "greenhouse:newrelic",
+            "status": "ok",
+            "postings": 34
+          },
+          {
+            "board": "greenhouse:nuro",
+            "status": "ok",
+            "postings": 99
+          },
+          {
+            "board": "greenhouse:odeko",
+            "status": "ok",
+            "postings": 32
+          },
+          {
+            "board": "greenhouse:offerup",
+            "status": "ok",
+            "postings": 6
+          },
+          {
+            "board": "greenhouse:okta",
+            "status": "ok",
+            "postings": 312
+          },
+          {
+            "board": "greenhouse:omadahealth",
+            "status": "ok",
+            "postings": 23
+          },
+          {
+            "board": "greenhouse:onemedical",
+            "status": "ok",
+            "postings": 281
+          },
+          {
+            "board": "greenhouse:onetrust",
+            "status": "ok",
+            "postings": 114
+          },
+          {
+            "board": "greenhouse:ophelia",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "greenhouse:oscar",
+            "status": "ok",
+            "postings": 160
+          },
+          {
+            "board": "greenhouse:otter",
+            "status": "ok",
+            "postings": 25
+          },
+          {
+            "board": "greenhouse:otterai",
+            "status": "ok",
+            "postings": 16
+          },
+          {
+            "board": "greenhouse:oura",
+            "status": "ok",
+            "postings": 96
+          },
+          {
+            "board": "greenhouse:pagerduty",
+            "status": "ok",
+            "postings": 47
+          },
+          {
+            "board": "greenhouse:parsleyhealth",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "greenhouse:payoneer",
+            "status": "ok",
+            "postings": 105
+          },
+          {
+            "board": "greenhouse:pelago",
+            "status": "ok",
+            "postings": 11
+          },
+          {
+            "board": "greenhouse:peloton",
+            "status": "ok",
+            "postings": 56
+          },
+          {
+            "board": "greenhouse:pendo",
+            "status": "ok",
+            "postings": 21
+          },
+          {
+            "board": "greenhouse:picnicai",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "greenhouse:pingidentity",
+            "status": "ok",
+            "postings": 62
+          },
+          {
+            "board": "greenhouse:pinterest",
+            "status": "ok",
+            "postings": 135
+          },
+          {
+            "board": "greenhouse:planetlabs",
+            "status": "ok",
+            "postings": 122
+          },
+          {
+            "board": "greenhouse:planetscale",
+            "status": "ok",
+            "postings": 6
+          },
+          {
+            "board": "greenhouse:postscript",
+            "status": "ok",
+            "postings": 6
+          },
+          {
+            "board": "greenhouse:prodigal",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "greenhouse:project44",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "greenhouse:prolific",
+            "status": "ok",
+            "postings": 37
+          },
+          {
+            "board": "greenhouse:proton",
+            "status": "ok",
+            "postings": 41
+          },
+          {
+            "board": "greenhouse:public",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "greenhouse:purestorage",
+            "status": "ok",
+            "postings": 456
+          },
+          {
+            "board": "greenhouse:qventus",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "greenhouse:recidiviz",
+            "status": "ok",
+            "postings": 12
+          },
+          {
+            "board": "greenhouse:recursionpharmaceuticals",
+            "status": "ok",
+            "postings": 26
+          },
+          {
+            "board": "greenhouse:reddit",
+            "status": "ok",
+            "postings": 170
+          },
+          {
+            "board": "greenhouse:relativity",
+            "status": "ok",
+            "postings": 342
+          },
+          {
+            "board": "greenhouse:remote",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "greenhouse:riotgames",
+            "status": "ok",
+            "postings": 189
+          },
+          {
+            "board": "greenhouse:ripple",
+            "status": "ok",
+            "postings": 97
+          },
+          {
+            "board": "greenhouse:robinhood",
+            "status": "ok",
+            "postings": 218
+          },
+          {
+            "board": "greenhouse:roblox",
+            "status": "ok",
+            "postings": 254
+          },
+          {
+            "board": "greenhouse:rocketlab",
+            "status": "ok",
+            "postings": 583
+          },
+          {
+            "board": "greenhouse:roku",
+            "status": "ok",
+            "postings": 93
+          },
+          {
+            "board": "greenhouse:rubrik",
+            "status": "ok",
+            "postings": 233
+          },
+          {
+            "board": "greenhouse:salesloft",
+            "status": "ok",
+            "postings": 18
+          },
+          {
+            "board": "greenhouse:samsara",
+            "status": "ok",
+            "postings": 321
+          },
+          {
+            "board": "greenhouse:scaleai",
+            "status": "ok",
+            "postings": 151
+          },
+          {
+            "board": "greenhouse:scopely",
+            "status": "ok",
+            "postings": 159
+          },
+          {
+            "board": "greenhouse:seatgeek",
+            "status": "ok",
+            "postings": 34
+          },
+          {
+            "board": "greenhouse:sendbird",
+            "status": "ok",
+            "postings": 4
+          },
+          {
+            "board": "greenhouse:sezzle",
+            "status": "ok",
+            "postings": 126
+          },
+          {
+            "board": "greenhouse:showpad",
+            "status": "ok",
+            "postings": 23
+          },
+          {
+            "board": "greenhouse:singlestore",
+            "status": "ok",
+            "postings": 35
+          },
+          {
+            "board": "greenhouse:smartsheet",
+            "status": "ok",
+            "postings": 77
+          },
+          {
+            "board": "greenhouse:snorkelai",
+            "status": "ok",
+            "postings": 40
+          },
+          {
+            "board": "greenhouse:sofi",
+            "status": "ok",
+            "postings": 70
+          },
+          {
+            "board": "greenhouse:solarisbank",
+            "status": "ok",
+            "postings": 15
+          },
+          {
+            "board": "greenhouse:solarwinds",
+            "status": "ok",
+            "postings": 75
+          },
+          {
+            "board": "greenhouse:spaceX",
+            "status": "ok",
+            "postings": 3616
+          },
+          {
+            "board": "greenhouse:speechify",
+            "status": "ok",
+            "postings": 246
+          },
+          {
+            "board": "greenhouse:spire",
+            "status": "ok",
+            "postings": 13
+          },
+          {
+            "board": "greenhouse:squarespace",
+            "status": "ok",
+            "postings": 28
+          },
+          {
+            "board": "greenhouse:stabilityai",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "greenhouse:starburst",
+            "status": "ok",
+            "postings": 29
+          },
+          {
+            "board": "greenhouse:stockx",
+            "status": "ok",
+            "postings": 13
+          },
+          {
+            "board": "greenhouse:storyblok",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "greenhouse:stripe",
+            "status": "ok",
+            "postings": 721
+          },
+          {
+            "board": "greenhouse:sumologic",
+            "status": "ok",
+            "postings": 26
+          },
+          {
+            "board": "greenhouse:sumup",
+            "status": "ok",
+            "postings": 311
+          },
+          {
+            "board": "greenhouse:taboola",
+            "status": "ok",
+            "postings": 29
+          },
+          {
+            "board": "greenhouse:tailscale",
+            "status": "ok",
+            "postings": 102
+          },
+          {
+            "board": "greenhouse:talkspace",
+            "status": "ok",
+            "postings": 24
+          },
+          {
+            "board": "greenhouse:taskrabbit",
+            "status": "ok",
+            "postings": 15
+          },
+          {
+            "board": "greenhouse:taxbit",
+            "status": "ok",
+            "postings": 6
+          },
+          {
+            "board": "greenhouse:tempo",
+            "status": "ok",
+            "postings": 4
+          },
+          {
+            "board": "greenhouse:tines",
+            "status": "ok",
+            "postings": 30
+          },
+          {
+            "board": "greenhouse:toast",
+            "status": "ok",
+            "postings": 305
+          },
+          {
+            "board": "greenhouse:togetherai",
+            "status": "ok",
+            "postings": 81
+          },
+          {
+            "board": "greenhouse:torq",
+            "status": "ok",
+            "postings": 39
+          },
+          {
+            "board": "greenhouse:tripadvisor",
+            "status": "ok",
+            "postings": 25
+          },
+          {
+            "board": "greenhouse:turing",
+            "status": "ok",
+            "postings": 31
+          },
+          {
+            "board": "greenhouse:twilio",
+            "status": "ok",
+            "postings": 111
+          },
+          {
+            "board": "greenhouse:twistbioscience",
+            "status": "ok",
+            "postings": 67
+          },
+          {
+            "board": "greenhouse:twitch",
+            "status": "ok",
+            "postings": 46
+          },
+          {
+            "board": "greenhouse:udacity",
+            "status": "ok",
+            "postings": 13
+          },
+          {
+            "board": "greenhouse:upstart",
+            "status": "ok",
+            "postings": 55
+          },
+          {
+            "board": "greenhouse:upwork",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "greenhouse:vast",
+            "status": "ok",
+            "postings": 205
+          },
+          {
+            "board": "greenhouse:veracode",
+            "status": "ok",
+            "postings": 12
+          },
+          {
+            "board": "greenhouse:vercel",
+            "status": "ok",
+            "postings": 81
+          },
+          {
+            "board": "greenhouse:verkada",
+            "status": "ok",
+            "postings": 364
+          },
+          {
+            "board": "greenhouse:voxmedia",
+            "status": "ok",
+            "postings": 23
+          },
+          {
+            "board": "greenhouse:waymo",
+            "status": "ok",
+            "postings": 302
+          },
+          {
+            "board": "greenhouse:wing",
+            "status": "ok",
+            "postings": 43
+          },
+          {
+            "board": "greenhouse:wise",
+            "status": "ok",
+            "postings": 18
+          },
+          {
+            "board": "greenhouse:wolt",
+            "status": "ok",
+            "postings": 187
+          },
+          {
+            "board": "greenhouse:wrike",
+            "status": "ok",
+            "postings": 59
+          },
+          {
+            "board": "greenhouse:xendit",
+            "status": "ok",
+            "postings": 17
+          },
+          {
+            "board": "greenhouse:yugabyte",
+            "status": "ok",
+            "postings": 21
+          },
+          {
+            "board": "greenhouse:ziprecruiter",
+            "status": "ok",
+            "postings": 38
+          },
+          {
+            "board": "greenhouse:zoominfo",
+            "status": "ok",
+            "postings": 76
+          },
+          {
+            "board": "greenhouse:zscaler",
+            "status": "ok",
+            "postings": 315
+          },
+          {
+            "board": "greenhouse:zuora",
+            "status": "ok",
+            "postings": 42
+          },
+          {
+            "board": "lever:15five",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "lever:activecampaign",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "lever:anchorage",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "lever:angellist",
+            "status": "ok",
+            "postings": 31
+          },
+          {
+            "board": "lever:arcadia",
+            "status": "ok",
+            "postings": 12
+          },
+          {
+            "board": "lever:binance",
+            "status": "ok",
+            "postings": 4
+          },
+          {
+            "board": "lever:blablacar",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "lever:brevo",
+            "status": "ok",
+            "postings": 12
+          },
+          {
+            "board": "lever:brilliant",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "lever:ciandt",
+            "status": "ok",
+            "postings": 65
+          },
+          {
+            "board": "lever:contentsquare",
+            "status": "ok",
+            "postings": 18
+          },
+          {
+            "board": "lever:coupa",
+            "status": "ok",
+            "postings": 39
+          },
+          {
+            "board": "lever:entrata",
+            "status": "ok",
+            "postings": 34
+          },
+          {
+            "board": "lever:farfetch",
+            "status": "ok",
+            "postings": 49
+          },
+          {
+            "board": "lever:filevine",
+            "status": "ok",
+            "postings": 70
+          },
+          {
+            "board": "lever:fly",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "lever:gopuff",
+            "status": "ok",
+            "postings": 759
+          },
+          {
+            "board": "lever:gridware",
+            "status": "ok",
+            "postings": 20
+          },
+          {
+            "board": "lever:includedhealth",
+            "status": "ok",
+            "postings": 23
+          },
+          {
+            "board": "lever:jobandtalent",
+            "status": "ok",
+            "postings": 30
+          },
+          {
+            "board": "lever:lyrahealth",
+            "status": "ok",
+            "postings": 424
+          },
+          {
+            "board": "lever:mashgin",
+            "status": "ok",
+            "postings": 8
+          },
+          {
+            "board": "lever:matchgroup",
+            "status": "ok",
+            "postings": 65
+          },
+          {
+            "board": "lever:matillion",
+            "status": "ok",
+            "postings": 10
+          },
+          {
+            "board": "lever:meesho",
+            "status": "ok",
+            "postings": 63
+          },
+          {
+            "board": "lever:metabase",
+            "status": "ok",
+            "postings": 21
+          },
+          {
+            "board": "lever:mindtickle",
+            "status": "ok",
+            "postings": 16
+          },
+          {
+            "board": "lever:moonpay",
+            "status": "ok",
+            "postings": 21
+          },
+          {
+            "board": "lever:nium",
+            "status": "ok",
+            "postings": 41
+          },
+          {
+            "board": "lever:outreach",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "lever:palantir",
+            "status": "ok",
+            "postings": 315
+          },
+          {
+            "board": "lever:people-ai",
+            "status": "ok",
+            "postings": 4
+          },
+          {
+            "board": "lever:quartzy",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "lever:ro",
+            "status": "ok",
+            "postings": 51
+          },
+          {
+            "board": "lever:saviynt",
+            "status": "ok",
+            "postings": 59
+          },
+          {
+            "board": "lever:snappr",
+            "status": "ok",
+            "postings": 17
+          },
+          {
+            "board": "lever:sonarsource",
+            "status": "ok",
+            "postings": 110
+          },
+          {
+            "board": "lever:synthego",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "lever:theathletic",
+            "status": "ok",
+            "postings": 7
+          },
+          {
+            "board": "lever:tinybird",
+            "status": "ok",
+            "postings": 1
+          },
+          {
+            "board": "lever:tovala",
+            "status": "ok",
+            "postings": 15
+          },
+          {
+            "board": "lever:veeva",
+            "status": "ok",
+            "postings": 869
+          },
+          {
+            "board": "lever:vestiairecollective",
+            "status": "ok",
+            "postings": 14
+          },
+          {
+            "board": "lever:waabi",
+            "status": "ok",
+            "postings": 69
+          },
+          {
+            "board": "lever:wattpad",
+            "status": "ok",
+            "postings": 17
+          },
+          {
+            "board": "lever:wealthfront",
+            "status": "ok",
+            "postings": 12
+          },
+          {
+            "board": "lever:zoox",
+            "status": "ok",
+            "postings": 284
+          },
+          {
+            "board": "personio:ottonova",
+            "status": "ok",
+            "postings": 9
+          },
+          {
+            "board": "pinpoint:workwithus",
+            "status": "ok",
+            "postings": 2
+          },
+          {
+            "board": "polymer:practice",
+            "status": "ok",
+            "postings": 3
+          },
+          {
+            "board": "polymer:sellscale",
+            "status": "ok",
+            "postings": 5
+          },
+          {
+            "board": "recruitee:bunq",
+            "status": "ok",
+            "postings": 20
+          },
+          {
+            "board": "teamtailor:career",
+            "status": "ok",
+            "postings": 11
+          }
+        ]
+      },
+      "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration."
+    },
+    "weather": {
+      "file": "weather-2026-12-28.jsonl.gz",
+      "mode": "diff",
+      "fetched_at": "2026-12-28T11:44:20+00:00",
+      "observed_records": 2648,
+      "active_records": 2840,
+      "stored_records": 2648,
+      "changes": {
+        "baseline": 0,
+        "added": 2648,
+        "modified": 0,
+        "removed": 0
+      },
+      "compressed_bytes": 241039,
+      "sha256": "ca5682f8983a30578acf808d4e374bdc6c4e07fa72e45ae39bcbf70bec76ec65",
+      "errors": [],
+      "metadata": {
+        "status": "available",
+        "references": [
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261215/florida/central-florida-storm-warnings-by-zip.csv",
+            "kind": "storm_csv",
+            "bytes": 41139,
+            "modified_at": "2026-12-15T23:19:07-06:00",
+            "sha256": "24f10911f3ad30c8f0511656f85e701afd0b780939282f1166f1b912d4bca1e9",
+            "normalized_records": 99
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261215/florida/florida-all-storm-warnings-by-zip.csv",
+            "kind": "storm_csv",
+            "bytes": 117668,
+            "modified_at": "2026-12-15T23:19:07-06:00",
+            "sha256": "edb75cf21c1d67d3ab84f947a57eec398fbc87dfcfc2cdfe22b961457cb60366",
+            "normalized_records": 282
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261215/florida/tampa-bay-area-storm-warnings-by-zip.csv",
+            "kind": "storm_csv",
+            "bytes": 52789,
+            "modified_at": "2026-12-15T23:19:11-06:00",
+            "sha256": "b6639cc65fed10eeff49482c0d0c5dc0644371f5013b6c7f75740281688d78f6",
+            "normalized_records": 125
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261215/summary.md",
+            "kind": "summary",
+            "bytes": 9194,
+            "modified_at": "2026-12-15T23:20:18-06:00",
+            "sha256": "3695f4b378599643f11958386ba287f3456a57077fcd738157f6b53e12195ce7",
+            "normalized_records": 1
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261215/texas/houston-area-storm-warnings-by-zip.csv",
+            "kind": "storm_csv",
+            "bytes": 35591,
+            "modified_at": "2026-12-15T23:19:07-06:00",
+            "sha256": "0dc155aa74130ab2187934167f48a238d4a5e2df81474187499f84584ee804ff",
+            "normalized_records": 83
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261215/texas/texas-all-storm-warnings-by-zip.csv",
+            "kind": "storm_csv",
+            "bytes": 50469,
+            "modified_at": "2026-12-15T23:19:07-06:00",
+            "sha256": "6fbf7359ae6517e4135049f186e8a9feb7582567299acd7ac84b7c8cdc9f47de",
+            "normalized_records": 118
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223/clean-csv/dfw-hail-dec22-23.csv",
+            "kind": "storm_csv",
+            "bytes": 28176,
+            "modified_at": "2026-12-23T16:33:39-06:00",
+            "sha256": "fa420c752f05df6d583ce896b9717c38263f15946fa9430a20fc85a8b0fd9847",
+            "normalized_records": 91
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223/clean-csv/kc-hail-dec22-23.csv",
+            "kind": "storm_csv",
+            "bytes": 8473,
+            "modified_at": "2026-12-23T16:33:39-06:00",
+            "sha256": "84b22a5c5705f33e18c57568222d37e01ed6adb92eae05a6ba1bbce3ae8d7300",
+            "normalized_records": 26
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223/clean-csv/ozarks-tornado-dec22-23.csv",
+            "kind": "storm_csv",
+            "bytes": 74072,
+            "modified_at": "2026-12-23T16:33:39-06:00",
+            "sha256": "ac94a795666fe9e5ff25e024d098b46dd705f07989c05f77c6f4fdd4cd77107c",
+            "normalized_records": 245
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223/missouri/kansas-city-area-storm-warnings-by-zip.csv",
+            "kind": "storm_csv",
+            "bytes": 11550,
+            "modified_at": "2026-12-23T08:58:38-06:00",
+            "sha256": "f46cc4d6204335a8aa3ef5abd653209beca27a30f314202ecde2072d5c30f342",
+            "normalized_records": 26
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223/missouri/missouri-all-storm-warnings-by-zip.csv",
+            "kind": "storm_csv",
+            "bytes": 126077,
+            "modified_at": "2026-12-23T08:58:38-06:00",
+            "sha256": "7c2414975cfd8ebecad9a41248ebbedc92433b433d9205f2f56856e0b71abcd5",
+            "normalized_records": 300
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223/missouri/springfield-ozarks-storm-warnings-by-zip.csv",
+            "kind": "storm_csv",
+            "bytes": 84663,
+            "modified_at": "2026-12-23T08:58:38-06:00",
+            "sha256": "fe913c4b770f482fd71b952bb7f82074a9f8259e0bbad39f02ac83c3fc52c5ad",
+            "normalized_records": 202
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223/summary.md",
+            "kind": "summary",
+            "bytes": 6353,
+            "modified_at": "2026-12-23T08:58:38-06:00",
+            "sha256": "a1181563d74d88e1d9a111c077903a8ee96d11811ec18bb982481535d8a519c2",
+            "normalized_records": 1
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223/texas/dfw-area-storm-warnings-by-zip.csv",
+            "kind": "storm_csv",
+            "bytes": 44761,
+            "modified_at": "2026-12-23T08:58:38-06:00",
+            "sha256": "b464b3f7a7e037ed5921acf4339df5478369f9d4e24f9262df96d168697318d0",
+            "normalized_records": 105
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223/texas/texas-all-storm-warnings-by-zip.csv",
+            "kind": "storm_csv",
+            "bytes": 127323,
+            "modified_at": "2026-12-23T08:58:38-06:00",
+            "sha256": "6208d63b2e39eb78bc8496fb89dfe6728bf1ff43818a6df9fbc39a661a829a17",
+            "normalized_records": 300
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223-wave2/data/FL.csv",
+            "kind": "storm_csv",
+            "bytes": 139709,
+            "modified_at": "2026-12-23T17:06:02-06:00",
+            "sha256": "ab1415296925f0fdfc1530e854fac00d85938eb1ad770e2c1069da580f8574ce",
+            "normalized_records": 97
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223-wave2/data/GA.csv",
+            "kind": "storm_csv",
+            "bytes": 293193,
+            "modified_at": "2026-12-23T17:06:03-06:00",
+            "sha256": "596963a17d032842cfe9351ad3a92f1403d16bb3d9f0fac1678aed3440b9d7b5",
+            "normalized_records": 204
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223-wave2/data/KS.csv",
+            "kind": "storm_csv",
+            "bytes": 64016,
+            "modified_at": "2026-12-23T17:06:00-06:00",
+            "sha256": "6b8a0c125197e813edd2150de024ee62aefdeee8ea7c75a32952d8b42b2a1cc1",
+            "normalized_records": 44
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223-wave2/data/texas-all-storm-warnings-by-zip.csv",
+            "kind": "storm_csv",
+            "bytes": 127323,
+            "modified_at": "2026-12-23T17:09:11-06:00",
+            "sha256": "6208d63b2e39eb78bc8496fb89dfe6728bf1ff43818a6df9fbc39a661a829a17",
+            "normalized_records": 300
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223-wave2/jasper-newton-county-storm-warnings-dec22-23.csv",
+            "kind": "storm_csv",
+            "bytes": 2757,
+            "modified_at": "2026-12-24T10:19:55-06:00",
+            "sha256": "593489d738b70a32aeafd336db3f89284eb0d59a10e3efb5fb844529437143eb",
+            "normalized_records": 8
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261223-wave2/summary.md",
+            "kind": "summary",
+            "bytes": 1026,
+            "modified_at": "2026-12-23T17:09:14-06:00",
+            "sha256": "2c18af1d630731ab9a32e27a39a53afc6a26206d0f01ce5bdabaa417defe0f7c",
+            "normalized_records": 1
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261224/data/baton-rouge-central-louisiana-dec22-23.csv",
+            "kind": "storm_csv",
+            "bytes": 33354,
+            "modified_at": "2026-12-24T06:58:26-06:00",
+            "sha256": "4845e45fce3952d4a513f6944629df19c72d3d34c71cb7b86661da92c297a815",
+            "normalized_records": 89
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261224/data/eastern-north-carolina-dec23-24.csv",
+            "kind": "storm_csv",
+            "bytes": 4755,
+            "modified_at": "2026-12-24T06:58:27-06:00",
+            "sha256": "d760dbb4766f004e990fa1141c249a0f11ce504542816cfe44613399c12dff2c",
+            "normalized_records": 12
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261224/data/louisiana-all-dec22-23.csv",
+            "kind": "storm_csv",
+            "bytes": 75872,
+            "modified_at": "2026-12-24T06:58:27-06:00",
+            "sha256": "a62454c9f139390b74523832b57b1c81d07aaa6aca8ec2559681795db9cb321c",
+            "normalized_records": 202
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261224/data/south-coastal-georgia-dec23.csv",
+            "kind": "storm_csv",
+            "bytes": 77722,
+            "modified_at": "2026-12-24T06:58:25-06:00",
+            "sha256": "6e5f726da0cf68443443f000b188d3ab01229a3d6d352c88fc3b59911d0042f4",
+            "normalized_records": 210
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261224/data/southeast-louisiana-nola-dec22-23.csv",
+            "kind": "storm_csv",
+            "bytes": 40448,
+            "modified_at": "2026-12-24T06:58:25-06:00",
+            "sha256": "4dcf5588b8ded38fbe2b229c946e47c5d9effcb9622ae8fa4ed42c7cae7c2f2f",
+            "normalized_records": 107
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261224/summary.md",
+            "kind": "summary",
+            "bytes": 4307,
+            "modified_at": "2026-12-24T06:58:27-06:00",
+            "sha256": "4fa7e23cf6b25b24fee487fc1497c978fe3d78f28947e82f4300d273d04e6309",
+            "normalized_records": 1
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261224-3pm/data/space-coast-fl-dec24.csv",
+            "kind": "storm_csv",
+            "bytes": 5250,
+            "modified_at": "2026-12-24T15:07:26-06:00",
+            "sha256": "fc9a6f972093c751da36bae027f169f6f062b9928a438c030dc3f054b69b61ce",
+            "normalized_records": 14
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261224-3pm/data/west-northern-michigan-winter-storm-dec24.csv",
+            "kind": "storm_csv",
+            "bytes": 77499,
+            "modified_at": "2026-12-24T15:07:28-06:00",
+            "sha256": "e6acbde5553cfe8cdca09efa3e0dbdee636a4fea6c27d4e463e064abaf7e8c5a",
+            "normalized_records": 193
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261224-3pm/data/western-central-ny-dec24.csv",
+            "kind": "storm_csv",
+            "bytes": 96980,
+            "modified_at": "2026-12-24T15:07:26-06:00",
+            "sha256": "9d64d2c9fb9859dc1e82e38dd499e718c9022190d47a5cddd6f8067121ae8a7f",
+            "normalized_records": 263
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261224-3pm/summary.md",
+            "kind": "summary",
+            "bytes": 4682,
+            "modified_at": "2026-12-24T15:08:58-06:00",
+            "sha256": "ad76d0e129e44f474711e644899813199be9747acc2bf78a1a50497301bc84ad",
+            "normalized_records": 1
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261227/data/arklatex-storm-warnings-dec26.csv",
+            "kind": "storm_csv",
+            "bytes": 13630,
+            "modified_at": "2026-12-27T12:20:49-06:00",
+            "sha256": "08b99cc03cb0ded6a7ebbd9e50666daf5eb6de19be50bb727f3043d759e57080",
+            "normalized_records": 33
+          },
+          {
+            "path": "/workspace/exposure-20261205/press/poststorm-20261227/summary.md",
+            "kind": "summary",
+            "bytes": 2486,
+            "modified_at": "2026-12-27T12:23:30-06:00",
+            "sha256": "70fd58d8bb17e42964466abb4e0ce3e4477149d8c02be028d68185f54dabe2d8",
+            "normalized_records": 1
+          }
+        ],
+        "unchanged_files_skipped": 0,
+        "network_requests": 0,
+        "note": "Reads existing local storm-watch files only, including earlier dated folders because the archive runs before the morning storm watch."
+      },
+      "limitations": "Weather records reference previously collected public reports; preliminary storm reports may be revised, and coverage depends on the existing storm watch."
+    },
+    "warn": {
+      "file": "warn-2026-12-28.jsonl.gz",
+      "mode": "diff",
+      "fetched_at": "2026-12-28T11:44:24+00:00",
+      "observed_records": 115,
+      "active_records": 115,
+      "stored_records": 0,
+      "changes": {
+        "baseline": 0,
+        "added": 0,
+        "modified": 0,
+        "removed": 0
+      },
+      "compressed_bytes": 20,
+      "sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "errors": [],
+      "metadata": {
+        "cadence": "weekly",
+        "weekday": "Monday",
+        "enabled_states": [
+          "PA",
+          "AL"
+        ],
+        "disabled_states": {
+          "TX": "hold_pending_twc"
+        },
+        "lookback_days": 365,
+        "states": {
+          "PA": {
+            "status": "enabled",
+            "parsed": 328,
+            "retained": 82,
+            "source_url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
+            "attribution": "Pennsylvania Department of Labor & Industry"
+          },
+          "AL": {
+            "status": "enabled",
+            "parsed": 1082,
+            "retained": 33,
+            "source_url": "https://workforce.alabama.gov/documents/warn-list/",
+            "attribution": "Alabama Department of Workforce"
+          },
+          "TX": {
+            "status": "hold_pending_twc",
+            "enabled": false
+          }
+        },
+        "retention": "Historical WARN notices are retained when they leave the source window."
+      },
+      "limitations": "WARN notices cover only reportable layoffs and closures, may be amended or canceled, and do not establish that affected workers are available candidates. Credit the originating state agency; no endorsement is implied. Information only."
+    }
+  },
+  "limitations": "Coverage is limited to the collected public sources and observation dates. Not all companies file Form D. A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
+  "total_http_requests": 574,
+  "request_log": "request_log.json",
+  "run_failures": {},
+  "weekly_warn": {
+    "scheduled": true,
+    "weekday": "Monday",
+    "enabled_states": [
+      "PA",
+      "AL"
+    ],
+    "disabled_states": {
+      "TX": "hold_pending_twc"
+    }
+  },
+  "status": "complete"
+}
