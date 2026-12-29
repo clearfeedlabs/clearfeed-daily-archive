@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build Entity Crosswalk v0. Never automatically merge matches below 0.80."""
+from pathlib import Path
 import json, sqlite3, difflib, os
 from common import *
 
@@ -171,6 +172,17 @@ def run(day):
     assert all(float(r["match_confidence"])>=0.8 for r in rows)
     assert all(0.5<=float(r["match_confidence"])<0.8 for r in review)
 
+    # Form D-to-ATS links are the private Funded & Hiring product (Shaun, Dec 29 2026):
+    # write them only to the private folder, never to the public crosswalk files.
+    def _private_row(r): return bool(r["cik"]) and bool(r["ats_vendor"])
+    def _private_rev(r):
+        kinds={r["left_id"].split(":",1)[0],r["right_id"].split(":",1)[0]}
+        return kinds=={"form_d","ats"}
+    priv=ROOT/"private"/"funded-hiring"  # gitignored;priv.mkdir(parents=True,exist_ok=True)
+    write_csv(priv/f"crosswalk_formd_ats_{day}.csv",[r for r in rows if _private_row(r)],FIELDS)
+    write_csv(priv/f"review_formd_ats_{day}.csv",[r for r in review if _private_rev(r)],REVIEW_FIELDS)
+    rows=[r for r in rows if not _private_row(r)]
+    review=[r for r in review if not _private_rev(r)]
     out=ROOT/"crosswalk";out.mkdir(parents=True,exist_ok=True)
     write_csv(out/"crosswalk_v0.csv",rows,FIELDS)
     write_csv(out/"review_queue.csv",review,REVIEW_FIELDS)
