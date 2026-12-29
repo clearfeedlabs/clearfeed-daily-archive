@@ -1,44 +1,55 @@
 {
   "date": "2026-12-28",
-  "verified_boards": 801,
+  "verified_boards": 1083,
   "unavailable_boards": 0,
   "candidate_companies": 6791,
-  "companies_probed": 1646,
+  "companies_probed": 328,
   "target": 2000,
   "outcomes": {
-    "http_404": 4129,
-    "empty": 26,
-    "verified": 280,
-    "http_502": 1
+    "verified": 282,
+    "http_403": 1,
+    "http_404": 79,
+    "empty": 3,
+    "interrupted_local_deadlock": 1
   },
   "outcomes_by_origin": {
-    "discovery:yc-public-company-list": {
-      "http_404": 3278,
-      "verified": 280,
-      "empty": 25,
-      "http_502": 1
-    },
-    "existing:funded-and-hiring/sample-digest-ny": {
-      "http_404": 192
+    "discovery:storesignal-public-ats-directory": {
+      "verified": 274,
+      "http_403": 1,
+      "http_404": 22,
+      "empty": 3,
+      "interrupted_local_deadlock": 1
     },
     "formations:CO": {
-      "http_404": 90
+      "verified": 2,
+      "http_404": 9
     },
     "formations:CT": {
-      "http_404": 135
+      "verified": 1,
+      "http_404": 9
     },
     "formations:NY": {
-      "http_404": 135
+      "verified": 1,
+      "http_404": 9
     },
     "sec_form_d": {
-      "http_404": 299,
-      "empty": 1
+      "verified": 4,
+      "http_404": 30
     }
   },
-  "http_requests": 4468,
+  "http_requests": 472,
   "rate_limit_stops": [],
-  "batch": "2026-12-28 polite discovery batch: Form D issuers, CO/CT/NY formation sample, and remaining YC public company list",
+  "batch": "2026-12-28 evening polite discovery batch: Form D issuers, CO/CT/NY formation sample, and public career-board directory",
+  "candidate_source": "StoreSignal ATS job boards directory, https://github.com/storesignalhq/ats-job-boards, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
-  "verified_boards_before_batch": 521,
-  "net_new_boards": 280
+  "source_limitations": "Not all companies file Form D. Information only; not investment advice. State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating.",
+  "verified_boards_before_batch": 801,
+  "net_new_boards": 282,
+  "new_boards_by_vendor": {
+    "ashby": 130,
+    "greenhouse": 81,
+    "lever": 63,
+    "pinpoint": 2,
+    "recruitee": 6
+  }
 }
