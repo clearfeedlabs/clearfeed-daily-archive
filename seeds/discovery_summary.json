@@ -1,55 +1,55 @@
 {
-  "alias_dedupe": "pinpoint:lingoda redirected to pinpoint:careersforyou (same board) and was removed as a duplicate. recruitee:centumtns and recruitee:heidelbergcementbenelux redirected to canonical slugs milliades and heidelbergmaterialsbenelux; stored under the canonical slug.",
-  "batch": "2026-12-28 late extra on-demand polite discovery batch: Form D issuers, CO/CT/NY formation sample, and public career-board directory",
-  "candidate_companies": 6791,
-  "candidate_source": "StoreSignal ATS job boards directory, https://github.com/storesignalhq/ats-job-boards, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-  "companies_probed": 359,
   "date": "2026-12-28",
-  "execution": "Single-threaded round robin across vendors (no worker threads) to avoid the earlier local lock deadlock; progress saved after every probe.",
-  "http_requests": 565,
-  "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
-  "net_new_boards": 299,
-  "new_boards_by_vendor": {
-    "ashby": 89,
-    "greenhouse": 69,
-    "lever": 57,
-    "pinpoint": 38,
-    "recruitee": 46
-  },
+  "verified_boards": 2142,
+  "unavailable_boards": 0,
+  "candidate_companies": 6791,
+  "companies_probed": 1125,
+  "target": 2000,
   "outcomes": {
-    "duplicate_company": 1,
-    "duplicate_redirect_alias": 1,
-    "empty": 5,
+    "verified": 760,
     "http_403": 2,
-    "http_404": 89,
-    "verified": 299
+    "http_404": 793,
+    "empty": 14,
+    "http_422": 3
   },
   "outcomes_by_origin": {
+    "discovery:sec-company-tickers-name-guess": {
+      "http_422": 3,
+      "http_404": 766
+    },
     "discovery:storesignal-public-ats-directory": {
-      "duplicate_company": 1,
-      "duplicate_redirect_alias": 1,
-      "empty": 5,
+      "verified": 559,
       "http_403": 2,
-      "http_404": 32,
-      "verified": 299
+      "http_404": 24,
+      "empty": 10
     },
-    "formations:CO": {
-      "http_404": 9
-    },
-    "formations:CT": {
-      "http_404": 9
-    },
-    "formations:NY": {
-      "http_404": 9
-    },
-    "sec_form_d": {
-      "http_404": 30
+    "discovery:storesignal-public-ats-directory; US signal: SEC company_tickers name match": {
+      "verified": 201,
+      "http_404": 3,
+      "empty": 4
     }
   },
+  "http_requests": 2206,
   "rate_limit_stops": [],
+  "batch": "2026-12-28 night on-demand run to 2,000: public StoreSignal ATS directory, with directory boards matching SEC company_tickers.json names probed first for US coverage, then Ashby/Greenhouse/Lever directory boards, then Recruitee/Pinpoint directory boards for European coverage. SEC ticker name-guess probes (Greenhouse/Ashby/Lever/Polymer) found 0 verified boards in 766 probes and were stopped.",
+  "candidate_source": "StoreSignal ATS job boards directory, https://github.com/storesignalhq/ats-job-boards, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). US signal: SEC company_tickers.json (https://www.sec.gov/files/company_tickers.json), used only to prioritize directory boards; no SEC content stored in the seed.",
+  "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
   "source_limitations": "Not all companies file Form D. Information only; not investment advice. State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating.",
-  "target": 2000,
-  "unavailable_boards": 0,
-  "verified_boards": 1382,
-  "verified_boards_before_batch": 1083
+  "verified_boards_before_batch": 1382,
+  "net_new_boards": 760,
+  "new_boards_by_vendor": {
+    "ashby": 197,
+    "greenhouse": 351,
+    "lever": 66,
+    "pinpoint": 72,
+    "recruitee": 74
+  },
+  "region_split_new_boards": {
+    "method": "Plurality of posting locations returned by each board's public ATS API; ties that include US count as US.",
+    "US": 497,
+    "EU": 166,
+    "other": 81,
+    "unknown": 16
+  },
+  "alias_dedupe": "Redirect aliases stored under the canonical slug: recruitee internetwerving -> easyrecruit, pinpoint epuki -> ttep, recruitee maxduboisconsultant -> mdcrecrutement (plus earlier heidelbergcementbenelux -> heidelbergmaterialsbenelux and centumtns -> milliades)."
 }
