@@ -10897,7 +10897,7 @@
     }
   },
   "limitations": "Coverage is limited to the collected public sources and observation dates. Not all companies file Form D. A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
-  "total_http_requests": 3508,
+  "total_http_requests": 4097,
   "request_log": "request_log.json.gz",
   "run_failures": {},
   "weekly_warn": {
@@ -10912,5 +10912,5 @@
     }
   },
   "status": "complete",
-  "request_log_sha256": "7a745c52a4137f6f80cce4c701c52c5bbed1f1e6ce8fd37c558603a96f53084b"
+  "request_log_sha256": "087291ca5c2e6d9f866a38362c0381f365faf148dc1e7035f05ea0e63e966512"
 }
