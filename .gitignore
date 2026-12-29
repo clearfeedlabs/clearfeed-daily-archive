@@ -10,3 +10,12 @@ crosswalk/*.sqlite
 *.pem
 *.key
 secrets/
+# Keep private join outputs out of this repository
+crosswalk/formd_ats_match*
+*formd_ats_match*
+*form_d_ats_match*
+*formd-ats-match*
+*funded_hiring*
+*funded-hiring*
+*funded_and_hiring*
+private/
