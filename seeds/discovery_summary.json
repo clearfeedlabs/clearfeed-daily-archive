@@ -1,55 +1,84 @@
 {
-  "date": "2026-12-28",
-  "verified_boards": 2142,
+  "date": "2026-12-29",
+  "verified_boards": 2442,
   "unavailable_boards": 0,
   "candidate_companies": 6791,
-  "companies_probed": 1125,
-  "target": 2000,
+  "companies_probed": 321,
   "outcomes": {
-    "verified": 760,
-    "http_403": 2,
-    "http_404": 793,
-    "empty": 14,
-    "http_422": 3
+    "verified": 300,
+    "empty": 8,
+    "http_404": 8,
+    "robots_disallowed": 3,
+    "duplicate_redirect_alias": 1,
+    "http_503": 1
   },
   "outcomes_by_origin": {
-    "discovery:sec-company-tickers-name-guess": {
-      "http_422": 3,
-      "http_404": 766
-    },
     "discovery:storesignal-public-ats-directory": {
-      "verified": 559,
-      "http_403": 2,
-      "http_404": 24,
-      "empty": 10
+      "empty": 3,
+      "verified": 225,
+      "robots_disallowed": 3,
+      "duplicate_redirect_alias": 1,
+      "http_404": 3,
+      "http_503": 1
     },
     "discovery:storesignal-public-ats-directory; US signal: SEC company_tickers name match": {
-      "verified": 201,
-      "http_404": 3,
-      "empty": 4
+      "verified": 1
+    },
+    "discovery:storesignal-public-ats-directory; US signal: YC public company list": {
+      "verified": 74,
+      "http_404": 5,
+      "empty": 5
     }
   },
-  "http_requests": 2206,
-  "rate_limit_stops": [],
-  "batch": "2026-12-28 night on-demand run to 2,000: public StoreSignal ATS directory, with directory boards matching SEC company_tickers.json names probed first for US coverage, then Ashby/Greenhouse/Lever directory boards, then Recruitee/Pinpoint directory boards for European coverage. SEC ticker name-guess probes (Greenhouse/Ashby/Lever/Polymer) found 0 verified boards in 766 probes and were stopped.",
-  "candidate_source": "StoreSignal ATS job boards directory, https://github.com/storesignalhq/ats-job-boards, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). US signal: SEC company_tickers.json (https://www.sec.gov/files/company_tickers.json), used only to prioritize directory boards; no SEC content stored in the seed.",
+  "http_requests": 567,
+  "rate_limit_stops": [
+    {
+      "status": 503,
+      "url": "https://smedleygroup.recruitee.com/api/offers/",
+      "host": "smedleygroup.recruitee.com",
+      "at": "2026-12-29T15:03:37+00:00"
+    }
+  ],
+  "batch": "2026-12-29 morning sequential polite discovery batch: public StoreSignal ATS directory, alternating US-oriented and European vendors; US prioritization used public SEC company names, state formations, and the public YC company list.",
+  "candidate_source": "StoreSignal ATS job boards directory, https://github.com/storesignalhq/ats-job-boards, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
   "source_limitations": "Not all companies file Form D. Information only; not investment advice. State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating.",
-  "verified_boards_before_batch": 1382,
-  "net_new_boards": 760,
+  "verified_boards_before_batch": 2142,
+  "net_new_boards": 300,
   "new_boards_by_vendor": {
-    "ashby": 197,
-    "greenhouse": 351,
-    "lever": 66,
-    "pinpoint": 72,
-    "recruitee": 74
+    "ashby": 84,
+    "greenhouse": 78,
+    "personio": 43,
+    "pinpoint": 19,
+    "recruitee": 36,
+    "teamtailor": 40
   },
   "region_split_new_boards": {
-    "method": "Plurality of posting locations returned by each board's public ATS API; ties that include US count as US.",
-    "US": 497,
-    "EU": 166,
-    "other": 81,
-    "unknown": 16
+    "method": "Plurality of posting locations returned by each board's public ATS API; ties that include US count as US. EU includes other European countries, as in previous runs.",
+    "US": 127,
+    "EU": 137,
+    "other": 30,
+    "unknown": 6
   },
-  "alias_dedupe": "Redirect aliases stored under the canonical slug: recruitee internetwerving -> easyrecruit, pinpoint epuki -> ttep, recruitee maxduboisconsultant -> mdcrecrutement (plus earlier heidelbergcementbenelux -> heidelbergmaterialsbenelux and centumtns -> milliades)."
+  "remaining_eligible_directory_candidates": {
+    "greenhouse": 4649,
+    "ashby": 2507,
+    "lever": 0,
+    "polymer": 0,
+    "recruitee": 1945,
+    "pinpoint": 3,
+    "personio": 2922,
+    "teamtailor": 2109
+  },
+  "batch_target_new_boards": 300,
+  "capacity_note": "2,000 verified boards is a milestone, not a cap.",
+  "region_split_all_boards": {
+    "US": 1564,
+    "EU": 558,
+    "other": 242,
+    "unknown": 78
+  },
+  "region_file": "seeds/ats_board_regions.csv",
+  "http_requests_robots": 169,
+  "alias_dedupe": "Redirect aliases resolved: recruitee foodlabs -> jobsatlanticvc stored under the canonical slug; pinpoint priceofoil -> oilchange skipped because oilchange already existed."
 }
