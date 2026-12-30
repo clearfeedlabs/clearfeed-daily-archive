@@ -1,81 +1,74 @@
 {
-  "date": "2026-12-29",
-  "verified_boards": 3112,
+  "date": "2026-12-30",
+  "verified_boards": 3412,
   "unavailable_boards": 0,
   "candidate_companies": 6791,
-  "companies_probed": 378,
+  "companies_probed": 312,
   "outcomes": {
-    "verified": 370,
+    "verified": 300,
     "http_404": 3,
-    "robots_disallowed": 2,
-    "empty": 2,
-    "http_503": 1
+    "empty": 7,
+    "robots_disallowed": 2
   },
   "outcomes_by_origin": {
     "discovery:storesignal-public-ats-directory": {
-      "verified": 370,
+      "verified": 299,
       "http_404": 3,
-      "robots_disallowed": 2,
-      "empty": 2,
-      "http_503": 1
+      "empty": 7,
+      "robots_disallowed": 2
+    },
+    "discovery:storesignal-public-ats-directory; US signal: YC public company list": {
+      "verified": 1
     }
   },
-  "http_requests": 676,
-  "rate_limit_stops": [
-    {
-      "status": 503,
-      "url": "https://dlg.recruitee.com/api/offers/",
-      "host": "dlg.recruitee.com",
-      "at": "2026-12-30T01:05:47+00:00"
-    }
-  ],
-  "batch": "2026-12-29 evening sequential polite discovery batch: public StoreSignal ATS directory, alternating US-oriented and European vendors; US prioritization used public SEC company names, state formations, and the public YC company list. Supplemental probes included Recruitee after a local test had incorrectly blocked it; Recruitee was stopped following a real HTTP 503, and further Personio and Teamtailor boards restored regional balance.",
+  "http_requests": 542,
+  "rate_limit_stops": [],
+  "batch": "2026-12-30 morning sequential polite discovery batch: public StoreSignal ATS directory, alternating US-oriented and European vendors; US prioritization used public SEC company names, state formations, and the public YC company list.",
   "candidate_source": "StoreSignal ATS job boards directory, https://github.com/storesignalhq/ats-job-boards, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
   "source_limitations": "Not all companies file Form D. Information only; not investment advice. State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating.",
-  "verified_boards_before_batch": 2742,
-  "net_new_boards": 370,
+  "verified_boards_before_batch": 3112,
+  "net_new_boards": 300,
   "new_boards_by_vendor": {
-    "ashby": 103,
-    "greenhouse": 102,
-    "personio": 83,
-    "recruitee": 2,
-    "teamtailor": 80
+    "ashby": 93,
+    "greenhouse": 93,
+    "personio": 35,
+    "recruitee": 47,
+    "teamtailor": 32
   },
   "region_split_new_boards": {
     "method": "Plurality of posting locations returned by each board's public ATS API; ties that include US count as US. EU includes other European countries, as in previous runs.",
-    "US": 162,
-    "EU": 178,
-    "other": 26,
-    "unknown": 4
+    "US": 129,
+    "EU": 134,
+    "other": 31,
+    "unknown": 6
   },
   "remaining_eligible_directory_candidates": {
-    "greenhouse": 4454,
-    "ashby": 2323,
+    "greenhouse": 4353,
+    "ashby": 2202,
     "lever": 0,
     "polymer": 0,
-    "recruitee": 1881,
+    "recruitee": 1826,
     "pinpoint": 0,
-    "personio": 2797,
-    "teamtailor": 1979
+    "personio": 2754,
+    "teamtailor": 1935
   },
   "batch_target_new_boards": 300,
   "capacity_note": "2,000 verified boards is a milestone, not a cap.",
   "region_split_all_boards": {
-    "US": 1855,
-    "EU": 874,
-    "other": 296,
-    "unknown": 87
+    "US": 1984,
+    "EU": 1008,
+    "other": 327,
+    "unknown": 93
   },
   "region_file": "seeds/ats_board_regions.csv",
-  "http_requests_robots": 198,
-  "alias_dedupe": "No redirect aliases required resolution in this batch.",
-  "supplemental_boards": 70,
+  "http_requests_robots": 138,
+  "alias_dedupe": "Redirect aliases resolved: recruitee beautyholic -> beautyholicgmbh stored under the canonical slug.",
   "robots_redirects_checked_before_data": {
-    "hosts": 26,
+    "hosts": 16,
     "decisions": {
-      "allowed": 24,
-      "disallowed": 2
+      "allowed": 15,
+      "disallowed": 1
     }
   }
 }
