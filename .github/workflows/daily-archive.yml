@@ -1,0 +1,206 @@
+name: Daily Snapshot Archive
+
+on:
+  schedule:
+    # 3:17 AM CST (4:17 AM CDT) — finishes well before Monday ~8:04 AM CT hiring page deploy
+    - cron: '17 9 * * *'
+    # 6:17 AM CST (7:17 AM CDT) — backup run; no-ops if today's snapshot already exists
+    - cron: '17 12 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Run mode (smoke verifies without writing; collect runs the daily archive)'
+        required: true
+        default: 'smoke'
+        type: choice
+        options:
+          - smoke
+          - collect
+      date:
+        description: 'Optional archive date YYYY-MM-DD in America/Chicago (defaults to today)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive-daily
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      TZ: America/Chicago
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Determine archive date and mode
+        id: ctx
+        run: |
+          MODE="${{ inputs.mode || 'collect' }}"
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            MODE="collect"
+          fi
+          DAY="${{ inputs.date }}"
+          if [ -z "$DAY" ]; then
+            DAY="$(TZ=America/Chicago date +%F)"
+          fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "day=$DAY" >> "$GITHUB_OUTPUT"
+          echo "Mode: $MODE | Archive date (CT): $DAY"
+
+      - name: Run offline unit tests
+        run: python3 -B tests/test_archive.py
+
+      - name: Rebuild state from committed snapshots
+        run: python3 -B collectors/restore_state.py
+
+      - name: Smoke verification (no writes)
+        if: steps.ctx.outputs.mode == 'smoke'
+        run: |
+          python3 - <<'EOF'
+          import gzip, hashlib, json
+          from pathlib import Path
+          root = Path(".")
+          days = sorted(p.name for p in (root / "snapshots").iterdir() if p.is_dir() and (p / "manifest.json").exists())
+          assert days, "No snapshots found"
+          latest = days[-1]
+          m = json.loads((root / "snapshots" / latest / "manifest.json").read_text())
+          for src, info in m["sources"].items():
+              fp = root / "snapshots" / latest / info["file"]
+              data = fp.read_bytes()
+              assert len(data) == info["compressed_bytes"], f"{src} size mismatch"
+              assert hashlib.sha256(data).hexdigest() == info["sha256"], f"{src} sha mismatch"
+          ats_state = sum(1 for _ in gzip.open(root / "state" / "ats.jsonl.gz", "rt"))
+          assert ats_state == m["sources"]["ats"]["active_records"], "rebuilt ATS state count mismatch"
+          print(f"SMOKE OK: latest={latest} status={m.get('status')} active_ats_postings={ats_state}")
+          EOF
+          python3 -B collectors/check_commit_safety.py --mode any
+
+      - name: Check if snapshot already exists on origin/main
+        id: exists
+        if: steps.ctx.outputs.mode == 'collect'
+        run: |
+          DAY="${{ steps.ctx.outputs.day }}"
+          git fetch origin main
+          if git cat-file -e "origin/main:snapshots/$DAY/manifest.json" 2>/dev/null; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Snapshot for $DAY already exists on origin/main; skipping."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run daily collectors
+        id: collect
+        if: steps.ctx.outputs.mode == 'collect' && steps.exists.outputs.skip == 'false'
+        run: |
+          DAY="${{ steps.ctx.outputs.day }}"
+          START_TS=$(date +%s)
+          set +e
+          python3 -B collectors/run_daily.py --date "$DAY"
+          RC=$?
+          set -e
+          END_TS=$(date +%s)
+          ELAPSED=$((END_TS - START_TS))
+          echo "elapsed=$ELAPSED" >> "$GITHUB_OUTPUT"
+          echo "run_daily_rc=$RC" >> "$GITHUB_OUTPUT"
+          echo "run_daily exited $RC in ${ELAPSED}s"
+
+          python3 - <<'EOF'
+          import json, os, sys
+          from pathlib import Path
+          day = os.environ["DAY"]
+          mp = Path("snapshots") / day / "manifest.json"
+          if not mp.exists():
+              print("FATAL: manifest.json missing", file=sys.stderr)
+              sys.exit(1)
+          m = json.loads(mp.read_text())
+          ats = m.get("sources", {}).get("ats")
+          if not ats:
+              print("FATAL: ats source missing from manifest", file=sys.stderr)
+              sys.exit(1)
+          meta = ats.get("metadata") or {}
+          attempted = meta.get("boards_attempted") or 0
+          succeeded = meta.get("boards_succeeded") or 0
+          print(f"ATS boards: {succeeded}/{attempted} succeeded; observed={ats.get('observed_records')} stored={ats.get('stored_records')}")
+          if attempted == 0 or succeeded < attempted * 0.9:
+              print("FATAL: >10% ATS board failures; refusing to commit partial snapshot", file=sys.stderr)
+              sys.exit(1)
+          EOF
+        env:
+          DAY: ${{ steps.ctx.outputs.day }}
+
+      - name: Compress request log and run safety checks
+        if: steps.ctx.outputs.mode == 'collect' && steps.exists.outputs.skip == 'false'
+        run: |
+          DAY="${{ steps.ctx.outputs.day }}"
+          python3 -B -c "import sys; sys.path.insert(0, 'collectors'); from common import compress_request_log; print(compress_request_log('$DAY', keep_raw=False))"
+          git config user.name "Clearfeed Labs"
+          git config user.email "hello@clearfeedlabs.com"
+          STAGE_FILES=(
+            "snapshots/$DAY/manifest.json"
+            "snapshots/$DAY/request_log.json.gz"
+            "crosswalk/crosswalk_v0.csv"
+            "crosswalk/review_queue.csv"
+            "crosswalk/summary.json"
+          )
+          for src in ats form_d formations weather warn; do
+            f="snapshots/$DAY/${src}-$DAY.jsonl.gz"
+            if [ -f "$f" ]; then
+              STAGE_FILES+=("$f")
+            fi
+          done
+          git add "${STAGE_FILES[@]}"
+          git add -u indexes/posting_duration_index.json
+          python3 -B collectors/check_commit_safety.py --mode daily --date "$DAY"
+
+      - name: Commit and push with rebase retry (never force push)
+        if: steps.ctx.outputs.mode == 'collect' && steps.exists.outputs.skip == 'false'
+        run: |
+          DAY="${{ steps.ctx.outputs.day }}"
+          git commit -m "Daily snapshot archive ($DAY): ATS diff, Form D, formations, weather, crosswalk"
+          PUSHED=0
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if git cat-file -e "origin/main:snapshots/$DAY/manifest.json" 2>/dev/null; then
+              echo "Another runner already pushed $DAY; aborting without overwriting."
+              exit 0
+            fi
+            git pull --rebase origin main
+            if git push origin main; then
+              PUSHED=1
+              break
+            fi
+            sleep $((attempt * 5))
+          done
+          if [ "$PUSHED" -ne 1 ]; then
+            echo "FATAL: Failed to push after 3 attempts" >&2
+            exit 1
+          fi
+
+      - name: Publish latest release assets
+        if: steps.ctx.outputs.mode == 'collect' && steps.exists.outputs.skip == 'false'
+        run: |
+          DAY="${{ steps.ctx.outputs.day }}"
+          ELAPSED="${{ steps.collect.outputs.elapsed }}"
+          mkdir -p /tmp/latest-assets
+          python3 -B collectors/publish_latest.py --date "$DAY" --out-dir /tmp/latest-assets --runtime-seconds "$ELAPSED"
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest --clobber               /tmp/latest-assets/ats_current.jsonl.gz               /tmp/latest-assets/changes_latest.jsonl.gz               /tmp/latest-assets/status.json
+            gh release edit latest --notes "Latest Clearfeed Labs daily snapshot archive ($DAY). Stable asset URLs updated automatically by GitHub Actions."
+          else
+            gh release create latest               /tmp/latest-assets/ats_current.jsonl.gz               /tmp/latest-assets/changes_latest.jsonl.gz               /tmp/latest-assets/status.json               --title "Latest Snapshot Assets"               --notes "Latest Clearfeed Labs daily snapshot archive ($DAY). Stable asset URLs updated automatically by GitHub Actions."
+          fi
