@@ -1,45 +1,47 @@
 {
   "date": "2026-12-30",
-  "verified_boards_before_batch": 10412,
-  "verified_boards": 11412,
+  "verified_boards_before_batch": 11412,
+  "verified_boards": 12412,
   "net_new_boards": 1000,
   "batch_target_new_boards": 1000,
-  "elapsed_seconds": 1013.7,
+  "elapsed_seconds": 1100.0,
   "outcomes": {
     "verified": 1000,
-    "robots_disallowed": 12,
-    "http_404": 9,
-    "empty": 28,
-    "robots_unverified": 14,
-    "duplicate_company": 1
+    "empty": 50,
+    "robots_disallowed": 13,
+    "robots_unverified": 20,
+    "duplicate_company": 1,
+    "http_404": 7,
+    "network_error": 1,
+    "skipped_target_reached": 3
   },
   "new_boards_by_vendor": {
     "greenhouse": 490,
-    "personio": 183,
+    "personio": 195,
     "recruitee": 167,
-    "teamtailor": 160
+    "teamtailor": 148
   },
   "region_split_new_boards": {
-    "US": 362,
-    "EU": 429,
-    "other": 62,
-    "unknown": 147
+    "US": 372,
+    "EU": 419,
+    "other": 76,
+    "unknown": 133
   },
   "region_split_all_boards": {
-    "US": 4911,
-    "EU": 4654,
-    "other": 887,
-    "unknown": 960
+    "US": 5283,
+    "EU": 5073,
+    "other": 963,
+    "unknown": 1093
   },
   "remaining_eligible_directory_candidates": {
-    "greenhouse": 2248,
+    "greenhouse": 1748,
     "ashby": 0,
     "lever": 0,
     "polymer": 0,
-    "recruitee": 628,
+    "recruitee": 418,
     "pinpoint": 0,
-    "personio": 1205,
-    "teamtailor": 379
+    "personio": 1004,
+    "teamtailor": 181
   },
   "rate_limit_stops": [],
   "batch": "2026-12-30 parallel polite discovery batch (one lane per vendor, US/EU balanced)",
