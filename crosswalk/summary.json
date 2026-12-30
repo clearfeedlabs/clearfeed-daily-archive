@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-29",
-  "input_records": 9873,
+  "date": "2026-12-30",
+  "input_records": 12939,
   "input_by_source": {
     "form_d": 579,
-    "formation": 7152,
-    "ats": 2142
+    "formation": 9248,
+    "ats": 3112
   },
-  "total_entities": 9865,
-  "auto_merged_entities": 8,
-  "merged_edges": 8,
-  "review_queue": 9,
-  "form_d_issuers": 579,
-  "form_d_matched_to_formation": 8,
+  "total_entities": 12929,
+  "auto_merged_entities": 7,
+  "merged_edges": 9,
+  "review_queue": 11,
+  "form_d_issuers": 578,
+  "form_d_matched_to_formation": 7,
   "form_d_matched_to_ats": 0,
-  "form_d_matched_any": 8,
+  "form_d_matched_any": 7,
   "limitations": "Coverage is limited to the collected public sources and observation dates. Not all companies file Form D. A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration."
 }
