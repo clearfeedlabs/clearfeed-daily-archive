@@ -1,48 +1,56 @@
 {
   "date": "2026-12-30",
-  "verified_boards_before_batch": 4412,
-  "verified_boards": 5412,
+  "verified_boards_before_batch": 5412,
+  "verified_boards": 6412,
   "net_new_boards": 1000,
   "batch_target_new_boards": 1000,
-  "elapsed_seconds": 351.6,
+  "elapsed_seconds": 538.4,
   "outcomes": {
-    "robots_disallowed": 4,
     "verified": 1000,
-    "empty": 10,
-    "http_404": 8,
-    "robots_unverified": 2,
-    "skipped_target_reached": 4
+    "http_404": 14,
+    "empty": 13,
+    "robots_unverified": 3,
+    "http_503": 1,
+    "robots_disallowed": 5,
+    "skipped_target_reached": 3
   },
   "new_boards_by_vendor": {
-    "ashby": 327,
-    "greenhouse": 170,
-    "personio": 170,
-    "recruitee": 165,
-    "teamtailor": 168
+    "ashby": 341,
+    "greenhouse": 169,
+    "personio": 218,
+    "recruitee": 63,
+    "teamtailor": 209
   },
   "region_split_new_boards": {
-    "US": 367,
-    "EU": 485,
-    "other": 68,
-    "unknown": 80
+    "US": 380,
+    "EU": 452,
+    "other": 62,
+    "unknown": 106
   },
   "region_split_all_boards": {
-    "US": 2731,
-    "EU": 1954,
-    "other": 455,
-    "unknown": 272
+    "US": 3111,
+    "EU": 2406,
+    "other": 517,
+    "unknown": 378
   },
   "remaining_eligible_directory_candidates": {
-    "greenhouse": 4000,
-    "ashby": 1511,
+    "greenhouse": 3822,
+    "ashby": 1147,
     "lever": 0,
     "polymer": 0,
-    "recruitee": 1597,
+    "recruitee": 1525,
     "pinpoint": 0,
-    "personio": 2355,
-    "teamtailor": 1534
+    "personio": 2134,
+    "teamtailor": 1303
   },
-  "rate_limit_stops": [],
+  "rate_limit_stops": [
+    {
+      "status": 503,
+      "url": "https://sportschuledefcon.recruitee.com/api/offers/",
+      "host": "sportschuledefcon.recruitee.com",
+      "at": "2026-12-30T17:00:15+00:00"
+    }
+  ],
   "batch": "2026-12-30 parallel polite discovery batch (one lane per vendor, US/EU balanced)",
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
   "source_limitations": "Not all companies file Form D. Information only; not investment advice. State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating."
