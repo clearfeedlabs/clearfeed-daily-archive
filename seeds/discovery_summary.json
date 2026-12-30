@@ -1,74 +1,57 @@
 {
   "date": "2026-12-30",
-  "verified_boards": 3412,
-  "unavailable_boards": 0,
-  "candidate_companies": 6791,
-  "companies_probed": 312,
+  "verified_boards_before_batch": 3412,
+  "verified_boards": 4412,
+  "net_new_boards": 1000,
+  "batch_target_new_boards": 1000,
+  "elapsed_seconds": 461.3,
   "outcomes": {
-    "verified": 300,
-    "http_404": 3,
+    "robots_unverified": 3,
+    "verified": 1000,
     "empty": 7,
-    "robots_disallowed": 2
+    "robots_disallowed": 6,
+    "http_404": 16,
+    "http_503": 1,
+    "skipped_target_reached": 2
   },
-  "outcomes_by_origin": {
-    "discovery:storesignal-public-ats-directory": {
-      "verified": 299,
-      "http_404": 3,
-      "empty": 7,
-      "robots_disallowed": 2
-    },
-    "discovery:storesignal-public-ats-directory; US signal: YC public company list": {
-      "verified": 1
-    }
-  },
-  "http_requests": 542,
-  "rate_limit_stops": [],
-  "batch": "2026-12-30 morning sequential polite discovery batch: public StoreSignal ATS directory, alternating US-oriented and European vendors; US prioritization used public SEC company names, state formations, and the public YC company list.",
-  "candidate_source": "StoreSignal ATS job boards directory, https://github.com/storesignalhq/ats-job-boards, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-  "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
-  "source_limitations": "Not all companies file Form D. Information only; not investment advice. State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating.",
-  "verified_boards_before_batch": 3112,
-  "net_new_boards": 300,
   "new_boards_by_vendor": {
-    "ashby": 93,
-    "greenhouse": 93,
-    "personio": 35,
-    "recruitee": 47,
-    "teamtailor": 32
+    "ashby": 340,
+    "greenhouse": 170,
+    "personio": 223,
+    "recruitee": 52,
+    "teamtailor": 215
   },
   "region_split_new_boards": {
-    "method": "Plurality of posting locations returned by each board's public ATS API; ties that include US count as US. EU includes other European countries, as in previous runs.",
-    "US": 129,
-    "EU": 134,
-    "other": 31,
-    "unknown": 6
+    "US": 380,
+    "EU": 461,
+    "other": 60,
+    "unknown": 99
+  },
+  "region_split_all_boards": {
+    "US": 2364,
+    "EU": 1469,
+    "other": 387,
+    "unknown": 192
   },
   "remaining_eligible_directory_candidates": {
-    "greenhouse": 4353,
-    "ashby": 2202,
+    "greenhouse": 4177,
+    "ashby": 1858,
     "lever": 0,
     "polymer": 0,
-    "recruitee": 1826,
+    "recruitee": 1769,
     "pinpoint": 0,
-    "personio": 2754,
-    "teamtailor": 1935
+    "personio": 2529,
+    "teamtailor": 1710
   },
-  "batch_target_new_boards": 300,
-  "capacity_note": "2,000 verified boards is a milestone, not a cap.",
-  "region_split_all_boards": {
-    "US": 1984,
-    "EU": 1008,
-    "other": 327,
-    "unknown": 93
-  },
-  "region_file": "seeds/ats_board_regions.csv",
-  "http_requests_robots": 138,
-  "alias_dedupe": "Redirect aliases resolved: recruitee beautyholic -> beautyholicgmbh stored under the canonical slug.",
-  "robots_redirects_checked_before_data": {
-    "hosts": 16,
-    "decisions": {
-      "allowed": 15,
-      "disallowed": 1
+  "rate_limit_stops": [
+    {
+      "status": 503,
+      "url": "https://dteconsultgmbh.recruitee.com/api/offers/",
+      "host": "dteconsultgmbh.recruitee.com",
+      "at": "2026-12-30T16:43:19+00:00"
     }
-  }
+  ],
+  "batch": "2026-12-30 parallel polite discovery batch (one lane per vendor, US/EU balanced)",
+  "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
+  "source_limitations": "Not all companies file Form D. Information only; not investment advice. State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating."
 }
