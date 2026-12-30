@@ -1,55 +1,47 @@
 {
   "date": "2026-12-30",
-  "verified_boards_before_batch": 8412,
-  "verified_boards": 9412,
+  "verified_boards_before_batch": 9412,
+  "verified_boards": 10412,
   "net_new_boards": 1000,
   "batch_target_new_boards": 1000,
-  "elapsed_seconds": 400.9,
+  "elapsed_seconds": 959.9,
   "outcomes": {
     "verified": 1000,
-    "empty": 71,
-    "robots_unverified": 12,
-    "http_404": 31,
-    "robots_disallowed": 14,
-    "skipped_target_reached": 3
+    "empty": 20,
+    "http_404": 13,
+    "robots_unverified": 5,
+    "robots_disallowed": 7
   },
   "new_boards_by_vendor": {
-    "ashby": 309,
-    "greenhouse": 192,
-    "personio": 187,
-    "recruitee": 141,
-    "teamtailor": 171
+    "ashby": 31,
+    "greenhouse": 459,
+    "personio": 183,
+    "recruitee": 160,
+    "teamtailor": 167
   },
   "region_split_new_boards": {
-    "US": 359,
-    "EU": 428,
-    "other": 82,
-    "unknown": 131
+    "US": 360,
+    "EU": 453,
+    "other": 77,
+    "unknown": 110
   },
   "region_split_all_boards": {
-    "US": 4189,
-    "EU": 3772,
-    "other": 748,
-    "unknown": 703
+    "US": 4549,
+    "EU": 4225,
+    "other": 825,
+    "unknown": 813
   },
   "remaining_eligible_directory_candidates": {
-    "greenhouse": 3238,
-    "ashby": 31,
+    "greenhouse": 2755,
+    "ashby": 0,
     "lever": 0,
     "polymer": 0,
-    "recruitee": 1003,
+    "recruitee": 823,
     "pinpoint": 0,
-    "personio": 1577,
-    "teamtailor": 748
+    "personio": 1391,
+    "teamtailor": 567
   },
-  "rate_limit_stops": [
-    {
-      "status": 503,
-      "url": "https://jobsamericatoday.recruitee.com/robots.txt",
-      "host": "jobsamericatoday.recruitee.com",
-      "at": "2026-12-30T21:57:47+00:00"
-    }
-  ],
+  "rate_limit_stops": [],
   "batch": "2026-12-30 parallel polite discovery batch (one lane per vendor, US/EU balanced)",
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
   "source_limitations": "Not all companies file Form D. Information only; not investment advice. State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating."
