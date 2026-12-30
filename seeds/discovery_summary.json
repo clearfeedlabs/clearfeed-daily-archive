@@ -1,56 +1,48 @@
 {
   "date": "2026-12-30",
-  "verified_boards_before_batch": 3412,
-  "verified_boards": 4412,
+  "verified_boards_before_batch": 4412,
+  "verified_boards": 5412,
   "net_new_boards": 1000,
   "batch_target_new_boards": 1000,
-  "elapsed_seconds": 461.3,
+  "elapsed_seconds": 351.6,
   "outcomes": {
-    "robots_unverified": 3,
+    "robots_disallowed": 4,
     "verified": 1000,
-    "empty": 7,
-    "robots_disallowed": 6,
-    "http_404": 16,
-    "http_503": 1,
-    "skipped_target_reached": 2
+    "empty": 10,
+    "http_404": 8,
+    "robots_unverified": 2,
+    "skipped_target_reached": 4
   },
   "new_boards_by_vendor": {
-    "ashby": 340,
+    "ashby": 327,
     "greenhouse": 170,
-    "personio": 223,
-    "recruitee": 52,
-    "teamtailor": 215
+    "personio": 170,
+    "recruitee": 165,
+    "teamtailor": 168
   },
   "region_split_new_boards": {
-    "US": 380,
-    "EU": 461,
-    "other": 60,
-    "unknown": 99
+    "US": 367,
+    "EU": 485,
+    "other": 68,
+    "unknown": 80
   },
   "region_split_all_boards": {
-    "US": 2364,
-    "EU": 1469,
-    "other": 387,
-    "unknown": 192
+    "US": 2731,
+    "EU": 1954,
+    "other": 455,
+    "unknown": 272
   },
   "remaining_eligible_directory_candidates": {
-    "greenhouse": 4177,
-    "ashby": 1858,
+    "greenhouse": 4000,
+    "ashby": 1511,
     "lever": 0,
     "polymer": 0,
-    "recruitee": 1769,
+    "recruitee": 1597,
     "pinpoint": 0,
-    "personio": 2529,
-    "teamtailor": 1710
+    "personio": 2355,
+    "teamtailor": 1534
   },
-  "rate_limit_stops": [
-    {
-      "status": 503,
-      "url": "https://dteconsultgmbh.recruitee.com/api/offers/",
-      "host": "dteconsultgmbh.recruitee.com",
-      "at": "2026-12-30T16:43:19+00:00"
-    }
-  ],
+  "rate_limit_stops": [],
   "batch": "2026-12-30 parallel polite discovery batch (one lane per vendor, US/EU balanced)",
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
   "source_limitations": "Not all companies file Form D. Information only; not investment advice. State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating."
