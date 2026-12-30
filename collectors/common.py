@@ -130,9 +130,10 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 class Http:
     """Thread-safe and process-safe request logger with per-host throttling."""
-    def __init__(self, day, phase="collection"):
+    def __init__(self, day, phase="collection", total_timeout=None):
         self.day = day
         self.phase = phase
+        self.total_timeout = float(total_timeout if total_timeout is not None else os.environ.get("CLEARFEED_HTTP_TOTAL_TIMEOUT", "60"))
         self.dir = ROOT / "snapshots" / day
         self.dir.mkdir(parents=True, exist_ok=True)
         (ROOT / "state").mkdir(parents=True, exist_ok=True)
@@ -204,12 +205,21 @@ class Http:
             rp = self.robots.get(host)
             delay = None
             if rp is not None:
-                try:
-                    delay = rp.crawl_delay(UA) or rp.crawl_delay("*")
-                except Exception:
-                    delay = None
+                delays = []
+                for ua in (UA, "*"):
+                    try:
+                        cd = rp.crawl_delay(ua)
+                        if cd:
+                            delays.append(float(cd))
+                        rr = rp.request_rate(ua)
+                        if rr and rr.requests:
+                            delays.append(float(rr.seconds) / rr.requests)
+                    except Exception:
+                        pass
+                delay = max(delays) if delays else None
             self._wait(host, delay)
             start = time.time()
+            mono_start = time.monotonic()
             entry = {"requested_at": now(), "source": source, "phase": self.phase, "purpose": purpose,
                      "method": "GET", "url": url, "host": host, "attempt": attempt, "redirect_hop": hop,
                      "user_agent": UA, "status": None, "bytes": 0, "error": None}
@@ -224,7 +234,20 @@ class Http:
                 with resp:
                     entry["status"] = resp.status if hasattr(resp, "status") else resp.code
                     headers = resp.headers
-                    body = resp.read()
+                    if hasattr(resp, "fp") or getattr(resp, "_streamed", False):
+                        chunks = []
+                        while True:
+                            if time.monotonic() - mono_start > self.total_timeout:
+                                raise TimeoutError(f"Total request time exceeded {self.total_timeout:.1f}s")
+                            chunk = resp.read(65536)
+                            if not chunk:
+                                break
+                            chunks.append(chunk)
+                        body = b"".join(chunks)
+                    else:
+                        body = resp.read()
+                        if time.monotonic() - mono_start > self.total_timeout:
+                            raise TimeoutError(f"Total request time exceeded {self.total_timeout:.1f}s")
                     entry["bytes"] = len(body)
                     if headers.get("Content-Encoding", "").lower() == "gzip":
                         body = gzip.decompress(body)
@@ -281,7 +304,12 @@ def finalize_logs(day):
         fcntl.flock(lock, fcntl.LOCK_EX)
         try:
             p = d / "requests.jsonl"
-            existing = read_json(d / "request_log.json", {}).get("requests", [])
+            if (d / "request_log.json").exists():
+                existing = read_json(d / "request_log.json", {}).get("requests", [])
+            elif (d / "request_log.json.gz").exists():
+                existing = json.loads(gzip.decompress((d / "request_log.json.gz").read_bytes())).get("requests", [])
+            else:
+                existing = []
             pending = [json.loads(l) for l in p.read_text().splitlines() if l.strip()] if p.exists() else []
             entries = existing + pending
             for i, e in enumerate(entries, 1):
@@ -389,6 +417,26 @@ def refresh_manifest(day):
     m["request_log"] = "request_log.json"
     write_json(p, m)
     return m
+
+
+def compress_request_log(day, keep_raw=False):
+    logs = finalize_logs(day)
+    d = ROOT / "snapshots" / day
+    raw_path = d / "request_log.json"
+    gz_path = d / "request_log.json.gz"
+    raw_bytes = raw_path.read_bytes()
+    gz_bytes = gzip.compress(raw_bytes, compresslevel=9, mtime=0)
+    atomic_bytes(gz_path, gz_bytes)
+    gz_sha = hashlib.sha256(gz_bytes).hexdigest()
+    mp = d / "manifest.json"
+    m = read_json(mp, {"date": day, "timezone": "America/Chicago", "sources": {}, "limitations": GENERAL_LIMIT})
+    m["total_http_requests"] = logs["total_requests"]
+    m["request_log"] = "request_log.json.gz"
+    m["request_log_sha256"] = gz_sha
+    write_json(mp, m)
+    if not keep_raw and raw_path.exists():
+        raw_path.unlink()
+    return {"raw_bytes": len(raw_bytes), "compressed_bytes": len(gz_bytes), "sha256": gz_sha, "total_requests": logs["total_requests"]}
 
 def parser(description):
     p = argparse.ArgumentParser(description=description)

@@ -78,6 +78,87 @@ class ArchiveTests(unittest.TestCase):
   self.assertEqual(c.normalize_name("Example Holdings, L.P."),"example holdings")
   self.assertEqual(c.normalize_name("Example L.L.C."),"example")
 
+
+
+ def test_parallel_vendor_lanes_and_serialization(self):
+  import threading, time
+  c.write_csv(ats.SEED, [
+   dict(ats_vendor="greenhouse", ats_board_slug="g1", company_name="G1", state="", domain="", host="", seed_origin="test", identity_verified="true", status="verified", last_verified="2026-12-30", open_jobs_count="1"),
+   dict(ats_vendor="greenhouse", ats_board_slug="g2", company_name="G2", state="", domain="", host="", seed_origin="test", identity_verified="true", status="verified", last_verified="2026-12-30", open_jobs_count="1"),
+   dict(ats_vendor="ashby", ats_board_slug="a1", company_name="A1", state="", domain="", host="", seed_origin="test", identity_verified="true", status="verified", last_verified="2026-12-30", open_jobs_count="1"),
+   dict(ats_vendor="ashby", ats_board_slug="a2", company_name="A2", state="", domain="", host="", seed_origin="test", identity_verified="true", status="verified", last_verified="2026-12-30", open_jobs_count="1"),
+  ], ats.SEED_FIELDS)
+  active = {}
+  max_per_vendor = {}
+  max_global = [0]
+  in_flight = [0]
+  lock = threading.Lock()
+  class FakeHttp:
+   def json(self, url, source, check_robots=True):
+    with lock:
+     active[source] = active.get(source, 0) + 1
+     max_per_vendor[source] = max(max_per_vendor.get(source, 0), active[source])
+     in_flight[0] += 1
+     max_global[0] = max(max_global[0], in_flight[0])
+    time.sleep(0.08)
+    with lock:
+     active[source] -= 1
+     in_flight[0] -= 1
+    if source == "ats:greenhouse":
+     return {"jobs": [{"id": url.rsplit("/", 2)[-2], "title": "Engineer", "location": {"name": "Remote"}}]}
+    return {"jobs": [{"id": url.rsplit("/", 1)[-1], "title": "Engineer", "location": "Remote", "isListed": True}]}
+  r = ats.run("2026-12-31", http=FakeHttp())
+  self.assertEqual(r["metadata"]["boards_succeeded"], 4)
+  self.assertEqual(max_per_vendor["ats:greenhouse"], 1)
+  self.assertEqual(max_per_vendor["ats:ashby"], 1)
+  self.assertGreaterEqual(max_global[0], 2)
+
+ def test_hard_total_timeout_and_429_isolation(self):
+  import time, unittest.mock as mock
+  http = c.Http("2026-12-31", total_timeout=0.15)
+  class SlowResp:
+   _streamed = True
+   status = 200
+   headers = {}
+   def __enter__(self): return self
+   def __exit__(self, *a): return False
+   def read(self, n=-1):
+    time.sleep(0.08)
+    return b"x"
+  class FakeOpener:
+   def open(self, req, timeout=30):
+    return SlowResp()
+  with mock.patch.object(c.urllib.request, "build_opener", return_value=FakeOpener()):
+   with mock.patch.object(http, "_wait", return_value=None):
+    with self.assertRaises(c.FetchError) as ctx:
+     http._follow("https://example.recruitee.com/api/offers/", "ats:recruitee", "data", 1, False)
+  self.assertIn("Total request time exceeded", str(ctx.exception))
+
+  # 429 on one vendor blocks that vendor's rate key only
+  http2 = c.Http("2026-12-31")
+  http2.blocked.add("boards-api.greenhouse.io")
+  with self.assertRaises(c.FetchError) as ctx2:
+   http2._follow("https://boards-api.greenhouse.io/v1/boards/x/jobs", "ats:greenhouse", "data", 1, False)
+  self.assertEqual(ctx2.exception.status, 429)
+  self.assertNotIn("api.ashbyhq.com", http2.blocked)
+
+ def test_compress_request_log_and_restore(self):
+  import restore_state
+  d = "2027-01-02"
+  h = c.Http(d)
+  h._log({"requested_at": c.now(), "source": "ats:greenhouse", "phase": "collection", "purpose": "data", "method": "GET", "url": "https://boards-api.greenhouse.io/v1/boards/x/jobs", "host": "boards-api.greenhouse.io", "attempt": 1, "redirect_hop": 0, "user_agent": c.UA, "status": 200, "bytes": 12, "error": None, "duration_ms": 10})
+  info = c.compress_request_log(d, keep_raw=False)
+  self.assertEqual(info["total_requests"], 1)
+  self.assertTrue((c.ROOT / "snapshots" / d / "request_log.json.gz").exists())
+  self.assertFalse((c.ROOT / "snapshots" / d / "request_log.json").exists())
+  m = c.read_json(c.ROOT / "snapshots" / d / "manifest.json")
+  self.assertEqual(m["request_log"], "request_log.json.gz")
+  self.assertEqual(m["request_log_sha256"], info["sha256"])
+  # finalize_logs should read from .json.gz without losing entries
+  logs = c.finalize_logs(d)
+  self.assertEqual(logs["total_requests"], 1)
+  restore_state.main()
+
 from integration_cases import IntegrationTests
 
 if __name__=="__main__":

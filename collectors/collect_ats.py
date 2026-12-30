@@ -239,28 +239,36 @@ def fetch_board(http, b):
         unique[board_id(b)+":"+j["job_id"]]=j
     return unique, identity
 
-def run(day):
-    http=Http(day)
+def run(day, http=None):
+    http=http or Http(day)
     boards=[b for b in read_csv(SEED) if b.get("status")=="verified"]
     if not boards:
         raise RuntimeError("No verified ATS seed boards")
+    by_vendor=defaultdict(list)
+    for b in boards:
+        by_vendor[b["ats_vendor"]].append(b)
+    def run_vendor_lane(vendor_boards):
+        out=[]
+        for b in vendor_boards:
+            try:
+                jobs, identity=fetch_board(http,b)
+                out.append((b,jobs,identity,None))
+            except Exception as e:
+                out.append((b,{}, "",f"{type(e).__name__}: {e}"))
+        return out
     records={}; successful=set(); errors=[]; board_results=[]
-    def work(b):
-        try:
-            jobs, identity=fetch_board(http,b)
-            return b,jobs,identity,None
-        except Exception as e:
-            return b,{}, "",f"{type(e).__name__}: {e}"
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        for b,jobs,identity,error in pool.map(work,boards):
-            bid=board_id(b)
-            if error:
-                errors.append({"board":bid,"error":error})
-            else:
-                successful.add(bid)
-                for eid,f in jobs.items():
-                    records[eid]=(bid,f)
-            board_results.append({"board":bid,"status":"error" if error else "ok","postings":len(jobs)})
+    vendor_groups=[by_vendor[v] for v in sorted(by_vendor)]
+    with ThreadPoolExecutor(max_workers=max(1,len(vendor_groups))) as pool:
+        for lane_out in pool.map(run_vendor_lane,vendor_groups):
+            for b,jobs,identity,error in lane_out:
+                bid=board_id(b)
+                if error:
+                    errors.append({"board":bid,"error":error})
+                else:
+                    successful.add(bid)
+                    for eid,f in jobs.items():
+                        records[eid]=(bid,f)
+                board_results.append({"board":bid,"status":"error" if error else "ok","postings":len(jobs)})
     return save_snapshot(day,"ats",records,ATS_LIMIT,successful_partitions=successful,errors=errors,
         metadata={"boards_attempted":len(boards),"boards_succeeded":len(successful),
                   "boards_with_postings":sum(x["postings"]>0 for x in board_results),"boards":board_results})
