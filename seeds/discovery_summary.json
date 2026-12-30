@@ -1,73 +1,81 @@
 {
   "date": "2026-12-29",
-  "verified_boards": 2742,
+  "verified_boards": 3112,
   "unavailable_boards": 0,
   "candidate_companies": 6791,
-  "companies_probed": 306,
+  "companies_probed": 378,
   "outcomes": {
-    "verified": 300,
+    "verified": 370,
     "http_404": 3,
-    "robots_disallowed": 1,
-    "empty": 2
+    "robots_disallowed": 2,
+    "empty": 2,
+    "http_503": 1
   },
   "outcomes_by_origin": {
     "discovery:storesignal-public-ats-directory": {
-      "verified": 300,
+      "verified": 370,
       "http_404": 3,
-      "robots_disallowed": 1,
-      "empty": 2
+      "robots_disallowed": 2,
+      "empty": 2,
+      "http_503": 1
     }
   },
-  "http_requests": 531,
-  "rate_limit_stops": [],
-  "batch": "2026-12-29 afternoon sequential polite discovery batch: public StoreSignal ATS directory, alternating US-oriented and European vendors; US prioritization used public SEC company names, state formations, and the public YC company list.",
+  "http_requests": 676,
+  "rate_limit_stops": [
+    {
+      "status": 503,
+      "url": "https://dlg.recruitee.com/api/offers/",
+      "host": "dlg.recruitee.com",
+      "at": "2026-12-30T01:05:47+00:00"
+    }
+  ],
+  "batch": "2026-12-29 evening sequential polite discovery batch: public StoreSignal ATS directory, alternating US-oriented and European vendors; US prioritization used public SEC company names, state formations, and the public YC company list. Supplemental probes included Recruitee after a local test had incorrectly blocked it; Recruitee was stopped following a real HTTP 503, and further Personio and Teamtailor boards restored regional balance.",
   "candidate_source": "StoreSignal ATS job boards directory, https://github.com/storesignalhq/ats-job-boards, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
   "source_limitations": "Not all companies file Form D. Information only; not investment advice. State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating.",
-  "verified_boards_before_batch": 2442,
-  "net_new_boards": 300,
+  "verified_boards_before_batch": 2742,
+  "net_new_boards": 370,
   "new_boards_by_vendor": {
-    "ashby": 78,
-    "greenhouse": 80,
-    "personio": 41,
-    "pinpoint": 3,
-    "recruitee": 59,
-    "teamtailor": 39
+    "ashby": 103,
+    "greenhouse": 102,
+    "personio": 83,
+    "recruitee": 2,
+    "teamtailor": 80
   },
   "region_split_new_boards": {
     "method": "Plurality of posting locations returned by each board's public ATS API; ties that include US count as US. EU includes other European countries, as in previous runs.",
-    "US": 129,
-    "EU": 138,
-    "other": 28,
-    "unknown": 5
+    "US": 162,
+    "EU": 178,
+    "other": 26,
+    "unknown": 4
   },
   "remaining_eligible_directory_candidates": {
-    "greenhouse": 4563,
-    "ashby": 2427,
+    "greenhouse": 4454,
+    "ashby": 2323,
     "lever": 0,
     "polymer": 0,
-    "recruitee": 1884,
+    "recruitee": 1881,
     "pinpoint": 0,
-    "personio": 2880,
-    "teamtailor": 2068
+    "personio": 2797,
+    "teamtailor": 1979
   },
   "batch_target_new_boards": 300,
   "capacity_note": "2,000 verified boards is a milestone, not a cap.",
   "region_split_all_boards": {
-    "US": 1693,
-    "EU": 696,
-    "other": 270,
-    "unknown": 83
+    "US": 1855,
+    "EU": 874,
+    "other": 296,
+    "unknown": 87
   },
   "region_file": "seeds/ats_board_regions.csv",
-  "http_requests_robots": 204,
+  "http_requests_robots": 198,
   "alias_dedupe": "No redirect aliases required resolution in this batch.",
-  "robots_followup": {
-    "hosts_with_initially_unfollowed_robots_redirects": 29,
+  "supplemental_boards": 70,
+  "robots_redirects_checked_before_data": {
+    "hosts": 26,
     "decisions": {
-      "allowed": 28,
-      "unverified": 1
-    },
-    "all_added_boards_allowed": true
+      "allowed": 24,
+      "disallowed": 2
+    }
   }
 }
