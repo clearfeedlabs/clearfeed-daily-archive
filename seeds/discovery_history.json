@@ -81100,6 +81100,4680 @@
     "teamtailor:icapps-1677752785": {
       "date": "2026-12-30",
       "status": "skipped_target_reached"
+    },
+    "greenhouse:bealeinfrastructure": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:humanizing": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:gremco": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:idunindustri": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:iamip": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:gutshausstolpe": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "teamtailor:ihrb": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:befitphysicaltherapy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:hauptstadtfloss": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:ianus-simulation-gmbh-1": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:ilpvfx": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:bluecubeservices": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:heinemannaustriagmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:icb-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:intempusaps": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:helmitehdas": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:bluewireless": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:idenergy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:inventioit": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:bmnt": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:hemagnova": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:imfusion": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:ipfuk": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:boldmetrics": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:holepunch": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:iterotech": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:impossible-founders-ggmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:brewer-veterinary-clinic": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:hotelprinceville": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:inn-puls-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:januar": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:hrjobmatcher": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:brighthire": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:insurfox": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:jattencater": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:brothersphe": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:interlead": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:jobblyftet": {
+      "date": "2026-12-30",
+      "status": "http_404"
+    },
+    "greenhouse:bungie": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:internestor": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:jochenschweizermydaysholdinggmbh-1734018413": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:jobmatchereu": {
+      "date": "2026-12-30",
+      "status": "verified",
+      "via_alias": "recruitee:hrjobmatcher"
+    },
+    "recruitee:hskschneider": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:bwreferrals": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:ippf": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:johnsgarage": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cagemiles": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:ikpartners": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:ireckonu": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:juanjomarle": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:industrialcleaningservices": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:campfieldtherapeuticsinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:ishap": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cancernavigator": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:caseagency": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cashcowlouisiana": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:it-p": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:informationfactory": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:kabannas": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cayuse": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:centessapharmaceuticalsinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cerulacare": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:inforsht": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:karanovicpartners": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:it-wings": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:chanzuckerberginitiative": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:charleshurstdublin": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:charterschoolgrowthfund": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:chorusinnovations": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:itonics-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:knauflatvia": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:inlandfisheriesireland": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:cialfo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:komodowellbeing": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:inretail": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:jom-group": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:clevelandguardiansbops": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:clinicalarchitecture": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cmt": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:jpm": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:instruqt": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:kompisrestauranter": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:coconutsoftware": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:coeo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:juni": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:intento": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:krak": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:contactmonkey": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cowbellcyber": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:kai-otto-architekten-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:kroproduksjon": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:internationalfoodconnectors": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:currentsmanagement": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cyware": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:datagrail": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:interprenet": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:kaleidos": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:lakme": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:dedicatedit": {
+      "date": "2026-12-30",
+      "status": "network_error"
+    },
+    "greenhouse:deepfinresearch": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:deeplocal": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:deltadentalofnewjerseyinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:kbc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:jimmytechnologies": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:lejonetochbjornen": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:digible": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:diginn": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:documocareers": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:jobmatix": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "personio:kinderwunsch": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:liber": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:jorgwaldhoffelektroinstallationundservice": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:donorbox": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:kolmargroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ducerapartners": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ducerapartnerscampus": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:durable": {
+      "date": "2026-12-30",
+      "status": "http_404"
+    },
+    "greenhouse:education": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:eggai": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:kallebaecker": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:lieke": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:kraftling": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:elwoodtechnologies": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:emotainizioengage": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:emporiarevolutionizinghomeenergy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:endeavourinspiredinfrastructure": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:kiddydome": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:krammer": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:lifull": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:enumerate": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:ksisensors": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "greenhouse:etchinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:evergreenaction": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:kodify": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:lin3s": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:exoduspoint": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:extenteamcareers": {
+      "date": "2026-12-30",
+      "status": "http_404"
+    },
+    "teamtailor:lineten": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:lagarderetravelretail": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:fairchildimagingcom": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:leeruniek": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:farmsanctuary": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:lminstrumentsoy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:fieldstonebio": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:finyard": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:loomisnorge": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:legalstudents": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "recruitee:leibleinundkollegen": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:follettsoftware": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:loopia": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:forbion": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:gator": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:lskgroupoy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:lernlinkgmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:glencorebaarwx": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:lufthavnsvikar": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:gofibre": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:goodpill": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:liebscherbracht": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:kvlgroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:mariscovineyards-1745979040": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:gramgamescareers": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:gravitypayments17": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:measureconnect": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:l1vegmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:limagrainingredients": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:greyus": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:group14korea": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:gsgcareers": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:livesport": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:laemmerzahl-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:megasol": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:guidewheel": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:guntergroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:healthjoy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:livestorm": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "personio:lawpilots": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:meitner": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:luckycart": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:helium10": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:hexium": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:luzmo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:memobank": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:ld7": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:hipagesgroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:homeward": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:honestnetworks": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:leafworks-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:martinmathysnv": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:messukeskus": {
+      "date": "2026-12-30",
+      "status": "robots_disallowed"
+    },
+    "greenhouse:hops": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:metanet": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:hspg": {
+      "date": "2026-12-30",
+      "status": "http_404"
+    },
+    "greenhouse:hugheshubbardreedllp": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:inalabconsulting": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:inflectionai": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:massimodutti": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:metpark-1710169800": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:lepaya": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:infomedia": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:inroads": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:integratedbiosciencesinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:lerros": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:medactafrance": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:millog": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:intelluminc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:internationalhouseberkeley": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:internshiplist2000": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:mindworking": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:lg-communication": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:medecinssansfrontieressuisse": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:interpayments": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:mioomsorg": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ipxpower": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:jeffreygroup24": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:jobsforthefuture": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:lime-tech": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:mmd": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:meltandmarble": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:justfoodcompany": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:lindenglobal": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:katemcleod": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:kindsnacks": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:knithealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:lissi": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:mobysoft": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:memberboost": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:kubagroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:lansingpetvet": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:levelaccess": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:moleculent-1651476998": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:lmis": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:merkurlifestyle": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:monkhouse": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:lexiconservices": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:lionsheadprecisionmetals": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:mullvad": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:lplusp": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:mesoneerag": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:lmr": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:localcoin": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:loyal36": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:mamahealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:mhiecpd": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:mystore": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:lp-professionalstaff": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ludiaconsulting": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:milcafeagmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:maureratmosmiddlebygmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:nepswitchboardsas": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:maplewoodvc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:margaux": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:mashurallc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:mawa-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:newbestsrl-1746516054": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:mirka": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:massarcapital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:matherplace": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:mcafee": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:maytoni-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:mkh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:njordsurvey": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:mco": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:meltplan": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:meradiagroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:noaconnectfinland": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:moveup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:medletics-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:metalab": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:midcoast-animal-emergency-clinic": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:mightynetworks": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:noastrategy": {
+      "date": "2026-12-30",
+      "status": "robots_disallowed"
+    },
+    "recruitee:mrpjobs": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:mefina-medical-gmbh-co-kg": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:minno": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:norsktekniskinstallasjonas": {
+      "date": "2026-12-30",
+      "status": "robots_disallowed"
+    },
+    "greenhouse:miopartners": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:mississippititleloansinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:multitankcard": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:novabusiness": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:meineinkauf-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:missourititleloansinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:modeloncology": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:metro-markets-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:nteas": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:munichsecurity": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:morgans": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:mexxon": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:mos": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:napratica": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:nayya": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:minut": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:nemo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:odigo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:noomgrowth": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:northwestschoolofthearts": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:nova-cat-clinic": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:netkum": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:occamindustries": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:mkp-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:officecloud": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:odlesalescareers": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:offerzen": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ogilvyhealthuk": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:newlawbusinessmodel": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:ml-ag": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:oligoplus": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:omidyarnetwork": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:onboardmeetings": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:oncap": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:notariskantoortheunissen": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "personio:mobiko": {
+      "date": "2026-12-30",
+      "status": "network_error"
+    },
+    "teamtailor:olkasportresor": {
+      "date": "2026-12-30",
+      "status": "network_error"
+    },
+    "recruitee:nvm": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:opencoreventures": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:omrt": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:openfertility": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:omybag": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:orioninnovationnaukri": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:opsbrasil": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:outlookamusements": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:otsukapharmagmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pacificlegalfoundation": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:partnerpointgmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pacnyc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:peopleforpeople": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:pagerhealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:petalmd": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:panicbutton": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:pexin": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:partnercentricinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:pezygroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:partnershipforpublicservice": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:physiotherapievelvichiagmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:paulaschoiceskincare": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:primomarine": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pdq": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:prodigigroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pei": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:prosypackaginggmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pharosacademy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:pugpig": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:phenogyag": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:pwnlisbon": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:omniplex": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:modelwise": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:philliesgameday": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:modul-university-vienna-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:opisto": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:qfact": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pingcap": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:movesell": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:orangit": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pinterestjobadvertisements": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:quinaptis": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pinwheelapi": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pipe17": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pliancy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:positionsatsea": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:reanimagiantsgmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:moveup-media-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:parcellab": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:predictiveindex": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:privateidentity": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:prolaio": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:reiztech": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:mpirix-ag": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:pensionbeelimited-1750950714": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:prophecysimpledatalabs": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pulumicorporation": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:quadraturecapital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:phluxtechnology-1678105578": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:rickmershelgoland": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:msr-family-office": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:qualio": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:rclco": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:rosenschonpartner": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:pibond": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:muellerschupfner": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:rcxsports": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:remedyhomehealthcare": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:remodelhealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:piceasoft": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:nahketing": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:roxhealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:remotasks": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:resultsforamerica": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:reynoldsorthodontics": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:rhythmagency": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:rvsclean": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:pinchonationfinland": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:nativdigital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:rivainternationalinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:roadie": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:roarkcapitalgroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:naturkost-weber": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:pixiongames": {
+      "date": "2026-12-30",
+      "status": "robots_disallowed"
+    },
+    "recruitee:saltsquare": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:polestar0": {
+      "date": "2026-12-30",
+      "status": "robots_disallowed"
+    },
+    "greenhouse:route": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ruggedrobotics": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:santanaconsulting": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "teamtailor:polismyndighetenaland": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:navax-software": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:santanagroup": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "greenhouse:ruvillasolutionsllc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:nebul-bv": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:safebreach": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:saltbox": {
+      "date": "2026-12-30",
+      "status": "http_404"
+    },
+    "personio:neos": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:schmalenberg": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "teamtailor:polypeptidebelgium": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:scholarshipowl": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:samsungresearchamericainternship": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:scorability": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:scottsdaleair": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:scowtt": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:predgeab": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:scrumventures": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:nerdware": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:seesaw": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:selinicapital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:sensiblecare": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:sharecompanygroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:prepkitchen-1726651505": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:net-at-work-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:serenehomenursingagency": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:serif": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:shipitmultimodallogistics": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:proactima": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:net-tec-ingenieurgesellschaft-mbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:sfaf": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:shednycinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:shemed": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:nexgenws": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:proactivesoftwarenederlandbv": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:shopapothekeeurope": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "recruitee:sleep21": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:shrimpgirlsincdbafishwifetinnedseafoodco": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:sisco": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:siteline": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:smametalltechnik": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:proactuk-1695976773": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:nexrail-lease": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:sleepdoctor": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:snsone": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:solutionsbytext": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:nfon": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:solease": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "teamtailor:profinder-1736519241": {
+      "date": "2026-12-30",
+      "status": "robots_disallowed"
+    },
+    "recruitee:sopro": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:projective-1622623196": {
+      "date": "2026-12-30",
+      "status": "network_error"
+    },
+    "greenhouse:spectrumvascular": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:ngn-fibernetwork": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:spinnakersupport": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:splice": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:protectorforsakringsverige": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:sportbedrijfdrachten": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:nicolab": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:stablekernel": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:stackblitz": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:standardmetrics": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:startree": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:nitrado": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:publix-embrace-safety": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:squeezestudio": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:stemhealthcare": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:superset": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:supportingstrategies1": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:pulsetto": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:srsaudit": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:nscon": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:surepay": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:surfai": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:swandenver": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:nunccapital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:raggamuffin": {
+      "date": "2026-12-30",
+      "status": "robots_disallowed"
+    },
+    "recruitee:stakesterlimited": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "teamtailor:ravintolabackas": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:stimmt": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "greenhouse:tazewellpikeanimalclinic": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:nuvotex": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:regenacademy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:studentworks": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:technergetics": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:tenon": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:teravision": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:studiodott": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:omniit": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:restaurangknut": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:terzo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:oneconcepts": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:theoccunetcompany": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:thomasdoor": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:superellipse": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:revalue": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:orlando-capital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:sureal": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:thorn": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:tippingpointcommunity": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:tokensecurity": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:swisschange": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:paperless": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:rightathomecolchesterdistrict": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:totalrentals": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:trackonomysystems": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:transitionmanagementcorporation": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:riipinenrestaurants": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:parentpay-deutschland": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:syrve": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:transnetyxcareers": {
+      "date": "2026-12-30",
+      "status": "network_error"
+    },
+    "greenhouse:truemedia": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:uk-med-register-opportunities": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:understood": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:telstarmediagroep": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:ropeaccess": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:penzilla-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:universal": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:universaldx": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:unknownworlds": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:saasteamblue": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:plantura": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:tetrixtechniek": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:updater": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:upstack": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:usafacts": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:sablegroupe": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:thepeoplebrandingcompany": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:polarstern-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:usergems": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:valpro": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:vectara": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:sekqatar": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:portagon": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:thyssenkruppstairlifts": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:veranahealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:positive-minds-gmbh-1": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:verticalbridge": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:tkhomesolutions": {
+      "date": "2026-12-30",
+      "status": "verified",
+      "via_alias": "recruitee:thyssenkruppstairlifts"
+    },
+    "greenhouse:victrix": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:vikingglobalinvestors": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:ppi-media-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:tiugotech": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:sendsafely": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:vivodyne": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:volterapower": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:sensiono": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:project-q": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:tkhs": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:proofnet": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:wallapop": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:sessions": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:webstacks": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:withmeinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:workattraxion": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:protekto-gruppe-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:shieldpay": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:trafineo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:xapo61": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:xebiadach": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:xohealthinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:quantica": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:transport": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:sinful": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:xtillion": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:zenbusiness": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:tritilitylimited": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:sixstories": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:quest-consulting-ag": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:12345": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:30thstreetanimalhospital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:540": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:skagerakenergias-lede": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:tsetsoftware": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "personio:r2p-group": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:unwatch": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:5wpr": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:abrightbeginnings": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:accantohealth858accanto858": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:uturn": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:raum": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:skillaoy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:acceleronfusion": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:accessholdingsmanagementfirm": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:accountsiq": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:acplastics": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:skillity": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:vacatureswerkgeluk": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:regpit-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:acryldata": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:activate": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:admios": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:rg-finance-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:vanbeestbv": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:skillscandinavia-1737118918": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:aifoundry": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:aiologic": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:sparbankeneken": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:rtarchitektur": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:verduurzaamvastgoed1": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "recruitee:vibes": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:airtamejobs": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:alltrna": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:alpha9oncology": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:alphalion": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:viryaenergy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:ruhrdot-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:sparbankenenkoping": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:aluraluxuryapts": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:americanfloodcoalition": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:saleslayer": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:sparxbranding": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:visaandeschelde": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:amount": {
+      "date": "2026-12-30",
+      "status": "http_404"
+    },
+    "greenhouse:analyst1": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:aperiasolutions": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:applytopassagehealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:saxoventwindpunx": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:vitaminstore": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:spek": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:arvaintelligence": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ascellahealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:asteraearlycareer2026": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:spg": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:viviq": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:scalastage": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:atomiccartoons": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:spoonas": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:atomicobject": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:aurosglobal": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:autods": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:sproud": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:scale-energy-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:wacomeurope": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:avantium": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:starkaraoke": {
+      "date": "2026-12-30",
+      "status": "network_error"
+    },
+    "personio:schiffers-bauconsult": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:avomdincdbaavo": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:azori": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ballardheatingcoolingelectricandplumbing": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:webqam": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:stim": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:schmittgall": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:banza": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:bbposlimited": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:bcccareers": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:wereldvanvermaat": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:stretchdanmark": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:schoene-neue-kinder": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:bccnihlh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:werkbijdeopbouw": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:bcomsolutions": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:belonghealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:schroeschoe": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:werkenbijduyvenvoorde": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:strongproductions": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:werkenbijebn": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:bertkeasp": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:besfellowship": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:boldin": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:bolingbrookvet": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:werkenbijp1amsterdam": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:schwarze-schlichte-gmbh-co-kg": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:suomenrakennuskone": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:boloai": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:braintrusttutors": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:superawesome": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:schweiger-bier": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:what": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "recruitee:wolves": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:brileysecurities": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:britishasiantrust": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:broadwayacademywillow": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:swadara1": {
+      "date": "2026-12-30",
+      "status": "network_error"
+    },
+    "personio:secuinfra": {
+      "date": "2026-12-30",
+      "status": "network_error"
+    },
+    "recruitee:wordbank": {
+      "date": "2026-12-30",
+      "status": "network_error"
+    },
+    "greenhouse:bswift": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:btig27": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:burrislogistics": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cannondale": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cantoncollegepreparatoryschool": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:capintel": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:carbonchain": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:carbondirect": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:carolinatitleloansinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:casechek": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cbinsights": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ccah": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ceros": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:championsgroupholdings": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:chariotenergy": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:swedenhrgroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:seokratie-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:wordbankllc": {
+      "date": "2026-12-30",
+      "status": "duplicate_redirect_alias"
+    },
+    "greenhouse:chata": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:sweetpunk-1672394585": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:sherpa-design": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:chessielanevet": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:xchange": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:sievon": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:sympa": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:chicory": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:signtek-gmbh-co-kg": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:tabeo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:xite": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:childrenstreehouse": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:silpion": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:yolii": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:tamigo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ciceroanimalclinic": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:simplesystem": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:zenchef": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:tcogroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:citadelcybersecurity": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:skytron": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:zerofy": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "teamtailor:teamblueslovakia": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:clarishealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:zignaly": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:smt-germany-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:telenorlinx-1750856670": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:clubcolors": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:solar-andresen": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:thefoundationbusinessconsultingab": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:cobblestoneenergy1": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:soley-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:zigchain": {
+      "date": "2026-12-30",
+      "status": "verified",
+      "via_alias": "recruitee:zignaly"
+    },
+    "recruitee:zilverzorg": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:theitaliangreyhound": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:coegi": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:somengo-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:zinssermuehle": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:thelegofoundation": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cofertility": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:staburo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:zira": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:theoz-1744906385": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:conifersaicareers": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:stadtwerkegarbsen": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:constellationsoftwareinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:contractorgeneral": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:controlplane": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:ticketco": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:3vc": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:stayraus-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:tiltcollective": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:accelecom": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:coolwillys": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:stiftung-schueler-helfen-leben": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:copiapower": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:corestory": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:coretrustpurchasinggroupllc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:ackermansvanhaaren": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:tintasrobbialac": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:stilfaser-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:cppreparatoryschool": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:creativex": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:criticalmassgroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:tinubu": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:strateco": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:adhese": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:ctccampusboard": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:currenciesdirect": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:toimistomummola": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:aedifion": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:stratifai": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:datakindinc": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:tomorrowgroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:delasportbulgaria": {
+      "date": "2026-12-30",
+      "status": "http_404"
+    },
+    "greenhouse:deliveryassociates": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:denverbroncosteamllc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:devine": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:dialecticch": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:triggerfish": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "personio:suedbeck-brauer-leinweber-steuerberatung": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:afsenergy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:tripletexas": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:disguisetechnologiesltd": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:dlpbank": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ds2llc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:aimms": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:twodaygroup": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:swissdrones": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:duda": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:tykoflexab": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:akademikernasakassa": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:dudeperfect": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:talento-indexa-capital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:dynamitegames": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:eaglebusinesscredit": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:earli": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:allchiefs": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:taoasis": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:unibuddy-1668416154": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:earlymedical": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ecosio": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:eldersburgveterinaryhospital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:taskrunner": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:unicefsverige": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:allright": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:elementalimpact": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:techspace": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:eleventhhourgames": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:allright3": {
+      "date": "2026-12-30",
+      "status": "verified",
+      "via_alias": "recruitee:allright"
+    },
+    "greenhouse:emigrantbank": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:engcmbluenergyag": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:urbandeli": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:telecomputer-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:alphacomm": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:engelhart": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:entersekt": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:etec": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:varicon-1750116570": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:amdax": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "personio:the-information-lab": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:arcenergie": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:everchron": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:everdriven": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:evoplaygames": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:thebrandingclub": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:argusdatainsights": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:varnish-software": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:experigreen": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:expertnetwork": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:vedecom": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:threatfabric": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:askdante": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:fastpaydayloansfloridainc": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:tidely": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:fastspring": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:fiberfirst": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:filescom": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:fivesky": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:veholithuania": {
+      "date": "2026-12-30",
+      "status": "robots_disallowed"
+    },
+    "recruitee:atostek": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:tiki": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:veidec": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:flashfood": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:flowfuse": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:veoneerca": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:tilia-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:axual": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:fluxx": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:foresightmentalhealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:fourthline": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:fusionhomes": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:benfatto": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:timefold": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:vicarius": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:futurhealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:g2vp": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:gaithersburg": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:todd": {
+      "date": "2026-12-30",
+      "status": "robots_disallowed"
+    },
+    "teamtailor:villafridhem": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:bigcartel": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:towa": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:biqh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:vincienergiesfinland": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:gallaghereveliusjonesllp": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:gallerymediagroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:genomenoninc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:geocgi": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:trever": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:viskoteepakmexico": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:bizzy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:gimbal34": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:goodbysilversteinpartners": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:grabarzfinanzserviceholdinggmbhcokg": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:blackpropeller": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "personio:tv-wartezimmer-1": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:viskoteepakpoland": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:blueye": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:grayscale": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:gremlin": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:grin": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:twaice": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:vismapublitech": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:caa": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:gulfwindtechnology": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:habitatforhumanitygreatersanfranciscoinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:hatchhirescontractors": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:unitelabs": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:camelbackventures": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:vismasoftwareinternationalas": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:havenenglish": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:hdmcapitalllc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:headspaceproviders": {
+      "date": "2026-12-30",
+      "status": "http_404"
+    },
+    "personio:uniteplus": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:visualised": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:carano": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:headwaterscience": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:hearcomin": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:higherlogic": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:hivelearning": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:vitecinromania": {
+      "date": "2026-12-30",
+      "status": "robots_disallowed"
+    },
+    "personio:unity-group-1": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:careerbluerocktms": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:waipanetworks": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:homeconstructionregulatoryauthority": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:univention": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:causalens": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:homepl": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:housinganywhere": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:hrttalentcommunity": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:walesairambulance-1694445728": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:cbsamericainc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:vav-medientechnik-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:hudsonrouge": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:hummingbirdregtech": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:iftother": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:vigem": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:webbfontainegroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:cce": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:imi": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:implicit": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:incommonwith": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:webglobe": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:cctalent": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:visiolab": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:indigo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ingenious": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ingenuityprep": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:celumgmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:vodeno": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:webmasterybv": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:insightrx": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:insignisassetmanagement": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:intellishoredk": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:cfjobs": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:webstraining-1725448992": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:vom-einfachen-das-gute": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:chiropractiecentraal": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:jaydor": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:jfcgermany": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:von-opel-hessische-zoostiftung": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:wellers-1664880173": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:jjirl": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:jobsatpurpose": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:jobsmckinneycom": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:westerberg": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:voraus": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:clbgroup": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:jubileechildcenter": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:jupiterendovascular": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:commonland": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:windowmaster": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:w-spitzner-arzneimittelfabrik-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:just-global": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:companisto": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:kaleo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:kazimi": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:concertgebouw": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:wavesix": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:wiseandthrive": {
+      "date": "2026-12-30",
+      "status": "robots_disallowed"
+    },
+    "greenhouse:kidcitycdc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:workationgroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:kidscove": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:confotherapeutics": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:weton": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:kimbal": {
+      "date": "2026-12-30",
+      "status": "http_404"
+    },
+    "greenhouse:konux": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:kraftonamericas": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:kymberconsultinggroup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:lakefrontbiotherapeuticsinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:cpc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:wfv": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:worldia": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:larkinlanefilmsbudapest": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ldinternships": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:leagueinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:leasingmarkt": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:cpqd": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:wwfaustralia": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:windotec": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:leveltenenergy": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:licor": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:liminalai": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:lineate": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:crunchanalyticscareers": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:wizards": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:wwfverdensnaturfond": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:linksquaresinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:littlegiants": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:logos": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:wmlogistik": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:xrbolagenab": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:cticc": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:lorainpreparatoryacademy": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:cvonwf": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:lucenia": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:lumahealth": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:dance": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:youth2030-1738049921": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:wohnungsbau": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:databauluebeck": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "greenhouse:luno": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:madano": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:zaibatsuinteractiveoy": {
+      "date": "2026-12-30",
+      "status": "robots_disallowed"
+    },
+    "personio:worksimple": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:datanation": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:zangoab": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "greenhouse:magichatconsulting": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:magnoliaheatingandcooling": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:deepsea": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:xpate": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "teamtailor:zozium": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:xu-de": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:manhattaninstituteforpolicyresearchinc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "teamtailor:zyense": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:dejagerdetacheringbv": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "recruitee:destinationsport": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "greenhouse:manifoldai": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:marketaxesscorporation": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:digitalbeatgmbh": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:yarowa": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:maxwell": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:eal": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:memglobal": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:meridianpartners": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:method": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:ecochain": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:yielco-investments-ag": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:micoworks": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:millervein": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:edubilygmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:yuri": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:minimal": {
+      "date": "2026-12-30",
+      "status": "http_404"
+    },
+    "greenhouse:mithril": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:monstro": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:eerikkila": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:1000satellites-coworking": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:motivity": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:murj": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:ekobulgaria": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:3st-kommunikation": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:embracecloud": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:napoleon": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:59engineers": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:endriswagnerundkollegengbr": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:nationalbusinesscapital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:8mylez-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:newglobesandbox": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:accscale": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:nonprofitfinancefund": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:notexternal": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:acto": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:endterengineeringgmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:oasisplumbingheatingcooling": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:adac-pincamp": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:objectfirsts": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:adventas": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:epab": {
+      "date": "2026-12-30",
+      "status": "verified",
+      "via_alias": "recruitee:endterengineeringgmbh"
+    },
+    "greenhouse:ohsufoundation": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:onarchipelago": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:enpicom": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:aed-vantage": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:oneacrefundtanzania": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:agital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:erschaffedichneu": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:oneacrefundzambia": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:agora-thinktanks": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:eticor": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:onesixsolutions27": {
+      "date": "2026-12-30",
+      "status": "http_404"
+    },
+    "greenhouse:opaquesystems": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:openenergytransition": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:eurail": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:akademisches-bildungs-center": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:openteams": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:albert-schweitzer-stiftung": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:orthosportsmedphysicaltherapyjobs": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:amada": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:interrail": {
+      "date": "2026-12-30",
+      "status": "verified",
+      "via_alias": "recruitee:eurail"
+    },
+    "greenhouse:ounceofcare": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pandvil": {
+      "date": "2026-12-30",
+      "status": "http_404"
+    },
+    "personio:ambifox": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:europeanliberalforum": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:parrishdevaughn": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:patterndata": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:payuk": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:expertisebureaurisicobeheer": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:amplio": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:petvetkalamazoo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:ams-technologies-ag": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pinebluff": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pipetechnologies": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:anyline-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:ferryscanner": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pirateship": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:playworks96": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:flexlegal": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:arku-maschinenbau-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pluribusdigital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:art-tempi": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:flexlegalltd": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:pmguk": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:asb-nordwest": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:pointc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:askui-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:foleon": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "recruitee:formelio": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:poka": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:assistme": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:polyai": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:post-gazette": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:ausbildung-de": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:formelio1": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:praetorian": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:avance": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:frapak": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "greenhouse:presidents": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:avian": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:fullorbit": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:avow": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:prisma6": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:prms": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:genelec1": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:productpeople": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:purplestrategies": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:gerimedica": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:aw-algorithmwatch-ggmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:qualifieddigital": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:quick-release": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:azowo-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:globalsurvivorsfund1": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:ramosmarbleandgranite": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:rdstation": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "recruitee:gomedgmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:bakerman": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:recast": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:redcircle": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:reflective": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:renewedvision": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:gpvfinland": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:banqr": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:reproductivefreedomforall": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:residential": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:basilea": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:greenelectrics": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:resilience": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:rigup": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:greenfieldpartnersinc": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:bauindustrieverband-ost": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:rivaltechnologies": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:growprogress": {
+      "date": "2026-12-30",
+      "status": "robots_unverified"
+    },
+    "personio:baus-baut": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:hanabgermany": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:rochesterknighthawks": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "personio:bbz": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:rothesaygraduates": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:rpa": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:rubix": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:sagansystems": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:happeo": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:be-maschinenmesser-gmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:samainc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:beaglesystems": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:samsungnext": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:sandstonecarecastlerock": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:beeftea": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:hauteaviation": {
+      "date": "2026-12-30",
+      "status": "empty"
+    },
+    "greenhouse:sandstonechantilly": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:betterdoc": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:hoekdak": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:sbg": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "greenhouse:scalellp": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "personio:bft": {
+      "date": "2026-12-30",
+      "status": "verified"
+    },
+    "recruitee:hofmannmetallgmbh": {
+      "date": "2026-12-30",
+      "status": "verified"
     }
   },
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration."
