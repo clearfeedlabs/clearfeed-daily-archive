@@ -1,48 +1,54 @@
 {
   "date": "2026-12-30",
-  "verified_boards_before_batch": 12412,
-  "verified_boards": 13412,
+  "verified_boards_before_batch": 13412,
+  "verified_boards": 14412,
   "net_new_boards": 1000,
   "batch_target_new_boards": 1000,
-  "elapsed_seconds": 1438.5,
+  "elapsed_seconds": 1772.6,
   "outcomes": {
     "verified": 1000,
-    "robots_unverified": 27,
-    "empty": 100,
-    "http_404": 12,
-    "network_error": 9,
-    "robots_disallowed": 12,
-    "duplicate_redirect_alias": 1
+    "empty": 103,
+    "robots_unverified": 8,
+    "network_error": 10,
+    "http_404": 18,
+    "robots_disallowed": 3,
+    "skipped_target_reached": 1
   },
   "new_boards_by_vendor": {
-    "greenhouse": 490,
-    "personio": 209,
-    "recruitee": 163,
-    "teamtailor": 138
+    "greenhouse": 496,
+    "personio": 468,
+    "recruitee": 36
   },
   "region_split_new_boards": {
-    "US": 353,
-    "EU": 390,
-    "other": 69,
-    "unknown": 188
+    "US": 333,
+    "EU": 327,
+    "other": 36,
+    "unknown": 304
   },
   "region_split_all_boards": {
-    "US": 5636,
-    "EU": 5463,
-    "other": 1032,
-    "unknown": 1281
+    "US": 5969,
+    "EU": 5790,
+    "other": 1068,
+    "unknown": 1585
   },
   "remaining_eligible_directory_candidates": {
-    "greenhouse": 1209,
+    "greenhouse": 617,
     "ashby": 0,
     "lever": 0,
     "polymer": 0,
-    "recruitee": 182,
+    "recruitee": 132,
     "pinpoint": 0,
-    "personio": 789,
+    "personio": 282,
     "teamtailor": 0
   },
-  "rate_limit_stops": [],
+  "rate_limit_stops": [
+    {
+      "status": 503,
+      "url": "https://oead.recruitee.com/robots.txt",
+      "host": "oead.recruitee.com",
+      "at": "2026-12-31T00:08:41+00:00"
+    }
+  ],
   "batch": "2026-12-30 parallel polite discovery batch (one lane per vendor, US/EU balanced)",
   "limitations": "A job posting open longer is not proof of hiring difficulty; disappearance of a posting does not prove a hire; labeled as posting duration.",
   "source_limitations": "Not all companies file Form D. Information only; not investment advice. State formation records cover only CO, CT, and NY open data and may be published with a delay; some registered businesses never begin operating."
